@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261129-vearl',
+    name_zh: 'Vearl GPU 测试网挖矿（AI 算力链，Testnet 1 承诺 0.7% 总量约 39.2 万枚 VRL）',
+    name_en: 'Vearl GPU Mining Testnet (AI Compute Chain, Testnet 1 Commits 0.7% of Supply, ~392K VRL)',
+    desc_zh: '需 NVIDIA 显卡 + 长期开机 · 测试网 0 资金（免费测试币付 gas，电费自理）：新 Layer 1 链 Vearl（“比特币挖哈希，Vearl 挖 AI”）首个公开测试网自 10 月 23 日上线，官方规则确认 7% 主网最大供应分给五轮公开测试网贡献者，其中 Testnet 1 占 0.7%（约 39.2 万枚 VRL，按积分分配）；挖到区块才有积分（普通区块 1 分、带真实 AI 任务的区块 1.5 分），最终快照资格要求至少 3 个不同活跃日 + 积分占比 ≥0.005% + 提前注册地址。注意：需 RTX 30/40/50 系列显卡（无 GPU 基本挖不到）；矿工软件未经第三方审计、未代码签名，官方建议用无个人钱包的专用电脑；无主网日期、无代币价格承诺，分配方案曾由 5% 改为 7%；奖励池高度集中（11 月 27 日前 10 名地址占约 64% 积分），单张家用显卡分到的份额可能很小；创始人公开具名但团队仅数人、无公司实体与融资信息；只认官方域名 vearl.org / pool.vearl.org，不索要私钥/助记词，注册只签消息、绝不交出 24 个助记词。',
+    desc_en: 'Needs an NVIDIA GPU + a computer left running · zero cost on testnet (free test coins for gas; electricity is on you): Vearl, a new Layer 1 chain (“Bitcoin mines hashes. Vearl mines AI”), has run its first public testnet since Oct 23, 2026. Official rules commit 7% of max mainnet supply to contributors across five public testnets, with Testnet 1 at 0.7% (~392,448 VRL, split by points). Only mined blocks earn points (1 point per block, 1.5 for blocks carrying a real AI job); final-snapshot eligibility needs at least 3 distinct active days, at least 0.005% of all points, and a registered address. Note: an RTX 30/40/50-series GPU is required (CPU mining is effectively useless); the miner is unaudited and unsigned, and the team recommends a dedicated machine with no personal wallets; no mainnet date and no price is promised, and the contributor share already changed once (5% to 7%); rewards are highly concentrated (top 10 addresses held ~64% of points on Nov 27), so one home GPU may earn a tiny share; the founder is publicly named but the team is only a few people with no company entity or funding disclosed. Official domains only: vearl.org / pool.vearl.org. Never share private keys/mnemonics — registration only signs a message, never asks for your 24 recovery words.',
+    deadline: '',
+    tags: [
+      { zh: '测试网交互', en: 'Testnet' },
+      { zh: '潜在空投（0.7% 已确认分配）', en: 'Potential airdrop (0.7% allocation confirmed)' },
+      { zh: '需 NVIDIA 显卡', en: 'NVIDIA GPU required' },
+      { zh: '0 资金（测试网，电费自理）', en: 'Zero cost (testnet, electricity on you)' }
+    ],
+    link: 'https://vearl.org',
+    checklist_zh: [
+      '确认硬件：NVIDIA RTX 30/40/50 系列显卡 + 可长期开机的电脑（无 GPU 基本挖不到），先读官方参与页 vearl.org 通读规则',
+      '只从官方 GitHub 仓库 vearl-verified-compute/vearl 的 Releases 页下载矿工并核对 SHA256（软件未经审计、未代码签名，建议用无个人钱包和敏感文件的专用电脑）',
+      '启动矿工，首次运行创建 vrl1 开头的钱包地址，把 24 个助记词抄在纸上保存，绝不发给任何人、绝不在任何网站输入',
+      '单挖或加入官方矿池 pool.vearl.org（1% 手续费），在钱包 Rewards 页用 Discord 名或邮箱注册地址并签名确认',
+      '至少 3 个不同日期挖到区块、积分占比超过 0.005%，在 vearl.org/leaderboard 跟踪份额，等官方公布最终快照时间'
+    ],
+    checklist_en: [
+      'Check hardware: an NVIDIA RTX 30/40/50-series GPU plus a computer you can leave running (CPU mining is effectively useless); read the rules on the official participate page at vearl.org first',
+      'Download the miner only from the Releases page of the official GitHub repo vearl-verified-compute/vearl and verify it against SHA256SUMS.txt (unaudited and unsigned — use a dedicated machine with no personal wallets or sensitive files)',
+      'Start the miner; first run creates a wallet address starting vrl1 — write the 24 recovery words on paper and never send them to anyone or type them into any website',
+      'Mine solo or join the official pool at pool.vearl.org (1% fee), then register your address in the wallet Rewards tab with a Discord name or email and sign to confirm',
+      'Mine blocks on at least 3 different days and push your points share past 0.005%, track it on vearl.org/leaderboard, and wait for the official final-snapshot announcement'
+    ],
+    checklist_links: ['https://vearl.org', '', '', 'https://pool.vearl.org', 'https://vearl.org']
+  },
+  {
     id: 'airdrop-20261126-flop-network',
     name_zh: 'FLOP Network 创世空投测试网（Arthur Hayes 的 AI 算力链，44 亿 FLOP 创世池）',
     name_en: 'FLOP Network Genesis Airdrop Testnet (Arthur Hayes AI Compute Chain, 4.4B FLOP Genesis Pool)',
@@ -192,36 +222,6 @@ window.TOKVS_AIRDROPS = [
       'Never share your seed phrase or private key with anyone, and never pay any “unlock fee”'
     ],
     checklist_links: ['https://standx.com/airdrop', '', '', '', '']
-  },
-  {
-    id: 'airdrop-20261109-aster-stage6',
-    name_zh: 'Aster Stage 6 领取窗口（6400 万 ASTER，100% 归属）',
-    name_en: 'Aster Stage 6 Claim Window (64M ASTER, 100% Vested)',
-    desc_zh: '约 10 分钟核对 + 连接钱包领取 · 0 新增资金（仅 gas）：仅面向 Stage 6 老参与者——2026 年 2 月 2 日至 3 月 29 日 Stage 6 积分满 10000 且在 4 月 20 日至 5 月 2 日选了 6 个月全额归属的用户；6400 万枚 ASTER（占总量 0.8%）已于 11 月 4 日 20:00（北京时间）开放领取，领取后 100% 解锁、无后续锁仓。注意：官方窗口至 12 月 4 日 20:00（北京时间），但按安全线请在 11 月 28 日 20:00 前完成领取；新用户无法参与，已在 5 月领过 50% 的用户剩余部分已销毁、无可领。只认官方页 asterdex.com/en/airdrop，不索要私钥/助记词，谨防仿冒领取站。',
-    desc_en: '~10 minutes to check + connect wallet to claim · no new funds (gas only): for Stage 6 participants only — those who scored at least 10,000 Stage 6 points (Feb 2–Mar 29, 2026) and chose the 6-month full-vesting option between Apr 20 and May 2. The 64M ASTER pool (0.8% of supply) opened for claims on Nov 4 at 12:00 UTC; claimed tokens are 100% unlocked with no further vesting. Note: the official window runs to Dec 4, 12:00 UTC, but claim by Nov 28, 20:00 Beijing time as the safe line. New users cannot join; anyone who took the 50% early claim in May has nothing left (the rest was burned). Official page only: asterdex.com/en/airdrop. Never share private keys/mnemonics; beware of fake claim sites.',
-    deadline: '2026-11-28',
-    tags: [
-      { zh: '空投领取', en: 'Airdrop claim' },
-      { zh: '仅限老参与者', en: 'Existing participants only' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 新增资金', en: 'No new funds' }
-    ],
-    link: 'https://www.asterdex.com/en/airdrop',
-    checklist_zh: [
-      '直接在浏览器输入 asterdex.com/en/airdrop 打开官方领取页（勿点私信、回复或广告里的领取链接）',
-      '连接 Stage 6 赚积分时用的同一钱包，核对 Stage 6（Convergence）分配',
-      '确认领取数量与 100% 解锁状态，提交领取交易（按官方说明，仅需少量 gas）',
-      '领取后在 Aster 应用内现货余额核对到账 ASTER',
-      '11 月 28 日 20:00（北京时间）前完成领取，不要拖到官方窗口最后一天'
-    ],
-    checklist_en: [
-      'Type asterdex.com/en/airdrop into your browser to open the official claim page (never click claim links from DMs, replies or ads)',
-      'Connect the same wallet you used to earn Stage 6 points and check your Stage 6 (Convergence) allocation',
-      'Confirm the claim amount and 100% unlocked status, then submit the claim transaction (only a small gas fee per official instructions)',
-      'Verify the ASTER credit in your Aster app spot balance after claiming',
-      'Finish before Nov 28, 20:00 Beijing time — do not leave it to the last day of the official window'
-    ],
-    checklist_links: ['https://www.asterdex.com/en/airdrop', '', '', '', '']
   },
   {
     id: 'airdrop-20261105-incentiv',
