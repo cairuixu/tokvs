@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261130-ghostdrive',
+    name_zh: 'Ghostdrive 测试网积分（隐私存储 + AI 记忆链，9.63% 社区分配，主网 2027 年 3 月 6 日）',
+    name_en: 'Ghostdrive Testnet Points (Private Storage + AI Memory Chain, 9.63% Community Allocation, Mainnet Mar 6, 2027)',
+    desc_zh: '约 30 分钟上手 + 持续测试网操作 · 测试网 0 资金（中继代付 gas，水龙头送测试 ETH）：隐私加密存储与 AI 记忆应用 Ghostdrive 的测试网已上线（Base Sepolia），可验证的工作赚测试网积分，主网时按积分从社区活动分配（总量 9.63%，按 90 天一波发放）中兑换，DAO 定测试网份额；主网定于 2027 年 3 月 6 日。积分只来自可验证的工作：存储证明、合并的 PR、确认的 bug 报告、通过评审的知识贡献与 DAO 提案，前 369 个关联钱包各得 369 枚测试 DRIVE。注意：积分不是代币、不能保证兑换，测试 DRIVE 无价值且可能重置；存储市场合约审计待定、尚未上主网；Filecoin 基金会曾批 5 万美元开放资助，代码公开（Apache-2.0/MIT）。进应用不用钱包（通行密钥或 24 个助记词建保险库），绑钱包只签免费消息，不索要私钥/助记词，只认官方域名 ghostdrive.com，谨防仿冒。',
+    desc_en: '~30 minutes to start + ongoing testnet activity · zero cost on testnet (relay pays gas, faucet tops up test ETH): Ghostdrive, a private encrypted storage and AI memory app, has its testnet live (Base Sepolia). Verifiable work earns testnet points that convert at mainnet from the Community activity allocation (9.63% of supply, paid in 90-day waves), with the DAO setting the testnet share; mainnet is set for Mar 6, 2027. Points come only from verifiable work: storage proofs, merged pull requests, confirmed bug reports, knowledge contributions that pass review, and DAO proposals; the first 369 linked wallets each get 369 test DRIVE. Note: points are not tokens and conversion is not guaranteed; test DRIVE has no value and may reset; the storage-market contracts are unaudited and not on mainnet yet. The Filecoin Foundation approved a $50,000 open grant and the code is public (Apache-2.0/MIT). No wallet is needed to enter (passkey or 24 recovery words create the vault); linking a wallet only signs a free message. Never share private keys/mnemonics. Official domain only: ghostdrive.com — beware of fakes.',
+    deadline: '',
+    tags: [
+      { zh: '测试网交互', en: 'Testnet' },
+      { zh: '潜在空投（9.63% 社区分配）', en: 'Potential airdrop (9.63% community allocation)' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: '0 资金（测试网，中继代付 gas）', en: 'Zero cost (testnet, relay pays gas)' }
+    ],
+    link: 'https://www.ghostdrive.com/',
+    checklist_zh: [
+      '打开官网 ghostdrive.com 通读规则与 Docs（认准官方域名，只用官网入口进应用，勿点第三方空投链接）',
+      '用通行密钥（passkey）或 24 个助记词创建保险库账号，助记词抄在纸上保存、绝不发给任何人；再在设置里连接钱包（只签免费消息，不发交易）',
+      '做可验证的工作赚积分：密封第一个文件、向 Ghost 提问、给代理起名、在 City 里建第一个区块，完成设置里的 First steps',
+      '进阶赚分：跑节点（Mac mini/小服务器）、向 GitHub 提交 PR、报 bug、提交知识贡献或 DAO 提案，按类别与严重程度计分',
+      '在设置里查看积分面板，用水龙头练习领取流程，等官方公布主网兑换规则；全程不买任何自称 DRIVE 的代币'
+    ],
+    checklist_en: [
+      'Open the official site ghostdrive.com and read the rules and Docs (verify the official domain; use only the official entry to the app, never third-party airdrop links)',
+      'Create a vault account with a passkey or 24 recovery words — write the words on paper and never send them to anyone — then link a wallet in Settings (it only signs a free message, no transaction)',
+      'Do verifiable work to earn points: seal your first file, ask Ghost a question, name your agent, build your first block in the City, and finish the First steps in Settings',
+      'Earn more: run a node (Mac mini or a small server), submit pull requests on GitHub, report bugs, contribute knowledge or DAO proposals — scored by category and severity',
+      'Check your points panel in Settings and practise claiming with the faucet, then wait for the official mainnet conversion rules; never buy any token claiming to be DRIVE'
+    ],
+    checklist_links: ['https://www.ghostdrive.com/', 'https://www.ghostdrive.com/Docs', '', 'https://github.com/NeyraLabs/ghostdrive', 'https://www.ghostdrive.com/Docs']
+  },
+  {
     id: 'airdrop-20261129-vearl',
     name_zh: 'Vearl GPU 测试网挖矿（AI 算力链，Testnet 1 承诺 0.7% 总量约 39.2 万枚 VRL）',
     name_en: 'Vearl GPU Mining Testnet (AI Compute Chain, Testnet 1 Commits 0.7% of Supply, ~392K VRL)',
@@ -222,35 +252,5 @@ window.TOKVS_AIRDROPS = [
       'Never share your seed phrase or private key with anyone, and never pay any “unlock fee”'
     ],
     checklist_links: ['https://standx.com/airdrop', '', '', '', '']
-  },
-  {
-    id: 'airdrop-20261105-incentiv',
-    name_zh: 'Incentiv 主网 Epoch 0 XP 活动（$CENT 空投积分）',
-    name_en: 'Incentiv Mainnet Epoch 0 XP Campaign ($CENT Airdrop Points)',
-    desc_zh: '约 30 分钟上手 + 持续链上操作 · 主网操作可能产生 gas/桥接成本：EVM 兼容 PoW Layer 1 Incentiv 的主网 XP 活动 Epoch 0 进行中，在官方 Portal 创建主网钱包、做链上转账/兑换/桥接等 UserOps 赚 XP，活动期间符合条件的新 UserOps XP 享 3 倍加成；XP 路线需至少 1000 XP 才有资格，初始分配池为用户类别 8500 万枚 $CENT（含 XP、测试网与社区贡献，不只面向新参与者）。注意：达标不保证获得分配，个人分配额与领取日期尚未公布，奖励按 3 个月锁仓 + 12 个月线性释放；已在交易所交易的 CENT 与 Epoch 0 空投分配是两回事。需连接/创建主网钱包，只认官方域名 portal.incentiv.io / docs.incentiv.io，不索要私钥/助记词。',
-    desc_en: '~30 minutes to start + ongoing on-chain activity · mainnet activity may incur gas/bridge costs: EVM-compatible PoW Layer 1 Incentiv\'s mainnet XP campaign Epoch 0 is live — create a mainnet wallet in the official Portal and earn XP from on-chain transfers, swaps, bridging and other UserOps, with a temporary 3x boost on eligible new UserOps XP. The XP route requires at least 1,000 XP to qualify; the initial Users-category pool is 85M $CENT (covering XP, testnet and community contributions, not only new participants). Note: qualifying does not guarantee an allocation, individual amounts and claim dates are unannounced, and rewards vest over a 3-month cliff plus 12 months linear; CENT already trading on exchanges is separate from Epoch 0 airdrop allocations. Wallet connection/creation required; official domains only: portal.incentiv.io / docs.incentiv.io, never share private keys/mnemonics.',
-    deadline: '2026-11-30',
-    tags: [
-      { zh: '积分计划', en: 'Points program' },
-      { zh: '主网交互', en: 'Mainnet activity' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '可能产生 gas/桥接成本', en: 'Possible gas/bridge costs' }
-    ],
-    link: 'https://portal.incentiv.io/',
-    checklist_zh: [
-      '打开官方 Portal portal.incentiv.io（认准官方域名，勿点第三方空投链接）',
-      '创建主网钱包并连接社交账号，查看 XP 与徽章面板',
-      '做链上 UserOps（转账、兑换、桥接等）赚 XP，争取 3 倍加成期内的操作',
-      '累积至少 1000 XP 以满足 XP 路线资格门槛，并留意 Mystery Box 与成就任务',
-      '11 月 30 日 10:00（UTC）截止前完成操作，之后按官方公告等分配与领取规则'
-    ],
-    checklist_en: [
-      'Open the official Portal portal.incentiv.io (verify the official domain; do not click third-party airdrop links)',
-      'Create a mainnet wallet, connect social accounts, and check your XP and badges panel',
-      'Do on-chain UserOps (transfers, swaps, bridging) to earn XP, using the 3x boost window while it lasts',
-      'Reach at least 1,000 XP to meet the XP-route qualification threshold, and check Mystery Boxes and achievement tasks',
-      'Finish activity before the Nov 30, 10:00 UTC deadline, then wait for official allocation and claim rules'
-    ],
-    checklist_links: ['https://portal.incentiv.io/', '', '', '', '']
   },
 ];
