@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261201-kaisar',
+    name_zh: 'Kaisar Beta Season 0 节点挖矿（交易信号验证网络，跑节点赚 vKAI，TGE 按公布比例兑换 KAI）',
+    name_en: 'Kaisar Beta Season 0 Node Mining (Trading-Signal Verification Network, Earn vKAI, Converts to KAI at TGE)',
+    desc_zh: '约 30 分钟上手 + 持续挂机 · 测试网 0 资金（桌面节点软件免费，电费自理）：交易信号验证网络 Kaisar 的 Beta Season 0 已于 11 月 24 日开启，Epoch #1 同日启动；跑桌面节点（Provider 提供算力或 Checker 复核任务哈希）按在线时长与已验证任务赚 vKAI，每 3.5 天结算一次；Light Node（浏览器插件，无需 GPU）与 Signals（Paper）均于 12 月 9 日上线。老用户 ZeroNode/Provider/KaiNode 的余额已保留，可在官网查询，异议须在首次看到结果后 14 天内、且不晚于 TGE 提出。注意：vKAI 兑换 KAI 的比例尚未公布、TGE 日期未定；节点软件须从官网下载并核对签名校验和；只认官方域名 kaisar.io，不索要私钥/助记词（节点密钥不出设备），谨防仿冒。',
+    desc_en: '~30 minutes to start + ongoing uptime · zero cost on testnet (desktop node software is free; electricity is on you): Kaisar, a trading-signal verification network, opened Beta Season 0 on Nov 24, 2026, with Epoch #1 starting the same day. Running a desktop node — as a Provider supplying compute or a Checker re-running task hashes — earns vKAI for proven uptime and verified tasks, settled every 3.5 days. The Light Node (browser extension, no GPU needed) and Signals (Paper) both open Dec 9. Legacy ZeroNode, Provider and KaiNode balances are preserved and can be checked on the official site; disputes must be raised within 14 days of first seeing a result and no later than TGE. Note: the vKAI-to-KAI conversion ratio is unpublished and the TGE date is unannounced. Download node software only from the official site and verify the signed checksums. Official domain only: kaisar.io. Never share private keys/mnemonics — node keys never leave your device. Beware of fakes.',
+    deadline: '',
+    tags: [
+      { zh: '测试网交互', en: 'Testnet' },
+      { zh: '潜在空投（vKAI 兑换 KAI，比例待公布）', en: 'Potential airdrop (vKAI converts to KAI, ratio TBA)' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: '0 资金（测试网，电费自理）', en: 'Zero cost (testnet, electricity on you)' }
+    ],
+    link: 'https://kaisar.io',
+    checklist_zh: [
+      '打开官网 kaisar.io 通读规则与路线图（认准官方域名，只用官网入口下载节点软件，勿点第三方空投链接）',
+      '老用户先在官网查询 legacy 奖励余额（ZeroNode/Provider/KaiNode），有异议在首次看到结果后 14 天内提出',
+      '下载桌面节点软件（Windows/macOS/Linux，核对签名校验和），按预检结果选 Provider 或 Checker 角色',
+      '在 Kaisar App 扫码绑定 Kaisar ID，保持节点在线、完成已验证任务，每 3.5 天在 Node Hub 查看 vKAI 结算',
+      '12 月 9 日留意 Signals（Paper）与 Light Node 上线，用浏览器插件每日签到赚 XP；等官方公布 vKAI→KAI 兑换比例与 TGE 日期，不买任何自称 KAI 的代币'
+    ],
+    checklist_en: [
+      'Open the official site kaisar.io and read the rules and roadmap (verify the official domain; download node software only from the official entry, never third-party airdrop links)',
+      'Legacy users: check your legacy rewards balance on the official site (ZeroNode, Provider or KaiNode) and raise any dispute within 14 days of first seeing the result',
+      'Download the desktop node software (Windows, macOS or Linux; verify the signed checksums) and pick the Provider or Checker role from the preflight check',
+      'Link your Kaisar ID by scanning the QR code in the Kaisar App, keep the node online, complete verified tasks, and check your vKAI settlement in Node Hub every 3.5 days',
+      'Watch for Signals (Paper) and the Light Node on Dec 9, check in daily with the browser extension to earn XP, and wait for the official vKAI-to-KAI conversion ratio and TGE date — never buy any token claiming to be KAI'
+    ],
+    checklist_links: ['https://kaisar.io', 'https://kaisar.io', 'https://kaisar.io', '', 'https://kaisar.io']
+  },
+  {
     id: 'airdrop-20261130-ghostdrive',
     name_zh: 'Ghostdrive 测试网积分（隐私存储 + AI 记忆链，9.63% 社区分配，主网 2027 年 3 月 6 日）',
     name_en: 'Ghostdrive Testnet Points (Private Storage + AI Memory Chain, 9.63% Community Allocation, Mainnet Mar 6, 2027)',
@@ -162,36 +192,6 @@ window.TOKVS_AIRDROPS = [
       'Make sure you complete at least one Aura dApp transaction; optionally enter the Token Quest before its Nov 30 deadline, watch official announcements for snapshot and claim rules, and do not buy paid Boosters'
     ],
     checklist_links: ['https://beta.auralaunch.org/incentives', 'https://beta.auralaunch.org/incentives', '', '', '']
-  },
-  {
-    id: 'airdrop-20261116-vibevibe',
-    name_zh: 'VIBEVIBE 测试网（Robinhood Chain，5% 总量测试网奖励池）',
-    name_en: 'VIBEVIBE Testnet (Robinhood Chain, 5% of Supply for Testnet Rewards)',
-    desc_zh: '约 30 分钟上手 + 持续测试网操作 · 测试网 0 资金（免费测试 ETH）：Seedify 团队做的 Robinhood Chain 无许可发币平台 vibe/vibe，测试网已上线（Season 0 进行中）；官方代币经济确认测试网用户与创作者共分 5% 总量（5000 万枚 VIBEVIBE），另有 25% 分给 SPARK 持币者（快照尚未进行，在 11 月 12 日公售之后）；TGE 预计 11 月，确切日期与个人分配公式均未公布。注意：测试网不需要持有 SPARK；公售需 KYC 且有地域限制，与测试网奖励是两回事；只用免费测试 ETH，不索要私钥/助记词，只认官方域名 vibevibe.fun / testnet.vibevibe.fun，谨防仿冒。',
-    desc_en: '~30 minutes to start + ongoing testnet activity · zero cost on testnet (free test ETH): vibe/vibe, a permissionless token launchpad on Robinhood Chain from the Seedify team, has its testnet live (Season 0 in progress). Official tokenomics reserve 5% of supply (50M VIBEVIBE) for testnet users and builders, plus 25% for SPARK holders (snapshot not yet taken — it follows the Nov 12 public sale). TGE is expected in November, but the exact date and the per-user allocation formula are unannounced. Note: testnet participation does not require holding SPARK; the public sale needs KYC, has geographic restrictions, and is separate from testnet rewards. Only free test ETH is used; never share private keys/mnemonics. Official domains only: vibevibe.fun / testnet.vibevibe.fun — beware of fakes.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（5% 已确认分配）', en: 'Potential airdrop (5% allocation confirmed)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
-    ],
-    link: 'https://testnet.vibevibe.fun',
-    checklist_zh: [
-      '打开官方测试网 testnet.vibevibe.fun（认准官方域名，勿点第三方空投链接）',
-      '在钱包添加 Robinhood Chain 测试网（链 ID 46630），并从官方水龙头领免费测试 ETH',
-      '用全新测试钱包连接测试网，体验发币、交易与项目创建功能',
-      '参与 Season 0 活动，留意官方排行榜与毕业空投注册（vibevibe.fun/airdrops）',
-      '留意官方公布的 TGE 日期与个人分配规则，不轻信非官方代币合约'
-    ],
-    checklist_en: [
-      'Open the official testnet testnet.vibevibe.fun (verify the official domain; do not click third-party airdrop links)',
-      'Add the Robinhood Chain Testnet (chain ID 46630) to your wallet and claim free test ETH from the official faucet',
-      'Connect with a fresh test wallet and try token launches, trading and project creation',
-      'Take part in Season 0 and watch the official leaderboards and graduation-airdrop registration (vibevibe.fun/airdrops)',
-      'Watch official announcements for the TGE date and per-user allocation rules — do not trust unofficial token contracts'
-    ],
-    checklist_links: ['https://testnet.vibevibe.fun', 'https://faucet.testnet.chain.robinhood.com', '', 'https://vibevibe.fun/airdrops', '']
   },
   {
     id: 'airdrop-20261112-grass-stage2',
