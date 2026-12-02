@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261203-variational',
+    name_zh: 'Variational VAR 空投注册（全球第二大永续 DEX，32% 总量创世空投，2027 年 2 月 27 日截止签署）',
+    name_en: 'Variational VAR Airdrop Registration (World\'s Second-Largest Perp DEX, 32% of Supply in Genesis Airdrop, Sign by Feb 27, 2027)',
+    desc_zh: '约 20 分钟核对 + 注册签署 · 仅限老参与者（须至少 1 个 Omni 积分；新用户现在交易仍可赚积分，但 TGE 目标为 2026 年四季度、时间已非常紧迫）：去中心化永续合约交易所 Variational（Arbitrum 上的 Omni 应用，24 小时交易量约 35.8 亿美元、全球第二大永续 DEX）12 月 1 日开放 VAR 空投注册，32% 的 VAR 总量作创世空投、TGE 时全额解锁，按积分比例分配；须在 Omni 应用内完成注册并签署空投条款，截止 2027 年 2 月 27 日 00:00（UTC），逾期未签视为放弃；官方即将公布首批截止日，在此之前签署的在 TGE 当天到账，其余分第二批发放；代币自动发到注册钱包，无需另行领取。注意：美国、加拿大、中国、中国台湾等地区用户被排除在外，用 VPN 绕过会取消资格；项目方可能要求身份验证，持积分不保证一定获配；新用户参与须用真实资金在 Omni 交易（杠杆最高 50 倍，有亏损甚至爆仓风险）；11 月刚完成 1.1 亿美元 B 轮融资、估值 15 亿美元（Bain Capital Crypto 领投）。只认官方应用 omni.variational.io，不索要私钥/助记词，谨防仿冒注册页。',
+    desc_en: '~20 minutes to check + register and sign · existing participants only (at least 1 Omni point required; new users can still earn points by trading, but the TGE is targeted for Q4 2026 so time is very tight): Variational, a decentralized perpetuals exchange (its Omni app on Arbitrum does about $3.58B in 24-hour volume, the world\'s second-largest perp DEX), opened VAR airdrop registration on Dec 1, 2026. 32% of the VAR supply goes to the genesis airdrop, fully unlocked at TGE and split in proportion to points. You must register and sign the airdrop terms inside the Omni app by 00:00 UTC on Feb 27, 2027 — missing it forfeits the allocation. An initial cutoff will be announced soon; those who sign before it receive tokens on TGE day, the rest in a second wave. Tokens are sent automatically to the registered wallet — no separate claim step. Note: users in the US, Canada, China, Taiwan and other restricted regions are excluded, and using a VPN to bypass this voids the reward; identity verification may be required and holding points does not guarantee an allocation. New users must trade with real funds on Omni (leverage up to 50x, with a real risk of losses or liquidation). Variational raised $110M in a Series B at a $1.5B valuation in November 2026 (led by Bain Capital Crypto). Official app only: omni.variational.io. Never share private keys/mnemonics; beware of fake registration pages.',
+    deadline: '2027-02-27',
+    tags: [
+      { zh: '空投注册', en: 'Airdrop registration' },
+      { zh: '仅限老参与者（Omni 积分 ≥1）', en: 'Existing participants only (Omni points ≥ 1)' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: '真实资金交易（杠杆最高 50 倍，有亏损风险）', en: 'Real funds to trade (leverage up to 50x, loss risk)' }
+    ],
+    link: 'https://omni.variational.io',
+    checklist_zh: [
+      '打开官方应用 omni.variational.io（认准官方域名，只用应用内入口，勿点私信或第三方注册链接）',
+      '连接在 Omni 交易时用的同一钱包，在积分仪表盘确认至少有 1 个 Variational 积分（无积分则无资格）',
+      '在应用内找到 VAR 空投条款（VAR Airdrop Program Terms and Conditions），通读资格、地区限制与两批发放规则',
+      '在 2027 年 2 月 27 日 00:00（UTC）前完成注册并用钱包签署条款；尽量赶在官方即将公布的首批截止前签署，以便 TGE 当天到账',
+      '签署后等官方公布 TGE 日期与首批截止日；代币自动发到注册钱包，全程不买任何自称 VAR 的代币、不点任何领取页面'
+    ],
+    checklist_en: [
+      'Open the official app omni.variational.io (verify the official domain; use only the in-app entry, never registration links from DMs or third parties)',
+      'Connect the same wallet you traded with on Omni and check the points dashboard to confirm at least 1 Variational point (no points means no eligibility)',
+      'Find the VAR Airdrop Program Terms and Conditions in the app and read the eligibility rules, regional restrictions and two-wave distribution carefully',
+      'Register and sign the terms with your wallet before 00:00 UTC on Feb 27, 2027; aim to sign before the initial cutoff the team is about to announce so tokens arrive on TGE day',
+      'After signing, wait for the official TGE date and initial cutoff; tokens are sent automatically to the registered wallet — never buy any token claiming to be VAR and never open any claim page'
+    ],
+    checklist_links: ['https://omni.variational.io', 'https://omni.variational.io', 'https://omni.variational.io', '', 'https://omni.variational.io']
+  },
+  {
     id: 'airdrop-20261201-kaisar',
     name_zh: 'Kaisar Beta Season 0 节点挖矿（交易信号验证网络，跑节点赚 vKAI，TGE 按公布比例兑换 KAI）',
     name_en: 'Kaisar Beta Season 0 Node Mining (Trading-Signal Verification Network, Earn vKAI, Converts to KAI at TGE)',
@@ -162,36 +192,6 @@ window.TOKVS_AIRDROPS = [
       'Optionally launch your own mission token — 500 points if it lifts off with at least five other wallets backing it — or buy test $T0 and stake it to share the 5,000-point daily staking pool (capped at 1,000 points per wallet per day)'
     ],
     checklist_links: ['https://testnet.tzer0.fun/points', '', '', '', '']
-  },
-  {
-    id: 'airdrop-20261119-aura-protocol',
-    name_zh: 'Aura Protocol Airdrop ZERO（LitVM 测试网，1.5 亿 AURA 奖励池）',
-    name_en: 'Aura Protocol Airdrop ZERO (LitVM Testnet, 150M AURA Pool)',
-    desc_zh: '约 30 分钟上手 + 持续测试网操作 · 测试网 0 资金（免费测试 zkLTC）：LitVM 上的硬件与 RWA 项目发行平台 Aura Protocol 激励测试网进行中，最终轮 Bonus Epoch 已开放；官方文档确认 Airdrop ZERO 共分配 1.5 亿枚 AURA（总量 30%），其中 Bonus Epoch 占 1500 万枚；每笔测试网交易得 15 分，质押、投票、社交任务与每日签到也可赚分，完成人性验证得 5000 分；快照资格要求至少 10000 分 + 绑定 X 账号 + 至少 1 笔 dApp 交易，低于 10000 分无奖励。注意：AURA 尚未发行，合约地址待公布，快照与领取日期均未公布，积分与 AURA 不是 1:1 兑换；官方明确付费 Booster（1–4 美元/级，Arbitrum 主网 ETH 支付）非必需且不保证换成代币，建议跳过付费项；项目未公布团队与审计信息，只认官方域名 auralaunch.org / beta.auralaunch.org，不索要私钥/助记词，谨防同名仿冒项目。',
-    desc_en: '~30 minutes to start + ongoing testnet activity · zero cost on testnet (free test zkLTC): Aura Protocol, a launchpad for hardware and RWA projects on LitVM, runs an incentivized testnet with the final Bonus Epoch now open. Official docs confirm Airdrop ZERO allocates 150M AURA (30% of supply), with 15M AURA in the Bonus Epoch. Each testnet transaction earns 15 points; staking, voting, social tasks and daily logins also earn points, and the humanity check is worth 5,000 points. Snapshot eligibility requires at least 10,000 points, a linked X account and at least one dApp transaction — below 10,000 points there is no reward. Note: AURA is not live yet, the contract address is TBA, and snapshot and claim dates are unannounced; points do not convert 1:1 into AURA. The official docs say paid Boosters ($1–$4 per level, paid in ETH on Arbitrum One mainnet) are not required and do not guarantee tokens — skip the paid items. The project names no team and no audit; official domains only: auralaunch.org / beta.auralaunch.org. Never share private keys/mnemonics; beware of lookalike projects also called Aura.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（1.5 亿 AURA 已确认分配）', en: 'Potential airdrop (150M AURA allocation confirmed)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
-    ],
-    link: 'https://beta.auralaunch.org/incentives',
-    checklist_zh: [
-      '打开官方激励页 beta.auralaunch.org/incentives（认准官方域名 auralaunch.org，勿点同名仿冒项目链接）',
-      '在钱包添加 LitVM LiteForge 测试网（链 ID 4441，gas 代币 zkLTC），从激励页水龙头领免费测试 zkLTC',
-      '连接钱包并绑定 X 账号，完成人性验证（5000 分），领取每日签到奖励',
-      '做测试网交易（质押、投票、参与测试发售或部署代币），每笔得 15 分，持续累积至 10000 分以上',
-      '确保至少完成 1 笔 Aura dApp 交易；可选参加 11 月 30 日截止的 Token Quest，留意官方公布的快照与领取规则，不买付费 Booster'
-    ],
-    checklist_en: [
-      'Open the official incentives page beta.auralaunch.org/incentives (verify the official domain auralaunch.org; do not click lookalike projects also called Aura)',
-      'Add the LitVM LiteForge testnet to your wallet (chain ID 4441, gas token zkLTC) and claim free test zkLTC from the faucet on the incentives page',
-      'Connect your wallet, link your X account, complete the humanity check (5,000 points) and claim the daily login bonus',
-      'Do testnet transactions (stake, vote, join test sales or deploy a token) at 15 points each and keep accumulating past 10,000 points',
-      'Make sure you complete at least one Aura dApp transaction; optionally enter the Token Quest before its Nov 30 deadline, watch official announcements for snapshot and claim rules, and do not buy paid Boosters'
-    ],
-    checklist_links: ['https://beta.auralaunch.org/incentives', 'https://beta.auralaunch.org/incentives', '', '', '']
   },
   {
     id: 'airdrop-20261112-grass-stage2',
