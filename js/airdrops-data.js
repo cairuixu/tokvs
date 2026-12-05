@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261206-orbinum',
+    name_zh: 'Orbinum ORB 积分 Season 1（隐私 Layer 1 测试网，2000 万 ORB、2% 总量按积分分配）',
+    name_en: 'Orbinum ORB Credits Season 1 (Privacy Layer 1 Testnet, 20M ORB, 2% of Supply Shared by Credits)',
+    desc_zh: '约 30 分钟上手 + 每周测试网操作 · 测试网 0 资金（水龙头每 24 小时送 5 枚测试 ORB）：隐私 Layer 1 链 Orbinum（零知识屏蔽池 + 选择性披露）的公开测试网已上线，Season 1：Genesis Community 自 2026 年 3 月 13 日进行中、主网上线前 14 天截止；2000 万枚 ORB（总量 2%）按 ORB Credits 占比分配，TGE 解锁 20%、其余 80% 六个月线性释放。积分来自 4 个测试网任务（Shield、私人转账、Unshield、选择性披露，每周最多 3 次、每天 1 次，每次 15–20 积分）、社交任务、每周连签、每日转盘、推荐与测验，完成验证一次性 +30 积分。注意：积分不是代币、不能保证兑换，TGE 日期与主网上线时间均未公布；测试网任务需连接钱包并签消息（链下），不索要私钥/助记词；只认官方域名 orbinum.network，谨防仿冒。',
+    desc_en: '~30 minutes to start + weekly testnet activity · zero cost on testnet (faucet gives 5 test ORB every 24 hours): Orbinum, a privacy Layer 1 chain (zero-knowledge shielded pools plus selective disclosure), has its public testnet live. Season 1: Genesis Community has run since Mar 13, 2026 and closes 14 days before mainnet. 20,000,000 ORB (2% of supply) is shared in proportion to ORB Credits, with 20% unlocked at TGE and the remaining 80% vesting linearly over six months. Credits come from four testnet quests (Shield, Private Transfer, Unshield, Selective Disclosure — up to three times per week, once per day, 15–20 credits each), social quests, weekly streaks, a daily wheel, referrals and quizzes; full verification adds a one-time 30 credits. Note: credits are not tokens and conversion is not guaranteed; the TGE and mainnet dates are unannounced. Testnet quests need a connected wallet and message signing (off-chain). Never share private keys/mnemonics. Official domain only: orbinum.network — beware of fakes.',
+    deadline: '',
+    tags: [
+      { zh: '测试网交互', en: 'Testnet' },
+      { zh: '潜在空投（2000 万 ORB，2% 总量）', en: 'Potential airdrop (20M ORB, 2% of supply)' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
+    ],
+    link: 'https://orbinum.network',
+    checklist_zh: [
+      '打开官网 orbinum.network 通读规则与 Season 1 说明（认准官方域名，只用官网入口，勿点第三方空投链接）',
+      '连接浏览器钱包并完成验证（一次性 +30 积分），从官方水龙头领 5 枚测试 ORB（每 24 小时一次）',
+      '做 4 个测试网任务：Shield 至少 1 枚 ORB 进池、私人转账、Unshield、提交披露密钥（每周最多 3 次、每天 1 次，每次 15–20 积分）',
+      '做社交任务、每周连签与每日转盘攒积分，邀请真实用户得推荐奖励；只用测试 ORB，不买任何自称 ORB 的代币',
+      '留意主网上线公告：Season 1 在主网上线前 14 天截止，随后快照；TGE 解锁 20%，其余 80% 六个月线性释放'
+    ],
+    checklist_en: [
+      'Open the official site orbinum.network and read the rules and Season 1 details (verify the official domain; use only the official entry, never third-party airdrop links)',
+      'Connect a browser wallet and complete verification (a one-time +30 credits), then claim 5 test ORB from the official faucet (once every 24 hours)',
+      'Do the four testnet quests: Shield at least 1 ORB into the pool, Private Transfer, Unshield, and submit a disclosure key (up to three times per week, once per day, 15–20 credits each)',
+      'Earn more with social quests, weekly streaks and the daily wheel, and invite real users for referral rewards; use test ORB only — never buy any token claiming to be ORB',
+      'Watch for the mainnet announcement: Season 1 closes 14 days before mainnet, followed by a snapshot; 20% unlocks at TGE and the other 80% vests linearly over six months'
+    ],
+    checklist_links: ['https://orbinum.network', 'https://orbinum.network', '', '', 'https://orbinum.network']
+  },
+  {
     id: 'airdrop-20261203-variational',
     name_zh: 'Variational VAR 空投注册（全球第二大永续 DEX，32% 总量创世空投，2027 年 2 月 27 日截止签署）',
     name_en: 'Variational VAR Airdrop Registration (World\'s Second-Largest Perp DEX, 32% of Supply in Genesis Airdrop, Sign by Feb 27, 2027)',
@@ -162,36 +192,6 @@ window.TOKVS_AIRDROPS = [
       'Read the official airdrop page for the genesis allocation and unlock rules, check your voucher balance in the explorer, and watch for voucher trading to open; never buy any token claiming to be FLOP and never open any claim page'
     ],
     checklist_links: ['https://flop.finance/testnet', 'https://testnet.flopscan.io', '', 'https://docs.flop.network', 'https://flop.finance/airdrop']
-  },
-  {
-    id: 'airdrop-20261121-tzero',
-    name_zh: 'Tzero Pre-flight 积分 Season 0（Zero 链首个发币平台，5% 总量测试网奖励）',
-    name_en: 'Tzero Pre-flight Points Season 0 (First Launchpad on Zero, 5% of Supply for Testnet)',
-    desc_zh: '约 30 分钟上手 + 持续测试网操作 · 测试网 0 资金（免费测试 ETH，Base Sepolia）：LayerZero 自有 Layer 1 区块链 Zero 的首个发币平台 Tzero 的积分计划 Pre-flight Season 0 进行中，官方确认 11% 的 $T0 总量预留给用户，其中 Season 0（测试网）占 5%、后续主网季占 6%；积分按钱包占比分配，单个钱包上限为总量 0.1%，至少 500 分才有资格，快照日期尚未公布（将提前 7 天通知），快照前有公开的反女巫审查，积分在快照前均为暂定。注意：Zero 主网定于 11 月 30 日上线，Tzero 将在主网开放部署后迁移；$T0 尚未发行，合约地址待公布；做任务只用免费测试 ETH，不索要私钥/助记词，只认官方域名 tzer0.fun / testnet.tzer0.fun，谨防仿冒（注意域名是 tzer0 不是 t0）。',
-    desc_en: '~30 minutes to start + ongoing testnet activity · zero cost on testnet (free test ETH on Base Sepolia): Tzero, the first token launchpad on Zero — LayerZero\'s own Layer 1 blockchain — runs its Pre-flight Points Season 0. The team confirms 11% of the $T0 supply is reserved for users: 5% for Season 0 (testnet) and 6% for later mainnet seasons. Points are shared among eligible wallets in proportion to points, capped at 0.1% of supply per wallet, with a 500-point minimum to qualify. The snapshot date is unannounced (7 days\' notice promised) and a public anti-Sybil review runs before it; all points are provisional until the snapshot. Note: Zero mainnet is set for Nov 30, 2026, and Tzero plans to migrate once deployment opens; $T0 is not live yet and the contract address is TBA. Only free test ETH is used; never share private keys/mnemonics. Official domains only: tzer0.fun / testnet.tzer0.fun — beware of lookalikes (the domain is tzer0, not t0).',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（5% 已确认分配）', en: 'Potential airdrop (5% allocation confirmed)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
-    ],
-    link: 'https://testnet.tzer0.fun/points',
-    checklist_zh: [
-      '打开官方积分页 testnet.tzer0.fun/points（认准官方域名 tzer0.fun，勿点第三方空投链接）',
-      '在钱包添加 Base Sepolia 测试网，连接钱包后记下仪表盘上的钱包代码（T0-XXXX 格式），并从官方水龙头领免费测试 ETH',
-      '完成 Signal 任务：在 X 上回复或引用官方 Season 0 公告并附上钱包代码（+200 分），关注 @T0dotfun 并在仪表盘确认（+100 分）',
-      '做 Fuel 任务：买入看好的任务代币并持有 60 分钟，每 1 测试 ETH 得 1000 分（每天每钱包最多 1 ETH 计入）；或在任务起飞前支持它赚 Crew 加成（每个 +150 分，每天最多 5 个）',
-      '可选：自己发一个任务代币，凑够 5 个以上其他钱包支持并起飞可得 500 分；或买入测试 $T0 并质押，每天分享 5000 分质押池（每钱包每天上限 1000 分）'
-    ],
-    checklist_en: [
-      'Open the official points page testnet.tzer0.fun/points (verify the official domain tzer0.fun; do not click third-party airdrop links)',
-      'Add the Base Sepolia testnet to your wallet, connect it, note the wallet code on the dashboard (format T0-XXXX), and claim free test ETH from the official faucet',
-      'Do the Signal tasks: reply to or quote the official Season 0 announcement on X with your wallet code (+200 points), then follow @T0dotfun and confirm it on the dashboard (+100 points)',
-      'Do Fuel tasks: buy mission tokens and hold for 60 minutes to earn 1,000 points per 1 test ETH (up to 1 ETH counted per wallet per day); or back missions before liftoff for Crew bonuses (+150 points each, up to 5 per day)',
-      'Optionally launch your own mission token — 500 points if it lifts off with at least five other wallets backing it — or buy test $T0 and stake it to share the 5,000-point daily staking pool (capped at 1,000 points per wallet per day)'
-    ],
-    checklist_links: ['https://testnet.tzer0.fun/points', '', '', '', '']
   },
   {
     id: 'airdrop-20261112-grass-stage2',
