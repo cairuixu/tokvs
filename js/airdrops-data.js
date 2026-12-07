@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261208-ondo-perps',
+    name_zh: 'Ondo Perps Season 1 奖励领取（12 月 7 日开启，12 月 28 日截止；OPAIPon 或 USDC，2027 年 1 月 7 日发放）',
+    name_en: 'Ondo Perps Season 1 Reward Claim (Opened Dec 7, Closes Dec 28; OPAIPon or USDC, Dropping Jan 7, 2027)',
+    desc_zh: '约 10 分钟核对 + 连接钱包领取 · 0 新增资金（仅 gas）：仅限 11 月 30 日 23:59（UTC）快照前在 Ondo Perps 赚过积分的老用户；Season 1 累计交易量 310 亿美元、18700 个钱包获积分，领取窗口 12 月 7 日开启、三周后（约 12 月 28 日）关闭，逾期未领作废。奖励为 OPAIPon（提供 Pre-IPO OpenAI 经济敞口的代币化票据，不是 OpenAI 股权、Ondo 与 OpenAI 无关联）或 USDC，2027 年 1 月 7 日发放到账，领取时才揭示具体奖励。注意：美国、巴拿马等地区用户被排除；领取入口只在官网 ondo.foundation 公布，不索要私钥/助记词，谨防仿冒领取页。Season 2 已从 12 月 1 日起计分，每周 30 万美元 USDC 池按交易量/流动性/持仓发放，参与 Season 2 须用真实资金在 Ondo Perps 交易（永续合约，有亏损甚至爆仓风险）。',
+    desc_en: '~10 minutes to check + connect wallet to claim · no new funds (gas only): for existing users only — those who earned Ondo Perps points before the Nov 30 snapshot at 23:59 UTC. Season 1 did $31B in cumulative volume with 18,700 wallets earning points; the claim window opened Dec 7 and closes three weeks later (around Dec 28), and unclaimed rewards are forfeited. Rewards are OPAIPon (a tokenized note giving pre-IPO OpenAI economic exposure — not OpenAI equity, and Ondo has no affiliation with OpenAI) or USDC, dropping to wallets on Jan 7, 2027; the exact reward is revealed during the claim. Note: users in the US, Panama and other restricted regions are excluded. The claim link is shared only on the official site ondo.foundation. Never share private keys/mnemonics; beware of fake claim pages. Season 2 has counted trades since Dec 1, with a weekly $300,000 USDC pool paid for volume, liquidity and open interest — joining Season 2 means trading with real funds on Ondo Perps (perpetuals carry a real risk of losses or liquidation).',
+    deadline: '2026-12-28',
+    tags: [
+      { zh: '空投领取', en: 'Airdrop claim' },
+      { zh: '仅限老参与者（Season 1 积分）', en: 'Existing participants only (Season 1 points)' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: 'OPAIPon 或 USDC 发放', en: 'Paid in OPAIPon or USDC' }
+    ],
+    link: 'https://ondo.foundation',
+    checklist_zh: [
+      '打开 Ondo Foundation 官网 ondo.foundation（只认官网入口，领取链接只在官网公布，勿点私信、回复或广告里的领取链接）',
+      '确认在 11 月 30 日 23:59（UTC）快照前赚过 Ondo Perps 积分（无积分则无资格；美国、巴拿马等地区用户被排除）',
+      '在官网公布的领取入口提交领取申请，按提示完成领取（奖励在领取时揭示：OPAIPon 或 USDC，2027 年 1 月 7 日发放到账）',
+      '在 12 月 28 日窗口关闭前完成领取，逾期未领作废；核对钱包到账，不要买入任何自称 ONDO 空投的代币',
+      '想继续参与 Season 2：自 12 月 1 日起的交易已计分，每周 30 万美元 USDC 池按交易量/流动性/持仓发放；只用能承受损失的资金交易永续合约'
+    ],
+    checklist_en: [
+      'Open the official Ondo Foundation site ondo.foundation (verify the official domain; the claim link is published only there — never click claim links from DMs, replies or ads)',
+      'Confirm you earned Ondo Perps points before the Nov 30 snapshot at 23:59 UTC (no points means no eligibility; users in the US, Panama and other restricted regions are excluded)',
+      'Submit the claim through the portal published on the official site and follow the prompts (the reward — OPAIPon or USDC — is revealed during the claim and drops to your wallet on Jan 7, 2027)',
+      'Finish before the window closes on Dec 28; unclaimed rewards are forfeited. Verify the credit in your wallet and never buy any token claiming to be an ONDO airdrop',
+      'To keep playing Season 2: trades since Dec 1 already count, and a weekly $300,000 USDC pool pays for volume, liquidity and open interest — only trade perpetuals with funds you can afford to lose'
+    ],
+    checklist_links: ['https://ondo.foundation', 'https://ondo.foundation', 'https://ondo.foundation', '', 'https://ondoperps.xyz']
+  },
+  {
     id: 'airdrop-20261206-orbinum',
     name_zh: 'Orbinum ORB 积分 Season 1（隐私 Layer 1 测试网，2000 万 ORB、2% 总量按积分分配）',
     name_en: 'Orbinum ORB Credits Season 1 (Privacy Layer 1 Testnet, 20M ORB, 2% of Supply Shared by Credits)',
@@ -222,35 +252,5 @@ window.TOKVS_AIRDROPS = [
       'Finish before Jan 22, 2027; the window may close early, so do not leave it to the last day'
     ],
     checklist_links: ['https://app.grass.io/dashboard', '', '', '', '']
-  },
-  {
-    id: 'airdrop-20261111-standx',
-    name_zh: 'StandX DUSD 空投领取（取消发币，改发稳定币 DUSD，12 月 31 日截止）',
-    name_en: 'StandX DUSD Airdrop Claim (Token Cancelled, Paid in DUSD Stablecoin, Closes Dec 31)',
-    desc_zh: '约 10 分钟核对 + 连接钱包领取 · 0 新增资金（仅 gas）：仅限 StandX 老参与者——在 StandX 攒过积分或通过 Kaito 计划获分配的用户；项目 10 月 15 日宣布取消发币、改为一次性发放 DUSD 稳定币（无锁仓），领取窗口 11 月 2 日至 12 月 31 日 08:00（UTC），逾期未领作废；最终提现与 DUSD 赎回截止 2027 年 1 月 31 日。注意：新用户无法参与，分配额以官方查询页为准，官方明确不会通过私信索要助记词、不收解锁费；只认官方域名 standx.com，不索要私钥/助记词，谨防仿冒领取站。',
-    desc_en: '~10 minutes to check + connect wallet to claim · no new funds (gas only): for existing StandX participants only — users who earned StandX points or received an allocation through the Kaito program. The project announced on Oct 15 it will not launch a token and will instead pay a one-time DUSD stablecoin distribution with no lockup; the claim window runs Nov 2 to Dec 31, 08:00 UTC, and unclaimed allocations expire. Final withdrawals and DUSD redemptions end Jan 31, 2027. Note: new users cannot join; amounts follow the official checker. The team will never DM you for a seed phrase or charge a fee to unlock a claim. Official domain only: standx.com, never share private keys/mnemonics; beware of fake claim sites.',
-    deadline: '2026-12-31',
-    tags: [
-      { zh: '空投领取', en: 'Airdrop claim' },
-      { zh: '仅限老参与者', en: 'Existing participants only' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 新增资金', en: 'No new funds' }
-    ],
-    link: 'https://standx.com/airdrop',
-    checklist_zh: [
-      '直接在浏览器输入 standx.com/airdrop 打开官方领取页（勿点私信、回复或广告里的领取链接）',
-      '连接在 StandX 活动时用的同一钱包（BNB Chain 或 Solana），核对 DUSD 分配额',
-      '在 12 月 31 日 08:00（UTC）前提交领取，确认 DUSD 到账',
-      '如需换回 USDT，按官方门户指引在 2027 年 1 月 31 日前完成赎回申请',
-      '全程不向任何人提供助记词/私钥，不付任何“解锁费”'
-    ],
-    checklist_en: [
-      'Type standx.com/airdrop into your browser to open the official claim page (never click claim links from DMs, replies or ads)',
-      'Connect the same wallet you used on StandX (BNB Chain or Solana) and check your DUSD allocation',
-      'Submit the claim before Dec 31, 08:00 UTC and confirm the DUSD credit',
-      'To convert back to USDT, follow the official portal and submit the redemption request before Jan 31, 2027',
-      'Never share your seed phrase or private key with anyone, and never pay any “unlock fee”'
-    ],
-    checklist_links: ['https://standx.com/airdrop', '', '', '', '']
   },
 ];
