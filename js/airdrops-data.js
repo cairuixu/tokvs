@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261210-cardinal',
+    name_zh: 'Cardinal Season 2 测试网交易竞赛（第二轮，12 月 14 日截止；3 万 DRV 奖池，含 RWA 市场）',
+    name_en: 'Cardinal Season 2 Testnet Trading Competition (Round 2, Closes Dec 14; 30,000 DRV Prize Pool, Now With RWA Markets)',
+    desc_zh: '约 30 分钟上手 + 一周内交易操作 · 0 资金（测试网免费资金）：Derive 支持的收益型永续合约交易所 Cardinal 的 Season 2 测试网交易竞赛，第二轮 12 月 7 日至 12 月 14 日 17:00（UTC），余额每周重置、人人同一起跑线；交易 BTC、NVDA、ANT、XAUT 等市场的 Long/Short/Range 仓位，无清算价、无到期日；两轮共 3 万枚 DRV 奖池（每轮第一名 5000 DRV），按每轮期末保证金最高、1x/2x/5x/10x 杠杆下单笔最赚钱交易及有效漏洞报告发奖，另有 4500 DRV 漏洞赏金池（报告截止 12 月 15 日 17:00 UTC），奖金预计第二轮结束后约一周发放。注意：只有少数钱包能获奖，获奖者可能需要身份验证；奖金数额为官方公布、具体发放时间未确认；一个钱包只许一个参赛账号，女巫/刷保证金会被取消资格；只认官网 cardinal.trading，不索要私钥/助记词，谨防仿冒。',
+    desc_en: '~30 minutes to start + trading during the week · zero cost (free testnet funds): Cardinal, a Yield Perps exchange powered by Derive, is running its Season 2 testnet trading competition. Round 2 runs Dec 7 to Dec 14 at 17:00 UTC, with balances reset each week so everyone starts equal; trade Long, Short and Range positions on BTC, NVDA, ANT, XAUT and more, with no liquidation price and no expiry. The two rounds share a 30,000 DRV prize pool (5,000 DRV for first place each round), paid for the most margin at the end of each round, the most profitable single trades at 1x, 2x, 5x and 10x leverage, and valid bug reports, plus a 4,500 DRV bug bounty pool (reports due Dec 15 at 17:00 UTC); prizes are expected about a week after Round 2 ends. Note: only a small number of wallets win, winners may need to verify their identity, and the prize amounts are as advertised with the exact delivery date unconfirmed. One wallet per participant — sybil or margin manipulation means disqualification. Official site only: cardinal.trading. Never share private keys/mnemonics; beware of fakes.',
+    deadline: '2026-12-14',
+    tags: [
+      { zh: '测试网交易竞赛', en: 'Testnet trading competition' },
+      { zh: '奖池 3 万 DRV', en: '30,000 DRV prize pool' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
+    ],
+    link: 'https://cardinal.trading',
+    checklist_zh: [
+      '打开官网 cardinal.trading（认准官方域名，只用官网入口，勿点第三方竞赛链接）',
+      '连接自托管钱包（如 Rabby 或 Rainbow），一个钱包只许一个参赛账号',
+      '在 Arbitrum Sepolia 测试网上领取免费测试资金（每轮开始余额重置，第二轮已于 12 月 7 日 17:00 UTC 开跑）',
+      '交易 BTC、NVDA、ANT、XAUT 等市场的 Long/Short/Range 仓位，冲每轮期末保证金榜或 1x/2x/5x/10x 单笔最赚钱交易奖；只用测试资金，不往测试网地址转真钱',
+      '在 12 月 14 日 17:00（UTC）第二轮结束前完成交易；发现漏洞可在 12 月 15 日 17:00（UTC）前通过官方 Discord 开 ticket 报告，奖金预计约一周后发放'
+    ],
+    checklist_en: [
+      'Open the official site cardinal.trading (verify the official domain; use only the official entry, never third-party competition links)',
+      'Connect a self-custody wallet (such as Rabby or Rainbow); one account per wallet',
+      'Claim free testnet funds on Arbitrum Sepolia (balances reset at the start of each round; Round 2 opened Dec 7 at 17:00 UTC)',
+      'Trade Long, Short and Range positions on BTC, NVDA, ANT, XAUT and more, aiming for the end-of-round margin leaderboard or the most profitable single-trade prizes at 1x, 2x, 5x or 10x; use test funds only — never send real funds to a testnet address',
+      'Finish trading before Round 2 ends on Dec 14 at 17:00 UTC; to report a bug, open a ticket in the official Discord before Dec 15 at 17:00 UTC. Prizes are expected about a week after Round 2 ends'
+    ],
+    checklist_links: ['https://cardinal.trading', 'https://cardinal.trading', 'https://cardinal.trading', '', 'https://blog.cardinal.trading/the-cardinal-competition-season-2/']
+  },
+  {
     id: 'airdrop-20261208-ondo-perps',
     name_zh: 'Ondo Perps Season 1 奖励领取（12 月 7 日开启，12 月 28 日截止；OPAIPon 或 USDC，2027 年 1 月 7 日发放）',
     name_en: 'Ondo Perps Season 1 Reward Claim (Opened Dec 7, Closes Dec 28; OPAIPon or USDC, Dropping Jan 7, 2027)',
@@ -222,35 +252,5 @@ window.TOKVS_AIRDROPS = [
       'Read the official airdrop page for the genesis allocation and unlock rules, check your voucher balance in the explorer, and watch for voucher trading to open; never buy any token claiming to be FLOP and never open any claim page'
     ],
     checklist_links: ['https://flop.finance/testnet', 'https://testnet.flopscan.io', '', 'https://docs.flop.network', 'https://flop.finance/airdrop']
-  },
-  {
-    id: 'airdrop-20261112-grass-stage2',
-    name_zh: 'Grass Stage 2 USDC 领取（仅限老参与者，2027 年 1 月 22 日截止）',
-    name_en: 'Grass Stage 2 USDC Claim (Existing Participants Only, Closes Jan 22, 2027)',
-    desc_zh: '约 10 分钟核对 + 连接钱包领取 · 0 新增资金（仅 Solana gas + 每笔 0.15 美元 Turnkey 手续费）：仅限 2024 年 10 月 14 日至 2026 年 6 月 8 日期间分享带宽赚过 Network Points（Epoch 1–19，须大于 0 分）的老用户；奖励按每 Network Point 0.0049 USDC 折算，以 USDC（Solana）发放，不新增发 GRASS 代币，持有 GRASS 不影响资格；领取窗口 2026 年 7 月 22 日至 2027 年 1 月 22 日，逾期未领作废，且全部领完可能提前关闭。注意：新用户无法参与；只认官方仪表盘 app.grass.io/dashboard（奖励条款指定的唯一领取站），不索要私钥/助记词，谨防仿冒领取站。',
-    desc_en: '~10 minutes to check + connect wallet to claim · no new funds (Solana gas only + a $0.15 Turnkey fee per transaction): for existing Grass users only — those who earned Network Points (Epochs 1–19, more than 0 points) by sharing bandwidth between Oct 14, 2024 and Jun 8, 2026. Rewards convert at $0.0049 USDC per Network Point and pay out in USDC on Solana; no new GRASS is minted and holding GRASS does not affect eligibility. The claim window runs Jul 22, 2026 to Jan 22, 2027; unclaimed rewards expire and the window may close early once all allocations are claimed. Note: new users cannot join. Official dashboard only: app.grass.io/dashboard — the only claim site named in the Rewards Terms. Never share private keys/mnemonics; beware of fake claim sites.',
-    deadline: '2027-01-22',
-    tags: [
-      { zh: '空投领取', en: 'Airdrop claim' },
-      { zh: '仅限老参与者', en: 'Existing participants only' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: 'USDC 发放', en: 'Paid in USDC' }
-    ],
-    link: 'https://app.grass.io/dashboard',
-    checklist_zh: [
-      '直接在浏览器输入 app.grass.io/dashboard 打开官方仪表盘（勿点私信、回复或广告里的领取链接）',
-      '登录 Stage 2 分享带宽时用的同一 Grass 账号，核对 USDC 分配额',
-      '确认分配额与到账钱包（Solana），提交领取并支付少量 gas 与 0.15 美元 Turnkey 手续费',
-      '在仪表盘核对 USDC 到账，不要买入 GRASS——持币不影响本次领取资格',
-      '在 2027 年 1 月 22 日前完成领取，窗口可能提前关闭，不要拖到最后一天'
-    ],
-    checklist_en: [
-      'Type app.grass.io/dashboard into your browser to open the official dashboard (never click claim links from DMs, replies or ads)',
-      'Sign in with the same Grass account you used to share bandwidth in Stage 2 and check your USDC allocation',
-      'Confirm the allocation and the receiving wallet (Solana), then submit the claim and pay the small gas fee plus the $0.15 Turnkey fee',
-      'Verify the USDC credit on the dashboard — do not buy GRASS, as holding it does not affect this claim',
-      'Finish before Jan 22, 2027; the window may close early, so do not leave it to the last day'
-    ],
-    checklist_links: ['https://app.grass.io/dashboard', '', '', '', '']
   },
 ];
