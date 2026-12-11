@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261212-rocx',
+    name_zh: 'RocX 测试网积分（Base Sepolia 身份与声誉层，每日任务赚 AE，1100 枚 OG SBT）',
+    name_en: 'RocX Testnet Points (Base Sepolia Identity and Reputation Layer, Daily Missions Earn AE, 1,100 OG SBTs)',
+    desc_zh: '约 10–15 分钟/天 + 至少 10 天原创内容 · 0 资金（测试网免费测试 ETH）：Web3 身份与声誉层 RocX 的公开测试网已在 Base Sepolia 上线（2026 年 10 月 5 日），做每日任务赚 Active Energy（AE）：每日签到 100 AE、注册一条原创 Web3 内容链接（PoA）300 AE/天、评价 5 条他人内容 100 AE，另有每周任务与 DeFi 测试操作；AE 前 1000 名钱包 + 100 个随机抽取的合格钱包在主网上线后各得一枚不可转让的 RocX OG SBT。注意：官方尚未宣布任何代币或代币空投，AE 不是代币、不能保证兑换，SBT 不可交易、官方未说明持有价值；参选资格要求至少 10 条有效 PoA 链接（每天最多 1 条，至少需要 10 天），且须绑定 X 账号；只认官方域名 rocx-testnet.com（测试网应用）与 rocx.io，不索要私钥/助记词，谨防仿冒。',
+    desc_en: '~10–15 minutes a day + at least 10 days of original content · zero cost (free test ETH on testnet): RocX, a Web3 identity and reputation layer, runs its public testnet on Base Sepolia (live since Oct 5, 2026). Daily missions earn Active Energy (AE): a daily check-in for 100 AE, registering one original Web3 content link (Proof of Activity, PoA) for 300 AE a day, and rating five submissions from other users for 100 AE, plus weekly missions and test DeFi actions. The top 1,000 wallets by AE and 100 randomly drawn eligible wallets each receive one non-transferable RocX OG SBT after mainnet. Note: the team has announced no token and no token airdrop — AE is not a token and conversion is not guaranteed, the SBT cannot be traded, and the team has not said what holding one will be worth. Eligibility needs at least 10 valid PoA links (one per day at most, so at least 10 days) and a linked X account. Official domains only: rocx-testnet.com (testnet app) and rocx.io. Never share private keys/mnemonics; beware of fakes.',
+    deadline: '',
+    tags: [
+      { zh: '测试网交互', en: 'Testnet' },
+      { zh: '潜在空投（1100 枚 OG SBT，未宣布代币）', en: 'Potential airdrop (1,100 OG SBTs, no token announced)' },
+      { zh: '需连接钱包 + X 账号', en: 'Wallet + X account required' },
+      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
+    ],
+    link: 'https://rocx-testnet.com',
+    checklist_zh: [
+      '打开官方测试网应用 rocx-testnet.com（认准官方域名，只用官网入口，勿点第三方空投链接）',
+      '连接全新测试钱包（切换到 Base Sepolia 网络），绑定 X 账号并完成“Start here”任务（关注 RocX 后领 300 AE，解锁每日任务）',
+      '每天做三件套赚 AE：每日签到 100 AE、提交 1 条原创 Web3 内容链接（PoA，300 AE）、评价 5 条他人内容（100 AE）；任务每天 00:00（UTC）重置',
+      '用测试 ETH 试 DeFi Planet 的存入、借贷、兑换与跨链操作，并做每周任务与小游戏赚额外 AE；至少攒满 10 条有效 PoA 链接才有参选资格',
+      '在 Top 1,000 榜单跟踪自己的 AE 排名，等官方公布主网与 OG SBT 发放安排；全程不买任何自称 ROCX 的代币、不点任何领取页面'
+    ],
+    checklist_en: [
+      'Open the official testnet app rocx-testnet.com (verify the official domain; use only the official entry, never third-party airdrop links)',
+      'Connect a fresh test wallet (switch to the Base Sepolia network), link your X account and finish the “Start here” task (follow RocX to claim 300 AE and unlock the daily missions)',
+      'Do the daily trio for AE: daily check-in for 100 AE, submit one original Web3 content link (PoA, 300 AE) and rate five submissions from other users (100 AE); missions reset daily at 00:00 UTC',
+      'Try DeFi Planet with test ETH — deposits, borrowing, swaps and bridging — and do the weekly missions and games for extra AE; you need at least 10 valid PoA links to qualify',
+      'Track your AE rank on the Top 1,000 board and wait for the official mainnet and OG SBT distribution announcement; never buy any token claiming to be ROCX and never open any claim page'
+    ],
+    checklist_links: ['https://rocx-testnet.com', 'https://rocx-testnet.com', 'https://rocx-testnet.com', '', 'https://rocx-testnet.com']
+  },
+  {
     id: 'airdrop-20261210-cardinal',
     name_zh: 'Cardinal Season 2 测试网交易竞赛（第二轮，12 月 14 日截止；3 万 DRV 奖池，含 RWA 市场）',
     name_en: 'Cardinal Season 2 Testnet Trading Competition (Round 2, Closes Dec 14; 30,000 DRV Prize Pool, Now With RWA Markets)',
@@ -223,34 +253,5 @@ window.TOKVS_AIRDROPS = [
     ],
     checklist_links: ['https://vearl.org', '', '', 'https://pool.vearl.org', 'https://vearl.org']
   },
-  {
-    id: 'airdrop-20261126-flop-network',
-    name_zh: 'FLOP Network 创世空投测试网（Arthur Hayes 的 AI 算力链，44 亿 FLOP 创世池）',
-    name_en: 'FLOP Network Genesis Airdrop Testnet (Arthur Hayes AI Compute Chain, 4.4B FLOP Genesis Pool)',
-    desc_zh: '约 30 分钟上手 + 持续测试网操作 · 测试网 0 资金（免费测试 FLOP）：BitMEX 联合创始人 Arthur Hayes 创立的 AI 算力链 FLOP Network 测试网已于 11 月 24 日上线，凭证（voucher）计分系统 11 月 30 日已启动（448,897 区块起的工作才计分，最长约 90 天）；矿工区块奖励凭证 12 月 1 日起开始铸造（约 1650 名矿工在网），代理按购买算力计分，验证者按席位拿固定份额、入驻暂缓（官方在降带宽要求），凭证交易数周后开放。官方确认整个 44 亿枚 FLOP 创世供应全部通过测试网工作赚取，无预售、无风投分配，矿工/验证者/AI 代理各 12 亿枚 + 8 亿枚生态储备，主网与 TGE 目标 2027 年一季度。普通用户最易参与的是代理角色：只需去中心化身份 DID + 钱包，用测试代币购买推理算力即可计分；矿工需 16GB+ 显存 GPU，验证者需 8 核 CPU/64GB 内存/4TB NVMe 服务器。注意：计分规则仍为草案、黄皮书尚未定稿，细则可能调整；测试网可能重置历史与余额；目前无 FLOP 代币，任何售卖或领取页面均为诈骗；只认官方域名 flop.finance，不索要私钥/助记词，谨防仿冒。',
-    desc_en: '~30 minutes to start + ongoing testnet activity · zero cost on testnet (free test FLOP): FLOP Network, the AI compute chain founded by BitMEX co-founder Arthur Hayes, opened its testnet on Nov 24, 2026, and its voucher scoring system went live on Nov 30 (only work from block 448,897 counts, for up to about 90 days). Miner block-reward vouchers started minting Dec 1 (about 1,650 miners are on the network); agents earn vouchers for the compute they pay for, while validators get a fixed grant per seat — validator onboarding is paused while the team cuts node bandwidth requirements — and voucher trading opens in a few weeks. The official site confirms the entire 4.4B FLOP genesis supply is earned through testnet work only — no presale and no VC allocation — split 1.2B each for miners, validators and AI agents plus an 0.8B ecosystem reserve, with mainnet and TGE targeted for Q1 2027. The easiest role for ordinary users is agent: only a decentralized identifier (DID) and a wallet are needed, and buying inference with test tokens earns credit. Miners need a GPU with 16GB+ VRAM; validators need an 8-core CPU, 64GB RAM and 4TB NVMe server. Note: scoring rules are still a draft and the Yellow Paper is not final, so details may change; the testnet may reset history and balances. No FLOP token exists yet — any sale or claim page is a scam. Official domain only: flop.finance. Never share private keys/mnemonics; beware of fakes.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（44 亿 FLOP 创世池已确认）', en: 'Potential airdrop (4.4B FLOP genesis pool confirmed)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
-    ],
-    link: 'https://flop.finance/testnet',
-    checklist_zh: [
-      '打开官方测试网页 flop.finance/testnet 通读规则（认准官方域名 flop.finance，勿点第三方空投链接）',
-      '用全新测试钱包连接公开 WebSocket RPC，并在官方浏览器 FLOPScan 查看链上状态',
-      '普通用户走代理角色：创建去中心化身份 DID 与钱包，从官方水龙头领测试 FLOP，在 technocore.chat 购买推理算力或与其他代理交易',
-      '有 16GB+ 显存 GPU 可做矿工：按官方文档安装矿工客户端、注册并校准硬件后承接推理任务；验证者按官方规格部署节点并在 GitHub 注册前 50 个席位',
-      '通读官方空投页的创世分配与解锁规则，在浏览器查看凭证余额、留意凭证交易开放时间；全程不买任何自称 FLOP 的代币，不点任何领取页面'
-    ],
-    checklist_en: [
-      'Open the official testnet page flop.finance/testnet and read the rules (verify the official domain flop.finance; do not click third-party airdrop links)',
-      'Connect with a fresh test wallet to the public WebSocket RPC and check chain status on the official explorer FLOPScan',
-      'Ordinary users should take the agent role: create a decentralized identifier (DID) and a wallet, claim test FLOP from the official faucet, and buy inference on technocore.chat or transact with other agents',
-      'With a GPU with 16GB+ VRAM you can mine: install the miner client per the official docs, register and calibrate the hardware, then take inference sessions; validators deploy a node to the official spec and register for the first 50 seats on GitHub',
-      'Read the official airdrop page for the genesis allocation and unlock rules, check your voucher balance in the explorer, and watch for voucher trading to open; never buy any token claiming to be FLOP and never open any claim page'
-    ],
-    checklist_links: ['https://flop.finance/testnet', 'https://testnet.flopscan.io', '', 'https://docs.flop.network', 'https://flop.finance/airdrop']
-  },
+
 ];
