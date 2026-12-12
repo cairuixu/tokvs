@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261213-aro-network',
+    name_zh: 'ARO Network 测试网 S2（跑节点赚 Jade 积分，官方称计入未来 $ARO 空投资格）',
+    name_en: 'ARO Network Testnet S2 (Run a Node to Earn Jade Points the Docs Say Count Toward Future $ARO Drops)',
+    desc_zh: '约 20 分钟上手 + 节点长期在线 · 0 资金（免费节点即可，可选硬件 ARO Pod 需真金购买、非必需）：面向 AI 智能体的边缘网络 ARO Network 测试网 S2 进行中，用闲置家庭宽带与设备资源跑 ARO Desktop 或 ARO Mobile 节点赚 Jade 积分，每日释放 1 亿 Jade（ARO Lite 500 万、标准节点 9500 万）；官方文档称 Jade 与 Badge 是测试网结束后未来 $ARO 空投资格的关键指标，S2 每月另拨总量 0.8%（S1 已拨 5%）。注意：Jade 是积分、不是代币，兑换比例、TGE 与领取日期均未公布，不保证有价值；跑节点会共享你的家庭 IP 与带宽，介意者勿参加；只认官方域名 aro.network 与 docs.aro.network，不索要私钥/助记词，谨防仿冒。测试网无公布截止日。',
+    desc_en: '~20 minutes to set up + node stays online · zero cost (free node is enough; the optional ARO Pod hardware costs real money and is not required): ARO Network, an edge network for AI agents, is running Testnet S2. Run an ARO Desktop or ARO Mobile node sharing idle residential bandwidth and device resources to earn Jade points, with 100,000,000 Jade released daily (5,000,000 for ARO Lite, 95,000,000 for standard nodes). The official docs say Jade and Badges are key metrics for future $ARO drop eligibility after the testnet, with an extra 0.8% of total supply allocated per month during S2 on top of 5% from S1. Note: Jade are points, not tokens — the conversion rate, TGE and claim dates are unannounced and value is not guaranteed. Running a node shares your residential IP address and bandwidth; skip it if that bothers you. Official domains only: aro.network and docs.aro.network. Never share private keys/mnemonics; beware of fakes. No testnet end date has been announced.',
+    deadline: '',
+    tags: [
+      { zh: '测试网节点', en: 'Testnet node' },
+      { zh: '潜在空投（Jade 积分）', en: 'Potential airdrop (Jade points)' },
+      { zh: '需共享家庭宽带/IP', en: 'Shares residential bandwidth/IP' },
+      { zh: '0 资金（免费节点）', en: 'Zero cost (free node)' }
+    ],
+    link: 'https://docs.aro.network/campaign-hub/testnet-s2/',
+    checklist_zh: [
+      '先读官方测试网 S2 文档 docs.aro.network（认准官方域名，只用官网入口，勿点第三方空投链接），确认接受共享家庭 IP 与带宽',
+      '在官方 Dashboard 注册 ARO 账号（只认 aro.network 域名），不要买任何自称 ARO 的代币',
+      '下载并安装 ARO Desktop 或 ARO Mobile 节点，按官方指引绑定节点并保持在线贡献闲置带宽与设备资源',
+      '在 Dashboard 跟踪每日 Jade 积分与 Badge 收集情况，Jade 每日池 1 亿按资源贡献分配',
+      '等官方公布测试网结束、兑换比例与 $ARO 发放安排；全程不输入私钥/助记词、不点任何领取页面'
+    ],
+    checklist_en: [
+      'Read the official Testnet S2 docs at docs.aro.network first (verify the official domain; use only the official entry, never third-party airdrop links) and confirm you accept sharing your residential IP and bandwidth',
+      'Register an ARO account on the official Dashboard (aro.network domain only); never buy any token claiming to be ARO',
+      'Download and install an ARO Desktop or ARO Mobile node, bind it following the official guide and keep it online contributing idle bandwidth and device resources',
+      'Track your daily Jade points and Badge collection in the Dashboard; the 100,000,000 daily Jade pool is split by resource contribution',
+      'Wait for the official testnet-end, conversion-rate and $ARO distribution announcements; never enter private keys/mnemonics and never open any claim page'
+    ],
+    checklist_links: ['https://docs.aro.network/campaign-hub/testnet-s2/', '', '', '', '']
+  },
+  {
     id: 'airdrop-20261212-rocx',
     name_zh: 'RocX 测试网积分（Base Sepolia 身份与声誉层，每日任务赚 AE，1100 枚 OG SBT）',
     name_en: 'RocX Testnet Points (Base Sepolia Identity and Reputation Layer, Daily Missions Earn AE, 1,100 OG SBTs)',
@@ -222,36 +252,5 @@ window.TOKVS_AIRDROPS = [
       'Check your points panel in Settings and practise claiming with the faucet, then wait for the official mainnet conversion rules; never buy any token claiming to be DRIVE'
     ],
     checklist_links: ['https://www.ghostdrive.com/', 'https://www.ghostdrive.com/Docs', '', 'https://github.com/NeyraLabs/ghostdrive', 'https://www.ghostdrive.com/Docs']
-  },
-  {
-    id: 'airdrop-20261129-vearl',
-    name_zh: 'Vearl GPU 测试网挖矿（AI 算力链，Testnet 1 承诺 0.7% 总量约 39.2 万枚 VRL）',
-    name_en: 'Vearl GPU Mining Testnet (AI Compute Chain, Testnet 1 Commits 0.7% of Supply, ~392K VRL)',
-    desc_zh: '需 NVIDIA 显卡 + 长期开机 · 测试网 0 资金（免费测试币付 gas，电费自理）：新 Layer 1 链 Vearl（“比特币挖哈希，Vearl 挖 AI”）首个公开测试网自 10 月 23 日上线，官方规则确认 7% 主网最大供应分给五轮公开测试网贡献者，其中 Testnet 1 占 0.7%（约 39.2 万枚 VRL，按积分分配）；挖到区块才有积分（普通区块 1 分、带真实 AI 任务的区块 1.5 分），最终快照资格要求至少 3 个不同活跃日 + 积分占比 ≥0.005% + 提前注册地址。注意：需 RTX 30/40/50 系列显卡（无 GPU 基本挖不到）；矿工软件未经第三方审计、未代码签名，官方建议用无个人钱包的专用电脑；无主网日期、无代币价格承诺，分配方案曾由 5% 改为 7%；奖励池高度集中（11 月 27 日前 10 名地址占约 64% 积分），单张家用显卡分到的份额可能很小；创始人公开具名但团队仅数人、无公司实体与融资信息；只认官方域名 vearl.org / pool.vearl.org，不索要私钥/助记词，注册只签消息、绝不交出 24 个助记词。',
-    desc_en: 'Needs an NVIDIA GPU + a computer left running · zero cost on testnet (free test coins for gas; electricity is on you): Vearl, a new Layer 1 chain (“Bitcoin mines hashes. Vearl mines AI”), has run its first public testnet since Oct 23, 2026. Official rules commit 7% of max mainnet supply to contributors across five public testnets, with Testnet 1 at 0.7% (~392,448 VRL, split by points). Only mined blocks earn points (1 point per block, 1.5 for blocks carrying a real AI job); final-snapshot eligibility needs at least 3 distinct active days, at least 0.005% of all points, and a registered address. Note: an RTX 30/40/50-series GPU is required (CPU mining is effectively useless); the miner is unaudited and unsigned, and the team recommends a dedicated machine with no personal wallets; no mainnet date and no price is promised, and the contributor share already changed once (5% to 7%); rewards are highly concentrated (top 10 addresses held ~64% of points on Nov 27), so one home GPU may earn a tiny share; the founder is publicly named but the team is only a few people with no company entity or funding disclosed. Official domains only: vearl.org / pool.vearl.org. Never share private keys/mnemonics — registration only signs a message, never asks for your 24 recovery words.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（0.7% 已确认分配）', en: 'Potential airdrop (0.7% allocation confirmed)' },
-      { zh: '需 NVIDIA 显卡', en: 'NVIDIA GPU required' },
-      { zh: '0 资金（测试网，电费自理）', en: 'Zero cost (testnet, electricity on you)' }
-    ],
-    link: 'https://vearl.org',
-    checklist_zh: [
-      '确认硬件：NVIDIA RTX 30/40/50 系列显卡 + 可长期开机的电脑（无 GPU 基本挖不到），先读官方参与页 vearl.org 通读规则',
-      '只从官方 GitHub 仓库 vearl-verified-compute/vearl 的 Releases 页下载矿工并核对 SHA256（软件未经审计、未代码签名，建议用无个人钱包和敏感文件的专用电脑）',
-      '启动矿工，首次运行创建 vrl1 开头的钱包地址，把 24 个助记词抄在纸上保存，绝不发给任何人、绝不在任何网站输入',
-      '单挖或加入官方矿池 pool.vearl.org（1% 手续费），在钱包 Rewards 页用 Discord 名或邮箱注册地址并签名确认',
-      '至少 3 个不同日期挖到区块、积分占比超过 0.005%，在 vearl.org/leaderboard 跟踪份额，等官方公布最终快照时间'
-    ],
-    checklist_en: [
-      'Check hardware: an NVIDIA RTX 30/40/50-series GPU plus a computer you can leave running (CPU mining is effectively useless); read the rules on the official participate page at vearl.org first',
-      'Download the miner only from the Releases page of the official GitHub repo vearl-verified-compute/vearl and verify it against SHA256SUMS.txt (unaudited and unsigned — use a dedicated machine with no personal wallets or sensitive files)',
-      'Start the miner; first run creates a wallet address starting vrl1 — write the 24 recovery words on paper and never send them to anyone or type them into any website',
-      'Mine solo or join the official pool at pool.vearl.org (1% fee), then register your address in the wallet Rewards tab with a Discord name or email and sign to confirm',
-      'Mine blocks on at least 3 different days and push your points share past 0.005%, track it on vearl.org/leaderboard, and wait for the official final-snapshot announcement'
-    ],
-    checklist_links: ['https://vearl.org', '', '', 'https://pool.vearl.org', 'https://vearl.org']
-  },
-
+  }
 ];
