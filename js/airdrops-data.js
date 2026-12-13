@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261214-gate-xaut-launchpool',
+    name_zh: 'Gate Launchpool 第 389 期 XAUT（质押 BTC/ETH/XAUT 分 20 枚 Tether Gold，12 月 24 日截止）',
+    name_en: 'Gate Launchpool #389 XAUT (Stake BTC, ETH or XAUT to Share 20 Tether Gold, Closes Dec 24)',
+    desc_zh: '约 10 分钟操作 + 资金占用至 12 月 24 日 · 需预存资金质押（交易所活动，需 Gate 账号与身份验证 KYC）：Gate Launchpool 第 389 期 XAUT（Tether Gold），挖矿期 12 月 10 日 12:00 至 12 月 24 日 12:00（UTC），质押 BTC、ETH 或 XAUT 按小时分共 20 枚 XAUT（BTC 池 8 枚、ETH 池 8 枚、XAUT 池 4 枚），奖励每小时发放到现货账户、100% 解锁。注意：这是需预存真实资金的交易所活动，不是免费空投——质押的币价涨跌自担；BTC/ETH 池另有 60 天内交易量须达 6 万美元的要求，未达标取消资格；英国等受限地区不可参加；总奖池仅 20 枚 XAUT，人均收益可能很小，先算清再质押。只认 Gate 官方公告页，不索要私钥/助记词，谨防仿冒活动页。',
+    desc_en: '~10 minutes to join + funds locked until Dec 24 · pre-funded staking required (exchange campaign; Gate account and identity verification/KYC required): Gate Launchpool project #389 is XAUT (Tether Gold). The mining period runs Dec 10 at 12:00 UTC to Dec 24 at 12:00 UTC; stake BTC, ETH or XAUT to share 20 XAUT in total (8 in the BTC pool, 8 in the ETH pool, 4 in the XAUT pool), paid hourly to your spot account and 100% unlocked. Note: this is an exchange campaign that needs real funds deposited, not a free airdrop — price moves on staked coins are yours to bear. The BTC and ETH pools also require $60,000 of trading volume within 60 days or you are disqualified, and restricted locations including the United Kingdom cannot take part. The whole pool is only 20 XAUT, so per-user rewards may be tiny — do the maths before staking. Official Gate announcement only. Never share private keys/mnemonics; beware of fake campaign pages.',
+    deadline: '2026-12-24',
+    tags: [
+      { zh: '交易所活动（Gate Launchpool）', en: 'Exchange campaign (Gate Launchpool)' },
+      { zh: '需预存资金质押', en: 'Pre-funded staking required' },
+      { zh: '需 KYC 身份验证', en: 'KYC identity verification required' },
+      { zh: '奖池 20 XAUT', en: '20 XAUT prize pool' }
+    ],
+    link: 'https://www.gate.com/announcements/article/103246',
+    checklist_zh: [
+      '打开 Gate 官方公告页通读第 389 期 XAUT 规则（认准 gate.com 官方域名，只用官网入口，勿点第三方活动链接）',
+      '登录 Gate 账号并完成身份验证（KYC）；英国等受限地区不可参加',
+      '确认接受资金占用与币价风险：质押 BTC、ETH 或 XAUT 至 12 月 24 日 12:00（UTC），总奖池仅 20 枚 XAUT，人均可能很小',
+      '在 Launchpool 页面选池并点 Participate 质押（最低 0.000001 BTC / 0.00003 ETH / 0.00003 XAUT）；BTC/ETH 池注意 60 天内交易量须达 6 万美元，未达标取消资格',
+      '每小时在现货账户查收 XAUT 奖励，12 月 24 日挖矿结束后按官方规则赎回质押资产；全程不输入私钥/助记词'
+    ],
+    checklist_en: [
+      'Open the official Gate announcement and read the #389 XAUT rules (verify the gate.com domain; use only the official entry, never third-party campaign links)',
+      'Log in to your Gate account and complete identity verification (KYC); restricted locations including the United Kingdom cannot take part',
+      'Confirm you accept the lock-up and price risk: BTC, ETH or XAUT stays staked until Dec 24 at 12:00 UTC, and the whole pool is only 20 XAUT, so per-user rewards may be tiny',
+      'Pick a pool on the Launchpool page and click Participate to stake (minimums: 0.000001 BTC, 0.00003 ETH or 0.00003 XAUT); BTC and ETH pools require $60,000 of trading volume within 60 days or you are disqualified',
+      'Check the hourly XAUT rewards in your spot account and redeem the staked assets under the official rules after mining ends on Dec 24; never enter private keys/mnemonics'
+    ],
+    checklist_links: ['https://www.gate.com/announcements/article/103246', '', 'https://www.gate.com/announcements/article/103246', '', '']
+  },
+  {
     id: 'airdrop-20261213-aro-network',
     name_zh: 'ARO Network 测试网 S2（跑节点赚 Jade 积分，官方称计入未来 $ARO 空投资格）',
     name_en: 'ARO Network Testnet S2 (Run a Node to Earn Jade Points the Docs Say Count Toward Future $ARO Drops)',
@@ -222,35 +252,5 @@ window.TOKVS_AIRDROPS = [
       'Watch for Signals (Paper) and the Light Node on Dec 9, check in daily with the browser extension to earn XP, and wait for the official vKAI-to-KAI conversion ratio and TGE date — never buy any token claiming to be KAI'
     ],
     checklist_links: ['https://kaisar.io', 'https://kaisar.io', 'https://kaisar.io', '', 'https://kaisar.io']
-  },
-  {
-    id: 'airdrop-20261130-ghostdrive',
-    name_zh: 'Ghostdrive 测试网积分（隐私存储 + AI 记忆链，9.63% 社区分配，主网 2027 年 3 月 6 日）',
-    name_en: 'Ghostdrive Testnet Points (Private Storage + AI Memory Chain, 9.63% Community Allocation, Mainnet Mar 6, 2027)',
-    desc_zh: '约 30 分钟上手 + 持续测试网操作 · 测试网 0 资金（中继代付 gas，水龙头送测试 ETH）：隐私加密存储与 AI 记忆应用 Ghostdrive 的测试网已上线（Base Sepolia），可验证的工作赚测试网积分，主网时按积分从社区活动分配（总量 9.63%，按 90 天一波发放）中兑换，DAO 定测试网份额；主网定于 2027 年 3 月 6 日。积分只来自可验证的工作：存储证明、合并的 PR、确认的 bug 报告、通过评审的知识贡献与 DAO 提案，前 369 个关联钱包各得 369 枚测试 DRIVE。注意：积分不是代币、不能保证兑换，测试 DRIVE 无价值且可能重置；存储市场合约审计待定、尚未上主网；Filecoin 基金会曾批 5 万美元开放资助，代码公开（Apache-2.0/MIT）。进应用不用钱包（通行密钥或 24 个助记词建保险库），绑钱包只签免费消息，不索要私钥/助记词，只认官方域名 ghostdrive.com，谨防仿冒。',
-    desc_en: '~30 minutes to start + ongoing testnet activity · zero cost on testnet (relay pays gas, faucet tops up test ETH): Ghostdrive, a private encrypted storage and AI memory app, has its testnet live (Base Sepolia). Verifiable work earns testnet points that convert at mainnet from the Community activity allocation (9.63% of supply, paid in 90-day waves), with the DAO setting the testnet share; mainnet is set for Mar 6, 2027. Points come only from verifiable work: storage proofs, merged pull requests, confirmed bug reports, knowledge contributions that pass review, and DAO proposals; the first 369 linked wallets each get 369 test DRIVE. Note: points are not tokens and conversion is not guaranteed; test DRIVE has no value and may reset; the storage-market contracts are unaudited and not on mainnet yet. The Filecoin Foundation approved a $50,000 open grant and the code is public (Apache-2.0/MIT). No wallet is needed to enter (passkey or 24 recovery words create the vault); linking a wallet only signs a free message. Never share private keys/mnemonics. Official domain only: ghostdrive.com — beware of fakes.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（9.63% 社区分配）', en: 'Potential airdrop (9.63% community allocation)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网，中继代付 gas）', en: 'Zero cost (testnet, relay pays gas)' }
-    ],
-    link: 'https://www.ghostdrive.com/',
-    checklist_zh: [
-      '打开官网 ghostdrive.com 通读规则与 Docs（认准官方域名，只用官网入口进应用，勿点第三方空投链接）',
-      '用通行密钥（passkey）或 24 个助记词创建保险库账号，助记词抄在纸上保存、绝不发给任何人；再在设置里连接钱包（只签免费消息，不发交易）',
-      '做可验证的工作赚积分：密封第一个文件、向 Ghost 提问、给代理起名、在 City 里建第一个区块，完成设置里的 First steps',
-      '进阶赚分：跑节点（Mac mini/小服务器）、向 GitHub 提交 PR、报 bug、提交知识贡献或 DAO 提案，按类别与严重程度计分',
-      '在设置里查看积分面板，用水龙头练习领取流程，等官方公布主网兑换规则；全程不买任何自称 DRIVE 的代币'
-    ],
-    checklist_en: [
-      'Open the official site ghostdrive.com and read the rules and Docs (verify the official domain; use only the official entry to the app, never third-party airdrop links)',
-      'Create a vault account with a passkey or 24 recovery words — write the words on paper and never send them to anyone — then link a wallet in Settings (it only signs a free message, no transaction)',
-      'Do verifiable work to earn points: seal your first file, ask Ghost a question, name your agent, build your first block in the City, and finish the First steps in Settings',
-      'Earn more: run a node (Mac mini or a small server), submit pull requests on GitHub, report bugs, contribute knowledge or DAO proposals — scored by category and severity',
-      'Check your points panel in Settings and practise claiming with the faucet, then wait for the official mainnet conversion rules; never buy any token claiming to be DRIVE'
-    ],
-    checklist_links: ['https://www.ghostdrive.com/', 'https://www.ghostdrive.com/Docs', '', 'https://github.com/NeyraLabs/ghostdrive', 'https://www.ghostdrive.com/Docs']
   }
 ];
