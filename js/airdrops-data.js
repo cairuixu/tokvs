@@ -14,6 +14,35 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261215-gama-first-firing',
+    name_zh: 'GAMA First Firing 测试网 Heat 积分（GIWA Sepolia，12 月 24 日截止；100 Heat 抽一次奖）',
+    name_en: 'GAMA First Firing Testnet Heat Points (GIWA Sepolia, Closes Dec 24; 100 Heat per Prize Draw)',
+    desc_zh: '约 15–25 分钟上手 + 每日任务 · 0 资金（测试网，需连接钱包、用免费测试 ETH）：GAMA 是 GIWA（Upbit 运营方 Dunamu 的以太坊 L2）上的代币发行与社交交易平台，现运行于 GIWA Sepolia 测试网。First Firing 活动 11 月 24 日开启、12 月 24 日 04:56（UTC）截止：交易/发行 Tiles、发交易观点、做 X 任务与邀请赚 Heat，每 100 Heat 可抽一次奖，奖池宣称含 1105 万枚 GAMA、1 万 USDT 与手机耳机等实物。注意：这是抽奖不是保底空投，单次抽奖可能无奖；官方未公布 Heat 兑换代币的比例、也未确认单独空投，GAMA 奖金主网后才发放；需绑定 X 账号（部分任务有粉丝数/账号年龄要求）；合约未经审计，只用专用测试钱包、只认官网 launch.gamatiles.com，不索要私钥/助记词，谨防仿冒。',
+    desc_en: '~15–25 minutes to set up + daily tasks · zero cost (testnet; wallet connection and free test ETH required): GAMA is a token launchpad and social trading app on GIWA, the Ethereum layer 2 from Upbit operator Dunamu, currently on the GIWA Sepolia testnet. Its First Firing campaign opened Nov 24 and closes Dec 24 at 04:56 UTC: earn Heat by trading or launching Tiles, posting trade calls, completing X tasks and inviting friends, then spend 100 Heat per prize draw from an advertised pool of 11.05M GAMA, 10,000 USDT and physical prizes such as phones and earbuds. Note: this is a prize draw, not a guaranteed airdrop — a draw may win nothing. No Heat-to-token conversion rate or separate airdrop has been announced, and GAMA prizes are paid after mainnet launch. Linking an X account is required (some tasks have follower-count or account-age requirements). Contracts are unaudited; use a dedicated testnet wallet and only the official site launch.gamatiles.com. Never share private keys/mnemonics; beware of fakes.',
+    deadline: '2026-12-24',
+    tags: [
+      { zh: '测试网积分', en: 'Testnet points' },
+      { zh: '需连接钱包', en: 'Wallet connection' },
+      { zh: '0 资金（测试 ETH）', en: 'Zero cost (test ETH)' }
+    ],
+    link: 'https://launch.gamatiles.com/firing',
+    checklist_zh: [
+      '打开官网活动页 launch.gamatiles.com/firing 通读规则（认准官方域名，勿点第三方空投链接）',
+      '用专用测试钱包登录并切换到 GIWA Sepolia 网络（链 ID 91342），绑定 X 账号',
+      '从 GIWA 官方水龙头领免费测试 ETH，不要往测试钱包转入真实资金',
+      '做 Earn Heat 任务：交易 Tiles、发交易观点、完成 X 任务（每天只有一次 Tile 发行计 Heat）',
+      '攒满 100 Heat 后抽一次奖并查看结果；12 月 24 日截止前用完 Heat，不买任何自称 GAMA 的主网代币'
+    ],
+    checklist_en: [
+      'Open the official campaign page at launch.gamatiles.com/firing and read the rules (verify the official domain; never use third-party airdrop links)',
+      'Log in with a dedicated testnet wallet, switch to GIWA Sepolia (chain ID 91342), and link your X account',
+      'Claim free test ETH from the official GIWA faucet; never send real funds to the testnet wallet',
+      'Complete Earn Heat tasks: trade Tiles, post trade calls and finish X tasks (only one Tile launch per day counts for Heat)',
+      'Spend 100 Heat per prize draw and check the result; use up your Heat before the Dec 24 close and never buy any mainnet token claiming to be GAMA'
+    ],
+    checklist_links: ['https://launch.gamatiles.com/firing', 'https://launch.gamatiles.com/firing', '', 'https://launch.gamatiles.com/firing', 'https://launch.gamatiles.com/firing']
+  },
+  {
     id: 'airdrop-20261214-gate-xaut-launchpool',
     name_zh: 'Gate Launchpool 第 389 期 XAUT（质押 BTC/ETH/XAUT 分 20 枚 Tether Gold，12 月 24 日截止）',
     name_en: 'Gate Launchpool #389 XAUT (Stake BTC, ETH or XAUT to Share 20 Tether Gold, Closes Dec 24)',
@@ -102,36 +131,6 @@ window.TOKVS_AIRDROPS = [
       'Track your AE rank on the Top 1,000 board and wait for the official mainnet and OG SBT distribution announcement; never buy any token claiming to be ROCX and never open any claim page'
     ],
     checklist_links: ['https://rocx-testnet.com', 'https://rocx-testnet.com', 'https://rocx-testnet.com', '', 'https://rocx-testnet.com']
-  },
-  {
-    id: 'airdrop-20261210-cardinal',
-    name_zh: 'Cardinal Season 2 测试网交易竞赛（第二轮，12 月 14 日截止；3 万 DRV 奖池，含 RWA 市场）',
-    name_en: 'Cardinal Season 2 Testnet Trading Competition (Round 2, Closes Dec 14; 30,000 DRV Prize Pool, Now With RWA Markets)',
-    desc_zh: '约 30 分钟上手 + 一周内交易操作 · 0 资金（测试网免费资金）：Derive 支持的收益型永续合约交易所 Cardinal 的 Season 2 测试网交易竞赛，第二轮 12 月 7 日至 12 月 14 日 17:00（UTC），余额每周重置、人人同一起跑线；交易 BTC、NVDA、ANT、XAUT 等市场的 Long/Short/Range 仓位，无清算价、无到期日；两轮共 3 万枚 DRV 奖池（每轮第一名 5000 DRV），按每轮期末保证金最高、1x/2x/5x/10x 杠杆下单笔最赚钱交易及有效漏洞报告发奖，另有 4500 DRV 漏洞赏金池（报告截止 12 月 15 日 17:00 UTC），奖金预计第二轮结束后约一周发放。注意：只有少数钱包能获奖，获奖者可能需要身份验证；奖金数额为官方公布、具体发放时间未确认；一个钱包只许一个参赛账号，女巫/刷保证金会被取消资格；只认官网 cardinal.trading，不索要私钥/助记词，谨防仿冒。',
-    desc_en: '~30 minutes to start + trading during the week · zero cost (free testnet funds): Cardinal, a Yield Perps exchange powered by Derive, is running its Season 2 testnet trading competition. Round 2 runs Dec 7 to Dec 14 at 17:00 UTC, with balances reset each week so everyone starts equal; trade Long, Short and Range positions on BTC, NVDA, ANT, XAUT and more, with no liquidation price and no expiry. The two rounds share a 30,000 DRV prize pool (5,000 DRV for first place each round), paid for the most margin at the end of each round, the most profitable single trades at 1x, 2x, 5x and 10x leverage, and valid bug reports, plus a 4,500 DRV bug bounty pool (reports due Dec 15 at 17:00 UTC); prizes are expected about a week after Round 2 ends. Note: only a small number of wallets win, winners may need to verify their identity, and the prize amounts are as advertised with the exact delivery date unconfirmed. One wallet per participant — sybil or margin manipulation means disqualification. Official site only: cardinal.trading. Never share private keys/mnemonics; beware of fakes.',
-    deadline: '2026-12-14',
-    tags: [
-      { zh: '测试网交易竞赛', en: 'Testnet trading competition' },
-      { zh: '奖池 3 万 DRV', en: '30,000 DRV prize pool' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
-    ],
-    link: 'https://cardinal.trading',
-    checklist_zh: [
-      '打开官网 cardinal.trading（认准官方域名，只用官网入口，勿点第三方竞赛链接）',
-      '连接自托管钱包（如 Rabby 或 Rainbow），一个钱包只许一个参赛账号',
-      '在 Arbitrum Sepolia 测试网上领取免费测试资金（每轮开始余额重置，第二轮已于 12 月 7 日 17:00 UTC 开跑）',
-      '交易 BTC、NVDA、ANT、XAUT 等市场的 Long/Short/Range 仓位，冲每轮期末保证金榜或 1x/2x/5x/10x 单笔最赚钱交易奖；只用测试资金，不往测试网地址转真钱',
-      '在 12 月 14 日 17:00（UTC）第二轮结束前完成交易；发现漏洞可在 12 月 15 日 17:00（UTC）前通过官方 Discord 开 ticket 报告，奖金预计约一周后发放'
-    ],
-    checklist_en: [
-      'Open the official site cardinal.trading (verify the official domain; use only the official entry, never third-party competition links)',
-      'Connect a self-custody wallet (such as Rabby or Rainbow); one account per wallet',
-      'Claim free testnet funds on Arbitrum Sepolia (balances reset at the start of each round; Round 2 opened Dec 7 at 17:00 UTC)',
-      'Trade Long, Short and Range positions on BTC, NVDA, ANT, XAUT and more, aiming for the end-of-round margin leaderboard or the most profitable single-trade prizes at 1x, 2x, 5x or 10x; use test funds only — never send real funds to a testnet address',
-      'Finish trading before Round 2 ends on Dec 14 at 17:00 UTC; to report a bug, open a ticket in the official Discord before Dec 15 at 17:00 UTC. Prizes are expected about a week after Round 2 ends'
-    ],
-    checklist_links: ['https://cardinal.trading', 'https://cardinal.trading', 'https://cardinal.trading', '', 'https://blog.cardinal.trading/the-cardinal-competition-season-2/']
   },
   {
     id: 'airdrop-20261208-ondo-perps',
