@@ -14,6 +14,35 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261216-writ-fi',
+    name_zh: 'Writ Fi Early Access 测试网 Writ Points（GIWA Sepolia 比特币期权，基础任务 950 分）',
+    name_en: 'Writ Fi Early Access Writ Points (Bitcoin Options on GIWA Sepolia, 950 Points in Base Quests)',
+    desc_zh: '约 15–20 分钟上手 · 0 资金（测试网，需连接钱包、用免费测试 USDC/BTC，部分任务需 X 账号）：Writ Fi 是 GIWA（Upbit 运营方以太坊 L2）Sepolia 测试网上的链上比特币期权台，卖出全额抵押的看跌/备兑看涨期权、先收权利金。Early Access 积分板已对所有人开放：加入得 100 WP、X 与学习任务 650 WP、写第一张测试期权 200 WP，基础任务共 950 WP，邀请每名合格好友另得 120 WP（前 10 名）。注意：官方明说 Writ Points 只是早期参与度量、不是代币、无现金价值、不承诺空投，未公布代币/TGE/兑换比例与截止日；合约未经审计，项目方未公开团队与融资，只用专用测试钱包、只认官网 writ.fi，加入只需免费签名，任何要求授权转账/代币花费或索要私钥/助记词的都是仿冒站。',
+    desc_en: '~15–20 minutes to set up · zero cost (testnet; wallet connection and free test USDC/BTC required, some quests need an X account): Writ Fi is an on-chain Bitcoin options desk on GIWA Sepolia, the testnet of Upbit operator Dunamu\'s Ethereum layer 2, where you write fully collateralised cash-secured puts and covered calls and collect the premium upfront. Its Early Access points board is open to everyone: 100 WP for joining, 650 WP from X and learning quests, and 200 WP for writing your first test option — 950 WP across the base quests, plus 120 WP per qualified referral for the first ten. Note: Writ states plainly that Writ Points measure early participation, are not a token, have no cash value and promise no airdrop; no token, TGE, conversion rate or closing date has been announced. Contracts are unaudited and the team and funding are undisclosed. Use a dedicated testnet wallet and only the official site writ.fi; joining takes one free signature, and any site asking you to approve a transfer or token spend, or for private keys/mnemonics, is a fake.',
+    deadline: '',
+    tags: [
+      { zh: '测试网积分', en: 'Testnet points' },
+      { zh: '需连接钱包', en: 'Wallet connection' },
+      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
+    ],
+    link: 'https://writ.fi/early',
+    checklist_zh: [
+      '打开官网积分板 writ.fi/early 通读规则（认准官方域名 writ.fi，勿点第三方空投链接）',
+      '用桌面浏览器以专用测试钱包登录并签名加入（只签名、不转账），按提示切换/添加 GIWA Sepolia 网络，得 100 WP',
+      '做 X 与学习任务：关注、发帖、点赞转发与读官方文章，逐项在积分板验证，共 650 WP',
+      '打开 writ.fi/earn 期权台，领免费测试资金，选一个价格与周五到期日写第一张测试期权，得 200 WP；只用测试币，不转入真实资金',
+      '回积分板确认 WP 到账，可用邀请链接拉好友（每名合格好友 120 WP、前 10 名）；全程不输入私钥/助记词、不批准任何代币花费授权'
+    ],
+    checklist_en: [
+      'Open the official points board at writ.fi/early and read the rules (verify the writ.fi domain; never use third-party airdrop links)',
+      'On a desktop browser, sign in with a dedicated testnet wallet and sign to join (signature only, no transfer), switch to or add GIWA Sepolia when prompted, and collect 100 WP',
+      'Complete the X and learning quests — follow, post, like, repost and read the official article — verifying each on the board for 650 WP in total',
+      'Open the options desk at writ.fi/earn, claim free test funds, and write your first test option by picking a price and a Friday expiry for 200 WP; test tokens only, never send real funds',
+      'Check your WP on the board and optionally invite friends (120 WP per qualified referral, first ten); never enter private keys/mnemonics or approve any token spend'
+    ],
+    checklist_links: ['https://writ.fi/early', 'https://writ.fi/early', 'https://writ.fi/early', 'https://writ.fi/earn', 'https://writ.fi/early']
+  },
+  {
     id: 'airdrop-20261215-gama-first-firing',
     name_zh: 'GAMA First Firing 测试网 Heat 积分（GIWA Sepolia，12 月 24 日截止；100 Heat 抽一次奖）',
     name_en: 'GAMA First Firing Testnet Heat Points (GIWA Sepolia, Closes Dec 24; 100 Heat per Prize Draw)',
@@ -221,35 +250,5 @@ window.TOKVS_AIRDROPS = [
       'After signing, wait for the official TGE date and initial cutoff; tokens are sent automatically to the registered wallet — never buy any token claiming to be VAR and never open any claim page'
     ],
     checklist_links: ['https://omni.variational.io', 'https://omni.variational.io', 'https://omni.variational.io', '', 'https://omni.variational.io']
-  },
-  {
-    id: 'airdrop-20261201-kaisar',
-    name_zh: 'Kaisar Beta Season 0 节点挖矿（交易信号验证网络，跑节点赚 vKAI，TGE 按公布比例兑换 KAI）',
-    name_en: 'Kaisar Beta Season 0 Node Mining (Trading-Signal Verification Network, Earn vKAI, Converts to KAI at TGE)',
-    desc_zh: '约 30 分钟上手 + 持续挂机 · 测试网 0 资金（桌面节点软件免费，电费自理）：交易信号验证网络 Kaisar 的 Beta Season 0 已于 11 月 24 日开启，Epoch #1 同日启动；跑桌面节点（Provider 提供算力或 Checker 复核任务哈希）按在线时长与已验证任务赚 vKAI，每 3.5 天结算一次；Light Node（浏览器插件，无需 GPU）与 Signals（Paper）均于 12 月 9 日上线。老用户 ZeroNode/Provider/KaiNode 的余额已保留，可在官网查询，异议须在首次看到结果后 14 天内、且不晚于 TGE 提出。注意：vKAI 兑换 KAI 的比例尚未公布、TGE 日期未定；节点软件须从官网下载并核对签名校验和；只认官方域名 kaisar.io，不索要私钥/助记词（节点密钥不出设备），谨防仿冒。',
-    desc_en: '~30 minutes to start + ongoing uptime · zero cost on testnet (desktop node software is free; electricity is on you): Kaisar, a trading-signal verification network, opened Beta Season 0 on Nov 24, 2026, with Epoch #1 starting the same day. Running a desktop node — as a Provider supplying compute or a Checker re-running task hashes — earns vKAI for proven uptime and verified tasks, settled every 3.5 days. The Light Node (browser extension, no GPU needed) and Signals (Paper) both open Dec 9. Legacy ZeroNode, Provider and KaiNode balances are preserved and can be checked on the official site; disputes must be raised within 14 days of first seeing a result and no later than TGE. Note: the vKAI-to-KAI conversion ratio is unpublished and the TGE date is unannounced. Download node software only from the official site and verify the signed checksums. Official domain only: kaisar.io. Never share private keys/mnemonics — node keys never leave your device. Beware of fakes.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（vKAI 兑换 KAI，比例待公布）', en: 'Potential airdrop (vKAI converts to KAI, ratio TBA)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网，电费自理）', en: 'Zero cost (testnet, electricity on you)' }
-    ],
-    link: 'https://kaisar.io',
-    checklist_zh: [
-      '打开官网 kaisar.io 通读规则与路线图（认准官方域名，只用官网入口下载节点软件，勿点第三方空投链接）',
-      '老用户先在官网查询 legacy 奖励余额（ZeroNode/Provider/KaiNode），有异议在首次看到结果后 14 天内提出',
-      '下载桌面节点软件（Windows/macOS/Linux，核对签名校验和），按预检结果选 Provider 或 Checker 角色',
-      '在 Kaisar App 扫码绑定 Kaisar ID，保持节点在线、完成已验证任务，每 3.5 天在 Node Hub 查看 vKAI 结算',
-      '12 月 9 日留意 Signals（Paper）与 Light Node 上线，用浏览器插件每日签到赚 XP；等官方公布 vKAI→KAI 兑换比例与 TGE 日期，不买任何自称 KAI 的代币'
-    ],
-    checklist_en: [
-      'Open the official site kaisar.io and read the rules and roadmap (verify the official domain; download node software only from the official entry, never third-party airdrop links)',
-      'Legacy users: check your legacy rewards balance on the official site (ZeroNode, Provider or KaiNode) and raise any dispute within 14 days of first seeing the result',
-      'Download the desktop node software (Windows, macOS or Linux; verify the signed checksums) and pick the Provider or Checker role from the preflight check',
-      'Link your Kaisar ID by scanning the QR code in the Kaisar App, keep the node online, complete verified tasks, and check your vKAI settlement in Node Hub every 3.5 days',
-      'Watch for Signals (Paper) and the Light Node on Dec 9, check in daily with the browser extension to earn XP, and wait for the official vKAI-to-KAI conversion ratio and TGE date — never buy any token claiming to be KAI'
-    ],
-    checklist_links: ['https://kaisar.io', 'https://kaisar.io', 'https://kaisar.io', '', 'https://kaisar.io']
   }
 ];
