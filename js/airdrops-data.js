@@ -14,6 +14,35 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261217-kenomic',
+    name_zh: 'Kenomic 测试网积分（AI 设计/模拟/发行代币，发行一枚 500 分，主网计划 2027 年）',
+    name_en: 'Kenomic Testnet Points (Design, Simulate and Launch Tokens With AI, 500 Points per Launch, Mainnet Planned for 2027)',
+    desc_zh: '约 20–30 分钟上手 + 每周任务 · 0 资金（测试网，需连接钱包、用免费测试 ETH 与 K2USD 测试美元）：Kenomic 是用 AI 代理 Keni 设计、模拟、发行与管理代币的一体化平台，现运行于 Base Sepolia、Arbitrum Sepolia 与 Ethereum Sepolia 测试网，主网计划 2027 年上线。积分规则（官方积分页）：连接钱包 50 分、保存首个代币设计 100 分、与 Keni 聊天每 5 条消息 10 分（每天至多 3 次）、在测试网发行代币每枚 500 分、用 K2USD 首次交易每种新代币 50 分、连续四周活跃 200 分，另有分享、邀请与交易量里程碑积分。注意：官方未宣布任何代币或空投，也未公布积分兑换比例，积分不保证有价值；活动无公布截止日且可能暂停（暂停时余额与历史保留）；只用专用测试钱包、只认官网 kenomic.ai 与应用 app.kenomic.ai，不索要私钥/助记词，谨防仿冒。',
+    desc_en: '~20–30 minutes to set up + weekly quests · zero cost (testnet; wallet connection and free test ETH and K2USD test dollars required): Kenomic is an all-in-one platform for designing, simulating, launching and managing tokens with its AI agent Keni, currently on the Base Sepolia, Arbitrum Sepolia and Ethereum Sepolia testnets, with mainnet planned for 2027. Points per the official points page: 50 for connecting a wallet, 100 for saving your first token design, 10 for every five messages chatting with Keni (up to three times a day), 500 per token launched on testnet, 50 for your first K2USD trade in each new token, and 200 for staying active four weeks in a row, plus sharing, referral and trading-volume milestone points. Note: no token or airdrop has been announced and no points conversion rate is published, so points are not guaranteed to be worth anything. No closing date has been announced and the campaign can pause (balances and history are kept if it does). Use a dedicated testnet wallet and only the official site kenomic.ai and app app.kenomic.ai. Never share private keys/mnemonics; beware of fakes.',
+    deadline: '',
+    tags: [
+      { zh: '测试网积分', en: 'Testnet points' },
+      { zh: '需连接钱包', en: 'Wallet connection' },
+      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
+    ],
+    link: 'https://kenomic.ai/',
+    checklist_zh: [
+      '打开官网 kenomic.ai 通读说明（认准官方域名，只用官网入口，勿点第三方空投链接），确认主网计划 2027 年、积分不承诺空投',
+      '进入官方应用 app.kenomic.ai，用专用测试钱包连接（得 50 分），按提示切换到 Base Sepolia、Arbitrum Sepolia 或 Ethereum Sepolia 测试网',
+      '与 AI 代理 Keni 聊天设计第一个代币并保存（100 分），再改设计跑模拟；聊天每 5 条消息 10 分、每天至多 3 次',
+      '在测试网发行你的代币（每枚 500 分），用免费 K2USD 交易他人发行的新代币（每种首次交易 50 分）；只用测试资金，不转入真实资金',
+      '在官方积分页核对积分与排名，每周回来保持活跃（连续四周 200 分）；全程不输入私钥/助记词、不买任何自称 Kenomic 的代币'
+    ],
+    checklist_en: [
+      'Open the official site kenomic.ai and read the overview (verify the official domain; use only the official entry, never third-party airdrop links), noting mainnet is planned for 2027 and points promise no airdrop',
+      'Enter the official app app.kenomic.ai and connect a dedicated testnet wallet (50 points), switching to Base Sepolia, Arbitrum Sepolia or Ethereum Sepolia when prompted',
+      'Chat with the AI agent Keni to design and save your first token (100 points), then tweak the design and run a simulation; chatting pays 10 points per five messages, up to three times a day',
+      'Launch your token on testnet (500 points per token) and trade other launched tokens with free K2USD (50 points for the first trade in each); test funds only, never send real funds',
+      'Check your points and rank on the official points page and return weekly to stay active (200 points for four weeks in a row); never enter private keys/mnemonics or buy any token claiming to be Kenomic'
+    ],
+    checklist_links: ['https://kenomic.ai/', 'https://app.kenomic.ai/points/leaderboard', '', '', 'https://app.kenomic.ai/points/leaderboard']
+  },
+  {
     id: 'airdrop-20261216-writ-fi',
     name_zh: 'Writ Fi Early Access 测试网 Writ Points（GIWA Sepolia 比特币期权，基础任务 950 分）',
     name_en: 'Writ Fi Early Access Writ Points (Bitcoin Options on GIWA Sepolia, 950 Points in Base Quests)',
@@ -220,35 +249,5 @@ window.TOKVS_AIRDROPS = [
       'Watch for the mainnet announcement: Season 1 closes 14 days before mainnet, followed by a snapshot; 20% unlocks at TGE and the other 80% vests linearly over six months'
     ],
     checklist_links: ['https://orbinum.network', 'https://orbinum.network', '', '', 'https://orbinum.network']
-  },
-  {
-    id: 'airdrop-20261203-variational',
-    name_zh: 'Variational VAR 空投注册（全球第二大永续 DEX，32% 总量创世空投，2027 年 2 月 27 日截止签署）',
-    name_en: 'Variational VAR Airdrop Registration (World\'s Second-Largest Perp DEX, 32% of Supply in Genesis Airdrop, Sign by Feb 27, 2027)',
-    desc_zh: '约 20 分钟核对 + 注册签署 · 仅限老参与者（须至少 1 个 Omni 积分；新用户现在交易仍可赚积分，但 TGE 目标为 2026 年四季度、时间已非常紧迫）：去中心化永续合约交易所 Variational（Arbitrum 上的 Omni 应用，24 小时交易量约 35.8 亿美元、全球第二大永续 DEX）12 月 1 日开放 VAR 空投注册，32% 的 VAR 总量作创世空投、TGE 时全额解锁，按积分比例分配；须在 Omni 应用内完成注册并签署空投条款，截止 2027 年 2 月 27 日 00:00（UTC），逾期未签视为放弃；官方即将公布首批截止日，在此之前签署的在 TGE 当天到账，其余分第二批发放；代币自动发到注册钱包，无需另行领取。注意：美国、加拿大、中国、中国台湾等地区用户被排除在外，用 VPN 绕过会取消资格；项目方可能要求身份验证，持积分不保证一定获配；新用户参与须用真实资金在 Omni 交易（杠杆最高 50 倍，有亏损甚至爆仓风险）；11 月刚完成 1.1 亿美元 B 轮融资、估值 15 亿美元（Bain Capital Crypto 领投）。只认官方应用 omni.variational.io，不索要私钥/助记词，谨防仿冒注册页。',
-    desc_en: '~20 minutes to check + register and sign · existing participants only (at least 1 Omni point required; new users can still earn points by trading, but the TGE is targeted for Q4 2026 so time is very tight): Variational, a decentralized perpetuals exchange (its Omni app on Arbitrum does about $3.58B in 24-hour volume, the world\'s second-largest perp DEX), opened VAR airdrop registration on Dec 1, 2026. 32% of the VAR supply goes to the genesis airdrop, fully unlocked at TGE and split in proportion to points. You must register and sign the airdrop terms inside the Omni app by 00:00 UTC on Feb 27, 2027 — missing it forfeits the allocation. An initial cutoff will be announced soon; those who sign before it receive tokens on TGE day, the rest in a second wave. Tokens are sent automatically to the registered wallet — no separate claim step. Note: users in the US, Canada, China, Taiwan and other restricted regions are excluded, and using a VPN to bypass this voids the reward; identity verification may be required and holding points does not guarantee an allocation. New users must trade with real funds on Omni (leverage up to 50x, with a real risk of losses or liquidation). Variational raised $110M in a Series B at a $1.5B valuation in November 2026 (led by Bain Capital Crypto). Official app only: omni.variational.io. Never share private keys/mnemonics; beware of fake registration pages.',
-    deadline: '2027-02-27',
-    tags: [
-      { zh: '空投注册', en: 'Airdrop registration' },
-      { zh: '仅限老参与者（Omni 积分 ≥1）', en: 'Existing participants only (Omni points ≥ 1)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '真实资金交易（杠杆最高 50 倍，有亏损风险）', en: 'Real funds to trade (leverage up to 50x, loss risk)' }
-    ],
-    link: 'https://omni.variational.io',
-    checklist_zh: [
-      '打开官方应用 omni.variational.io（认准官方域名，只用应用内入口，勿点私信或第三方注册链接）',
-      '连接在 Omni 交易时用的同一钱包，在积分仪表盘确认至少有 1 个 Variational 积分（无积分则无资格）',
-      '在应用内找到 VAR 空投条款（VAR Airdrop Program Terms and Conditions），通读资格、地区限制与两批发放规则',
-      '在 2027 年 2 月 27 日 00:00（UTC）前完成注册并用钱包签署条款；尽量赶在官方即将公布的首批截止前签署，以便 TGE 当天到账',
-      '签署后等官方公布 TGE 日期与首批截止日；代币自动发到注册钱包，全程不买任何自称 VAR 的代币、不点任何领取页面'
-    ],
-    checklist_en: [
-      'Open the official app omni.variational.io (verify the official domain; use only the in-app entry, never registration links from DMs or third parties)',
-      'Connect the same wallet you traded with on Omni and check the points dashboard to confirm at least 1 Variational point (no points means no eligibility)',
-      'Find the VAR Airdrop Program Terms and Conditions in the app and read the eligibility rules, regional restrictions and two-wave distribution carefully',
-      'Register and sign the terms with your wallet before 00:00 UTC on Feb 27, 2027; aim to sign before the initial cutoff the team is about to announce so tokens arrive on TGE day',
-      'After signing, wait for the official TGE date and initial cutoff; tokens are sent automatically to the registered wallet — never buy any token claiming to be VAR and never open any claim page'
-    ],
-    checklist_links: ['https://omni.variational.io', 'https://omni.variational.io', 'https://omni.variational.io', '', 'https://omni.variational.io']
   }
 ];
