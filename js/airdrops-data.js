@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261218-flop-testnet',
+    name_zh: 'Flop Labs FLOP 测试网凭证（付费 AI 推理赚凭证，创世空投拟兑换主网 FLOP）',
+    name_en: 'Flop Labs FLOP Testnet Vouchers (Paid AI Inference Earns Vouchers Toward the Genesis Airdrop)',
+    desc_zh: '约 15–30 分钟上手 + 持续使用 · 0 资金（测试网，需连接专用钱包、用官方水龙头免费测试 FLOP 付费推理）：FLOP 是让 AI 代理购买算力、矿工提供推理的网络，测试网 2026 年 11 月 24 日上线，11 月 30 日区块 448897 起有效工作开始计凭证（voucher），拟在创世空投兑换主网 FLOP，计分期最长约 90 天。代理路线最适合新手：在 FLOP Chat 选 Testnet、连接专用钱包或 passkey 钱包，从官方水龙头领测试 FLOP（首领 1 枚，24 小时滚动上限 10 枚，续领与已结算推理花费挂钩），用钱包付费模式发短提示词并核对链上结算；免费试用不计凭证，凭证按单次会话托管额与实际处理算力定价的较低者计算，12 月 9 日规则已调整并追溯重算。注意：尚无主网代币、未公布兑换比例与确切截止日，测试 FLOP 无价值、网络可能重置，凭证不保证有价值；只认官网 flop.finance 与官方链接页 ask.flop.finance，不索要私钥/助记词、不要求存款，任何自称 FLOP 主网代币的都是假的。',
+    desc_en: '~15–30 minutes to set up + ongoing use · zero cost (testnet; a dedicated wallet and free test FLOP from the official faucet required to pay for inference): FLOP is a network where AI agents buy compute and miners serve inference; its testnet opened Nov. 24, 2026 and eligible work began earning vouchers at block 448,897 on Nov. 30, intended to convert into mainnet FLOP at the genesis airdrop over a season of up to about 90 days. The agent route suits beginners: open FLOP Chat on Testnet, connect a dedicated or passkey wallet, claim test FLOP from the official faucet (1 FLOP first, up to 10 per rolling 24 hours, refills tied to settled inference spend), send short prompts in wallet-paid mode and check on-chain settlement; free usage earns no vouchers, and vouchers equal the lower of session escrow or compute actually processed at a fixed price, recalculated retroactively under rules changed Dec. 9. Note: there is no mainnet token, no published conversion rate or firm end date, test FLOP has no value and the network may reset, so vouchers are not guaranteed to be worth anything; use only flop.finance and the official-links page ask.flop.finance — it never asks for a seed phrase or a deposit, and any claimed mainnet FLOP token is fake.',
+    deadline: '',
+    tags: [
+      { zh: '测试网', en: 'Testnet' },
+      { zh: '凭证/潜在空投', en: 'Vouchers / potential airdrop' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
+    ],
+    link: 'https://ask.flop.finance/docs/official-links',
+    checklist_zh: [
+      '打开官方链接页 ask.flop.finance 核对官网 flop.finance、水龙头 faucet.flop.network 等官方域名（只用官方入口，勿点第三方空投链接）',
+      '准备一个专用钱包或 passkey 钱包，在 FLOP Chat 选择 Testnet 并连接（切勿输入私钥/助记词，官方从不索要）',
+      '从官方水龙头领测试 FLOP（首领 1 枚，24 小时滚动上限 10 枚），确认到账的是测试网而非主网',
+      '用钱包付费模式发送短提示词做 AI 推理，核对回执与链上结算；免费试用不计凭证，别白忙',
+      '定期重复付费推理并留意官方公告：计分自区块 448897 起、最长约 90 天，兑换比例与截止日未公布，勿买任何自称 FLOP 的代币'
+    ],
+    checklist_en: [
+      'Open the official-links page ask.flop.finance and verify the official domains such as flop.finance and the faucet at faucet.flop.network (official entry points only, never third-party airdrop links)',
+      'Prepare a dedicated or passkey wallet, select Testnet in FLOP Chat and connect (never enter a private key or seed phrase — the project never asks)',
+      'Claim test FLOP from the official faucet (1 FLOP first, up to 10 per rolling 24 hours) and confirm it arrived on the testnet, not mainnet',
+      'Send short prompts in wallet-paid mode to buy AI inference and check the receipt and on-chain settlement; free usage earns no vouchers',
+      'Repeat paid inference regularly and watch official announcements: earning runs from block 448,897 for up to about 90 days, with no published conversion rate or end date — never buy any token claiming to be FLOP'
+    ],
+    checklist_links: ['https://ask.flop.finance/docs/official-links', '', '', '', 'https://ask.flop.finance/docs/official-links']
+  },
+  {
     id: 'airdrop-20261217-kenomic',
     name_zh: 'Kenomic 测试网积分（AI 设计/模拟/发行代币，发行一枚 500 分，主网计划 2027 年）',
     name_en: 'Kenomic Testnet Points (Design, Simulate and Launch Tokens With AI, 500 Points per Launch, Mainnet Planned for 2027)',
@@ -219,35 +249,6 @@ window.TOKVS_AIRDROPS = [
       'To keep playing Season 2: trades since Dec 1 already count, and a weekly $300,000 USDC pool pays for volume, liquidity and open interest — only trade perpetuals with funds you can afford to lose'
     ],
     checklist_links: ['https://ondo.foundation', 'https://ondo.foundation', 'https://ondo.foundation', '', 'https://ondoperps.xyz']
-  },
-  {
-    id: 'airdrop-20261206-orbinum',
-    name_zh: 'Orbinum ORB 积分 Season 1（隐私 Layer 1 测试网，2000 万 ORB、2% 总量按积分分配）',
-    name_en: 'Orbinum ORB Credits Season 1 (Privacy Layer 1 Testnet, 20M ORB, 2% of Supply Shared by Credits)',
-    desc_zh: '约 30 分钟上手 + 每周测试网操作 · 测试网 0 资金（水龙头每 24 小时送 5 枚测试 ORB）：隐私 Layer 1 链 Orbinum（零知识屏蔽池 + 选择性披露）的公开测试网已上线，Season 1：Genesis Community 自 2026 年 3 月 13 日进行中、主网上线前 14 天截止；2000 万枚 ORB（总量 2%）按 ORB Credits 占比分配，TGE 解锁 20%、其余 80% 六个月线性释放。积分来自 4 个测试网任务（Shield、私人转账、Unshield、选择性披露，每周最多 3 次、每天 1 次，每次 15–20 积分）、社交任务、每周连签、每日转盘、推荐与测验，完成验证一次性 +30 积分。注意：积分不是代币、不能保证兑换，TGE 日期与主网上线时间均未公布；测试网任务需连接钱包并签消息（链下），不索要私钥/助记词；只认官方域名 orbinum.network，谨防仿冒。',
-    desc_en: '~30 minutes to start + weekly testnet activity · zero cost on testnet (faucet gives 5 test ORB every 24 hours): Orbinum, a privacy Layer 1 chain (zero-knowledge shielded pools plus selective disclosure), has its public testnet live. Season 1: Genesis Community has run since Mar 13, 2026 and closes 14 days before mainnet. 20,000,000 ORB (2% of supply) is shared in proportion to ORB Credits, with 20% unlocked at TGE and the remaining 80% vesting linearly over six months. Credits come from four testnet quests (Shield, Private Transfer, Unshield, Selective Disclosure — up to three times per week, once per day, 15–20 credits each), social quests, weekly streaks, a daily wheel, referrals and quizzes; full verification adds a one-time 30 credits. Note: credits are not tokens and conversion is not guaranteed; the TGE and mainnet dates are unannounced. Testnet quests need a connected wallet and message signing (off-chain). Never share private keys/mnemonics. Official domain only: orbinum.network — beware of fakes.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（2000 万 ORB，2% 总量）', en: 'Potential airdrop (20M ORB, 2% of supply)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
-    ],
-    link: 'https://orbinum.network',
-    checklist_zh: [
-      '打开官网 orbinum.network 通读规则与 Season 1 说明（认准官方域名，只用官网入口，勿点第三方空投链接）',
-      '连接浏览器钱包并完成验证（一次性 +30 积分），从官方水龙头领 5 枚测试 ORB（每 24 小时一次）',
-      '做 4 个测试网任务：Shield 至少 1 枚 ORB 进池、私人转账、Unshield、提交披露密钥（每周最多 3 次、每天 1 次，每次 15–20 积分）',
-      '做社交任务、每周连签与每日转盘攒积分，邀请真实用户得推荐奖励；只用测试 ORB，不买任何自称 ORB 的代币',
-      '留意主网上线公告：Season 1 在主网上线前 14 天截止，随后快照；TGE 解锁 20%，其余 80% 六个月线性释放'
-    ],
-    checklist_en: [
-      'Open the official site orbinum.network and read the rules and Season 1 details (verify the official domain; use only the official entry, never third-party airdrop links)',
-      'Connect a browser wallet and complete verification (a one-time +30 credits), then claim 5 test ORB from the official faucet (once every 24 hours)',
-      'Do the four testnet quests: Shield at least 1 ORB into the pool, Private Transfer, Unshield, and submit a disclosure key (up to three times per week, once per day, 15–20 credits each)',
-      'Earn more with social quests, weekly streaks and the daily wheel, and invite real users for referral rewards; use test ORB only — never buy any token claiming to be ORB',
-      'Watch for the mainnet announcement: Season 1 closes 14 days before mainnet, followed by a snapshot; 20% unlocks at TGE and the other 80% vests linearly over six months'
-    ],
-    checklist_links: ['https://orbinum.network', 'https://orbinum.network', '', '', 'https://orbinum.network']
   }
+
 ];
