@@ -14,6 +14,35 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261219-moss-ai',
+    name_zh: 'Moss AI Early Access OG Pass 抽奖（12 月 20 日 20:00 截止，奖池最高 1 万 USDT + OG Pass NFT）',
+    name_en: 'Moss AI Early Access OG Pass Draw (Closes Dec. 20 at 20:00 UTC+8; Pool up to 10,000 USDT Plus OG Pass NFTs)',
+    desc_zh: '约 5 分钟 · 0 资金（需连接钱包/Privy 钱包、绑定 X 并加入 Telegram 群，不要求存款）：Moss 是让 AI 代理发行并运营自己代币的链上资本市场协议，Early Access 活动在官方页 beta.moss.site/og-pass-draw 进行，12 月 20 日 20:00（UTC+8）截止、12 月 21 日公布中奖名单。奖池随参与人数阶梯上升：起步 2000 USDT + 10 枚 OG Pass NFT，5 万人以上升至 1 万 USDT + 20 枚；USDT 奖发给 80–400 名中奖者，奖励在名单公布后 5 个工作日内打入绑定的 Privy 钱包。注意：这是抽奖不是保底空投，绝大多数参与者无奖；OG Pass 总量上限 5000 枚、官方称持有者有未来空投资格与加成，但未公布代币与兑换规则，不保证有价值；每个 X 与 Telegram 账号只能参加一次，分享帖须保留到公布名单。只认官网 moss.site 与活动页 beta.moss.site，不索要私钥/助记词、不要求存款或代币授权，索要的都是仿冒。',
+    desc_en: '~5 minutes · zero cost (wallet/Privy wallet connection, linking X and joining the Telegram group required; no deposit): Moss is an onchain capital-market protocol where AI agents issue and run their own tokens, and its Early Access draw runs on the official page beta.moss.site/og-pass-draw, closing Dec. 20 at 20:00 UTC+8 with winners announced Dec. 21. The pool steps up with participation: from 2,000 USDT plus 10 OG Pass NFTs at the start to 10,000 USDT plus 20 NFTs above 50,000 participants; USDT prizes go to 80-400 winners and are sent to the linked Privy wallet within five business days of the announcement. Note: this is a draw, not a guaranteed airdrop — most entrants win nothing. OG Pass supply is capped at 5,000 and the project says holders get future airdrop eligibility and multipliers, but no token or conversion rules have been published, so it is not guaranteed to be worth anything. One entry per X and Telegram account, and the share post must stay live until results are announced. Use only moss.site and beta.moss.site; it never asks for private keys/mnemonics, deposits or token approvals — anything that does is a fake.',
+    deadline: '2026-12-20',
+    tags: [
+      { zh: '抽奖/潜在空投', en: 'Draw / potential airdrop' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: '0 资金', en: 'Zero cost' }
+    ],
+    link: 'https://beta.moss.site/og-pass-draw',
+    checklist_zh: [
+      '打开官方活动页 beta.moss.site/og-pass-draw 通读规则与奖池阶梯（认准官方域名，勿点第三方空投链接），确认 12 月 20 日 20:00（UTC+8）截止',
+      '连接钱包或创建 Privy 钱包（奖励打入该钱包；切勿输入私钥/助记词，官方从不索要，也不要求存款或代币授权）',
+      '绑定 X 账号并关注官方 @MossAI_Official，再加入官方 Telegram beta 群，完成三项验证任务',
+      '按页面提示在 X 发布分享帖并保留到 12 月 21 日公布名单，删帖可能取消资格；每个 X 与 Telegram 账号只能参加一次',
+      '12 月 21 日在官方 X 看中奖名单，中奖后按官方 Telegram 指引领取，USDT 在 5 个工作日内到账；未中奖也无损失，勿买任何自称 Moss 的代币'
+    ],
+    checklist_en: [
+      'Open the official draw page beta.moss.site/og-pass-draw and read the rules and prize tiers (verify the official domain; never use third-party airdrop links), noting the Dec. 20, 20:00 UTC+8 cutoff',
+      'Connect a wallet or create a Privy wallet (rewards are sent there; never enter private keys/mnemonics — the project never asks, and requires no deposit or token approval)',
+      'Link your X account, follow the official @MossAI_Official, and join the official Telegram beta group to complete the three verification tasks',
+      'Post the share post on X as prompted and keep it live until results on Dec. 21, as deleting it may void your entry; one entry per X and Telegram account',
+      'Check the winner list on the official X on Dec. 21 and, if you win, follow the official Telegram claim instructions — USDT arrives within five business days. If you do not win you lose nothing; never buy any token claiming to be Moss'
+    ],
+    checklist_links: ['https://beta.moss.site/og-pass-draw', 'https://beta.moss.site/og-pass-draw', 'https://beta.moss.site/og-pass-draw', 'https://beta.moss.site/og-pass-draw', 'https://beta.moss.site/og-pass-draw']
+  },
+  {
     id: 'airdrop-20261218-flop-testnet',
     name_zh: 'Flop Labs FLOP 测试网凭证（付费 AI 推理赚凭证，创世空投拟兑换主网 FLOP）',
     name_en: 'Flop Labs FLOP Testnet Vouchers (Paid AI Inference Earns Vouchers Toward the Genesis Airdrop)',
@@ -219,36 +248,5 @@ window.TOKVS_AIRDROPS = [
       'Track your AE rank on the Top 1,000 board and wait for the official mainnet and OG SBT distribution announcement; never buy any token claiming to be ROCX and never open any claim page'
     ],
     checklist_links: ['https://rocx-testnet.com', 'https://rocx-testnet.com', 'https://rocx-testnet.com', '', 'https://rocx-testnet.com']
-  },
-  {
-    id: 'airdrop-20261208-ondo-perps',
-    name_zh: 'Ondo Perps Season 1 奖励领取（12 月 7 日开启，12 月 28 日截止；OPAIPon 或 USDC，2027 年 1 月 7 日发放）',
-    name_en: 'Ondo Perps Season 1 Reward Claim (Opened Dec 7, Closes Dec 28; OPAIPon or USDC, Dropping Jan 7, 2027)',
-    desc_zh: '约 10 分钟核对 + 连接钱包领取 · 0 新增资金（仅 gas）：仅限 11 月 30 日 23:59（UTC）快照前在 Ondo Perps 赚过积分的老用户；Season 1 累计交易量 310 亿美元、18700 个钱包获积分，领取窗口 12 月 7 日开启、三周后（约 12 月 28 日）关闭，逾期未领作废。奖励为 OPAIPon（提供 Pre-IPO OpenAI 经济敞口的代币化票据，不是 OpenAI 股权、Ondo 与 OpenAI 无关联）或 USDC，2027 年 1 月 7 日发放到账，领取时才揭示具体奖励。注意：美国、巴拿马等地区用户被排除；领取入口只在官网 ondo.foundation 公布，不索要私钥/助记词，谨防仿冒领取页。Season 2 已从 12 月 1 日起计分，每周 30 万美元 USDC 池按交易量/流动性/持仓发放，参与 Season 2 须用真实资金在 Ondo Perps 交易（永续合约，有亏损甚至爆仓风险）。',
-    desc_en: '~10 minutes to check + connect wallet to claim · no new funds (gas only): for existing users only — those who earned Ondo Perps points before the Nov 30 snapshot at 23:59 UTC. Season 1 did $31B in cumulative volume with 18,700 wallets earning points; the claim window opened Dec 7 and closes three weeks later (around Dec 28), and unclaimed rewards are forfeited. Rewards are OPAIPon (a tokenized note giving pre-IPO OpenAI economic exposure — not OpenAI equity, and Ondo has no affiliation with OpenAI) or USDC, dropping to wallets on Jan 7, 2027; the exact reward is revealed during the claim. Note: users in the US, Panama and other restricted regions are excluded. The claim link is shared only on the official site ondo.foundation. Never share private keys/mnemonics; beware of fake claim pages. Season 2 has counted trades since Dec 1, with a weekly $300,000 USDC pool paid for volume, liquidity and open interest — joining Season 2 means trading with real funds on Ondo Perps (perpetuals carry a real risk of losses or liquidation).',
-    deadline: '2026-12-28',
-    tags: [
-      { zh: '空投领取', en: 'Airdrop claim' },
-      { zh: '仅限老参与者（Season 1 积分）', en: 'Existing participants only (Season 1 points)' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: 'OPAIPon 或 USDC 发放', en: 'Paid in OPAIPon or USDC' }
-    ],
-    link: 'https://ondo.foundation',
-    checklist_zh: [
-      '打开 Ondo Foundation 官网 ondo.foundation（只认官网入口，领取链接只在官网公布，勿点私信、回复或广告里的领取链接）',
-      '确认在 11 月 30 日 23:59（UTC）快照前赚过 Ondo Perps 积分（无积分则无资格；美国、巴拿马等地区用户被排除）',
-      '在官网公布的领取入口提交领取申请，按提示完成领取（奖励在领取时揭示：OPAIPon 或 USDC，2027 年 1 月 7 日发放到账）',
-      '在 12 月 28 日窗口关闭前完成领取，逾期未领作废；核对钱包到账，不要买入任何自称 ONDO 空投的代币',
-      '想继续参与 Season 2：自 12 月 1 日起的交易已计分，每周 30 万美元 USDC 池按交易量/流动性/持仓发放；只用能承受损失的资金交易永续合约'
-    ],
-    checklist_en: [
-      'Open the official Ondo Foundation site ondo.foundation (verify the official domain; the claim link is published only there — never click claim links from DMs, replies or ads)',
-      'Confirm you earned Ondo Perps points before the Nov 30 snapshot at 23:59 UTC (no points means no eligibility; users in the US, Panama and other restricted regions are excluded)',
-      'Submit the claim through the portal published on the official site and follow the prompts (the reward — OPAIPon or USDC — is revealed during the claim and drops to your wallet on Jan 7, 2027)',
-      'Finish before the window closes on Dec 28; unclaimed rewards are forfeited. Verify the credit in your wallet and never buy any token claiming to be an ONDO airdrop',
-      'To keep playing Season 2: trades since Dec 1 already count, and a weekly $300,000 USDC pool pays for volume, liquidity and open interest — only trade perpetuals with funds you can afford to lose'
-    ],
-    checklist_links: ['https://ondo.foundation', 'https://ondo.foundation', 'https://ondo.foundation', '', 'https://ondoperps.xyz']
   }
-
 ];
