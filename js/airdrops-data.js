@@ -14,6 +14,35 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261220-asentum',
+    name_zh: 'Asentum 激励测试网 XP（抗量子 L1，每日兑换/加流动性赚 XP，官方称 XP 按主网空投发放）',
+    name_en: 'Asentum Incentivised Testnet XP (Post-Quantum Layer 1; Daily Swaps and Liquidity Earn XP the Project Says the Mainnet Airdrop Pays On)',
+    desc_zh: '约 15–20 分钟/天 · 0 资金（测试网，需连接原生 ase1 钱包、绑定 X 账号，用免费测试 ASE）：Asentum 是主打抗量子签名的 Layer 1，激励测试网 2026 年 9 月 17 日开启 XP 计分，官方称 XP 是主网空投的发放依据。日常任务：在官方 DEX Auras 兑换每次 25 XP（每日上限 150）、加流动性每次 45 XP（上限 90）、小额转账每次 10 XP（上限 50），另有每日任务与连续活跃倍数；水龙头每 6 小时领 5 枚测试 ASE（以面板倒计时为准）。注意：官方未公布空投池规模、XP 兑换比例、快照与截止日，XP 不保证有价值；12 月 8 日官方曾清退约 8.8 万个刷量账号共 1.03 亿 XP，勿多号刷量。可选的质押倍数需买入主网 ASE 并锁 30 天、是真金风险，新手不要碰；只认官网 asentum.com 与空投面板 airdrop.asentum.com，不索要私钥/助记词，谨防仿冒。',
+    desc_en: '~15-20 minutes a day · zero cost (testnet; a native ase1 wallet, a linked X account and free test ASE required): Asentum is a Layer 1 built around post-quantum signatures, and its incentivised testnet started XP scoring on Sept. 17, 2026, with the project stating XP is what the mainnet airdrop pays out on. Daily routine: swaps on the official Auras DEX pay 25 XP each (150 cap), adding liquidity 45 XP each (90 cap) and small transfers 10 XP each (50 cap), plus daily quests and an activity-streak multiplier; the faucet drips 5 test ASE every six hours (trust the dashboard countdown). Note: no airdrop pool size, XP conversion rate, snapshot or closing date has been published, so XP is not guaranteed to be worth anything; on Dec. 8 the project purged about 103M XP from roughly 88,000 accounts flagged for farming, so do not multi-account. The optional staking multiplier requires buying mainnet ASE and locking it for 30 days — real money at real risk, skip it as a beginner. Official domains only: asentum.com and the dashboard at airdrop.asentum.com. Never share private keys/mnemonics; beware of fakes.',
+    deadline: '',
+    tags: [
+      { zh: '测试网积分', en: 'Testnet points' },
+      { zh: '需连接钱包 + X 账号', en: 'Wallet + X account required' },
+      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
+    ],
+    link: 'https://www.asentum.com/roadmap',
+    checklist_zh: [
+      '打开官网 asentum.com 路线图页确认激励测试网状态（认准官方域名，只用官网入口，勿点第三方空投链接）',
+      '进入官方空投面板 airdrop.asentum.com 注册并绑定 X 账号（水龙头验证需要，另有 XP 倍数加成）',
+      '按官方钱包指引创建原生 ase1 测试钱包并绑定到面板（MetaMask 无法签原生交易）；助记词离线备份，绝不输入任何网站',
+      '点 Faucet drip 领 5 枚测试 ASE（每 6 小时一次），只用测试币，不转入真实资金、不买主网 ASE 质押',
+      '每日做满：Auras 兑换 6 次、加流动性 2 次、小额转账 5 次加面板每日任务，在面板核对 XP；勿多号刷量，官方已清退刷量账号'
+    ],
+    checklist_en: [
+      'Open the roadmap page at asentum.com to confirm the incentivised testnet status (verify the official domain; use only the official entry, never third-party airdrop links)',
+      'Register on the official dashboard at airdrop.asentum.com and link your X account (needed for faucet verification, and it adds an XP multiplier)',
+      'Create a native ase1 testnet wallet following the official wallet guide and link it to the dashboard (MetaMask cannot sign these native transactions); back up the recovery phrase offline and never type it into any website',
+      'Click Faucet drip for 5 test ASE (once every six hours); test tokens only — never send real funds or buy mainnet ASE for the staking multiplier',
+      'Daily routine: six Auras swaps, two liquidity adds, five small transfers plus the dashboard quests, then check your XP; do not multi-account, as the project has purged farming accounts'
+    ],
+    checklist_links: ['https://www.asentum.com/roadmap', '', '', '', '']
+  },
+  {
     id: 'airdrop-20261219-moss-ai',
     name_zh: 'Moss AI Early Access OG Pass 抽奖（12 月 20 日 20:00 截止，奖池最高 1 万 USDT + OG Pass NFT）',
     name_en: 'Moss AI Early Access OG Pass Draw (Closes Dec. 20 at 20:00 UTC+8; Pool up to 10,000 USDT Plus OG Pass NFTs)',
@@ -218,35 +247,5 @@ window.TOKVS_AIRDROPS = [
       'Wait for the official testnet-end, conversion-rate and $ARO distribution announcements; never enter private keys/mnemonics and never open any claim page'
     ],
     checklist_links: ['https://docs.aro.network/campaign-hub/testnet-s2/', '', '', '', '']
-  },
-  {
-    id: 'airdrop-20261212-rocx',
-    name_zh: 'RocX 测试网积分（Base Sepolia 身份与声誉层，每日任务赚 AE，1100 枚 OG SBT）',
-    name_en: 'RocX Testnet Points (Base Sepolia Identity and Reputation Layer, Daily Missions Earn AE, 1,100 OG SBTs)',
-    desc_zh: '约 10–15 分钟/天 + 至少 10 天原创内容 · 0 资金（测试网免费测试 ETH）：Web3 身份与声誉层 RocX 的公开测试网已在 Base Sepolia 上线（2026 年 10 月 5 日），做每日任务赚 Active Energy（AE）：每日签到 100 AE、注册一条原创 Web3 内容链接（PoA）300 AE/天、评价 5 条他人内容 100 AE，另有每周任务与 DeFi 测试操作；AE 前 1000 名钱包 + 100 个随机抽取的合格钱包在主网上线后各得一枚不可转让的 RocX OG SBT。注意：官方尚未宣布任何代币或代币空投，AE 不是代币、不能保证兑换，SBT 不可交易、官方未说明持有价值；参选资格要求至少 10 条有效 PoA 链接（每天最多 1 条，至少需要 10 天），且须绑定 X 账号；只认官方域名 rocx-testnet.com（测试网应用）与 rocx.io，不索要私钥/助记词，谨防仿冒。',
-    desc_en: '~10–15 minutes a day + at least 10 days of original content · zero cost (free test ETH on testnet): RocX, a Web3 identity and reputation layer, runs its public testnet on Base Sepolia (live since Oct 5, 2026). Daily missions earn Active Energy (AE): a daily check-in for 100 AE, registering one original Web3 content link (Proof of Activity, PoA) for 300 AE a day, and rating five submissions from other users for 100 AE, plus weekly missions and test DeFi actions. The top 1,000 wallets by AE and 100 randomly drawn eligible wallets each receive one non-transferable RocX OG SBT after mainnet. Note: the team has announced no token and no token airdrop — AE is not a token and conversion is not guaranteed, the SBT cannot be traded, and the team has not said what holding one will be worth. Eligibility needs at least 10 valid PoA links (one per day at most, so at least 10 days) and a linked X account. Official domains only: rocx-testnet.com (testnet app) and rocx.io. Never share private keys/mnemonics; beware of fakes.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet' },
-      { zh: '潜在空投（1100 枚 OG SBT，未宣布代币）', en: 'Potential airdrop (1,100 OG SBTs, no token announced)' },
-      { zh: '需连接钱包 + X 账号', en: 'Wallet + X account required' },
-      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
-    ],
-    link: 'https://rocx-testnet.com',
-    checklist_zh: [
-      '打开官方测试网应用 rocx-testnet.com（认准官方域名，只用官网入口，勿点第三方空投链接）',
-      '连接全新测试钱包（切换到 Base Sepolia 网络），绑定 X 账号并完成“Start here”任务（关注 RocX 后领 300 AE，解锁每日任务）',
-      '每天做三件套赚 AE：每日签到 100 AE、提交 1 条原创 Web3 内容链接（PoA，300 AE）、评价 5 条他人内容（100 AE）；任务每天 00:00（UTC）重置',
-      '用测试 ETH 试 DeFi Planet 的存入、借贷、兑换与跨链操作，并做每周任务与小游戏赚额外 AE；至少攒满 10 条有效 PoA 链接才有参选资格',
-      '在 Top 1,000 榜单跟踪自己的 AE 排名，等官方公布主网与 OG SBT 发放安排；全程不买任何自称 ROCX 的代币、不点任何领取页面'
-    ],
-    checklist_en: [
-      'Open the official testnet app rocx-testnet.com (verify the official domain; use only the official entry, never third-party airdrop links)',
-      'Connect a fresh test wallet (switch to the Base Sepolia network), link your X account and finish the “Start here” task (follow RocX to claim 300 AE and unlock the daily missions)',
-      'Do the daily trio for AE: daily check-in for 100 AE, submit one original Web3 content link (PoA, 300 AE) and rate five submissions from other users (100 AE); missions reset daily at 00:00 UTC',
-      'Try DeFi Planet with test ETH — deposits, borrowing, swaps and bridging — and do the weekly missions and games for extra AE; you need at least 10 valid PoA links to qualify',
-      'Track your AE rank on the Top 1,000 board and wait for the official mainnet and OG SBT distribution announcement; never buy any token claiming to be ROCX and never open any claim page'
-    ],
-    checklist_links: ['https://rocx-testnet.com', 'https://rocx-testnet.com', 'https://rocx-testnet.com', '', 'https://rocx-testnet.com']
   }
 ];
