@@ -14,6 +14,35 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261221-ghostdrive',
+    name_zh: 'Ghostdrive 激励测试网积分（加密存储/AI 记忆，节点/知识/治理赚积分，官方称主网从社区分配兑换）',
+    name_en: 'Ghostdrive Incentivised Testnet Points (Encrypted Storage and AI Memory; Nodes, Knowledge and Governance Earn Points the Project Says Convert From the Community Allocation at Mainnet)',
+    desc_zh: '约 10 分钟上手 + 持续贡献 · 0 资金（测试网，需连接专用测试钱包、无 gas、不要求存款）：Ghostdrive 是加密存储与 AI 记忆应用，激励测试网 2026 年 11 月 6 日上线，公开主网目标 2027 年 3 月 6 日（须先过外部审计）。只认可核实工作：节点在线 10 分/天、被采纳的 bug 报告 50/200/1000 分、合并的代码 PR 100–500 分、通过审核的知识贡献 150 分、成立的 DAO 提案 100 分，邀请得被邀请人积分的 3.69%（180 天、每月上限 369 分）；注册、关注、转发不计分。官方称积分主网时从社区活动分配（DRIVE 总量 3.69 亿枚的 9.63%、约 3553 万枚、90 天一波）经领取树兑换，但 DAO 尚未决定测试网份额、未公布兑换比例，官方明说积分不是代币、不保证有价值，测试 DRIVE 无价值且可能重置。注意：跑节点需一台常开电脑或小服务器、是时间与电费成本，新手先做知识贡献与 DAO 投票；应用会显示 24 个恢复词，离线抄下、绝不发给任何人或输入其他网站；只认官网 ghostdrive.com，不索要存款，任何卖测试币或白名单的都是诈骗。无公布截止日。',
+    desc_en: '~10 minutes to set up + ongoing contributions · zero cost (testnet; a dedicated test wallet required, no gas, no deposit): Ghostdrive is an encrypted storage and AI-memory app whose incentivised testnet opened Nov. 6, 2026, with public mainnet targeted for Mar. 6, 2027 after an external audit. Only verified work counts: 10 points per day of node uptime, 50/200/1,000 for accepted bug reports by severity, 100-500 for merged code pull requests, 150 for admitted knowledge contributions and 100 for DAO proposals that stand, plus 3.69% of invitees\' verified points for 180 days capped at 369 a month; signing up, following or reposting earns nothing. The project says points convert at mainnet through a claim tree paid from the Community activity allocation (9.63% of the 369M DRIVE supply, about 35.53M, in 90-day waves), but the DAO has not set the testnet share or any conversion rate, and it states plainly that points are not tokens and nothing is guaranteed; test DRIVE has no value and may be reset. Note: running a node needs an always-on computer or small server, a real time and power cost — beginners should start with knowledge contributions and DAO voting. The app shows 24 recovery words: write them down offline and never send them to anyone or type them into another site. Official site only: ghostdrive.com; no deposit is ever required, and anyone selling test tokens or whitelist spots is a scammer. No closing date announced.',
+    deadline: '',
+    tags: [
+      { zh: '测试网积分', en: 'Testnet points' },
+      { zh: '需连接钱包', en: 'Wallet required' },
+      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
+    ],
+    link: 'https://www.ghostdrive.com/News/join-the-testnet-wallet-test-drive-dao',
+    checklist_zh: [
+      '打开官方测试网指南 ghostdrive.com 通读规则（认准官方域名，只用官网入口，勿点第三方空投链接），确认积分不保证兑换、无需存款',
+      '在官网用 passkey 创建 Ghostdrive 保险库，离线抄下应用显示的 24 个恢复词，绝不发给任何人、绝不输入其他网站',
+      '完成新手步骤（封存一个测试文件、向 Ghost 提问、铸造 Ghost 名字），再在设置里绑定一个专用测试钱包并指定领取钱包',
+      '按官方指南领免费测试 DRIVE 并申请加入 DAO 投票（无 gas、测试币无价值，勿向任何人购买）',
+      '选力所能及的可核实贡献持续做：知识贡献、DAO 提案、bug 报告或跑节点（节点需常开设备，先算电费），定期核对积分并留意官方主网与兑换公告'
+    ],
+    checklist_en: [
+      'Open the official testnet guide at ghostdrive.com and read the rules (verify the official domain; official entry points only, never third-party airdrop links), noting points are not guaranteed to convert and no deposit is required',
+      'Create your Ghostdrive vault on the official site with a passkey and write down the 24 recovery words offline; never send them to anyone or type them into another site',
+      'Finish the onboarding steps (seal a test file, ask Ghost a question, mint a Ghost name), then link a dedicated test wallet in Settings and name your claim wallet',
+      'Claim free test DRIVE and apply to join the DAO to vote, following the official guide (no gas; test tokens have no value — never buy them from anyone)',
+      'Keep doing verified work you can sustain — knowledge contributions, DAO proposals, bug reports or running a node (a node needs an always-on device, so count the power cost first) — and check your points and official mainnet and conversion announcements regularly'
+    ],
+    checklist_links: ['https://www.ghostdrive.com/News/join-the-testnet-wallet-test-drive-dao', '', '', 'https://www.ghostdrive.com/News/join-the-testnet-wallet-test-drive-dao', '']
+  },
+  {
     id: 'airdrop-20261220-asentum',
     name_zh: 'Asentum 激励测试网 XP（抗量子 L1，每日兑换/加流动性赚 XP，官方称 XP 按主网空投发放）',
     name_en: 'Asentum Incentivised Testnet XP (Post-Quantum Layer 1; Daily Swaps and Liquidity Earn XP the Project Says the Mainnet Airdrop Pays On)',
@@ -41,35 +70,6 @@ window.TOKVS_AIRDROPS = [
       'Daily routine: six Auras swaps, two liquidity adds, five small transfers plus the dashboard quests, then check your XP; do not multi-account, as the project has purged farming accounts'
     ],
     checklist_links: ['https://www.asentum.com/roadmap', '', '', '', '']
-  },
-  {
-    id: 'airdrop-20261219-moss-ai',
-    name_zh: 'Moss AI Early Access OG Pass 抽奖（12 月 20 日 20:00 截止，奖池最高 1 万 USDT + OG Pass NFT）',
-    name_en: 'Moss AI Early Access OG Pass Draw (Closes Dec. 20 at 20:00 UTC+8; Pool up to 10,000 USDT Plus OG Pass NFTs)',
-    desc_zh: '约 5 分钟 · 0 资金（需连接钱包/Privy 钱包、绑定 X 并加入 Telegram 群，不要求存款）：Moss 是让 AI 代理发行并运营自己代币的链上资本市场协议，Early Access 活动在官方页 beta.moss.site/og-pass-draw 进行，12 月 20 日 20:00（UTC+8）截止、12 月 21 日公布中奖名单。奖池随参与人数阶梯上升：起步 2000 USDT + 10 枚 OG Pass NFT，5 万人以上升至 1 万 USDT + 20 枚；USDT 奖发给 80–400 名中奖者，奖励在名单公布后 5 个工作日内打入绑定的 Privy 钱包。注意：这是抽奖不是保底空投，绝大多数参与者无奖；OG Pass 总量上限 5000 枚、官方称持有者有未来空投资格与加成，但未公布代币与兑换规则，不保证有价值；每个 X 与 Telegram 账号只能参加一次，分享帖须保留到公布名单。只认官网 moss.site 与活动页 beta.moss.site，不索要私钥/助记词、不要求存款或代币授权，索要的都是仿冒。',
-    desc_en: '~5 minutes · zero cost (wallet/Privy wallet connection, linking X and joining the Telegram group required; no deposit): Moss is an onchain capital-market protocol where AI agents issue and run their own tokens, and its Early Access draw runs on the official page beta.moss.site/og-pass-draw, closing Dec. 20 at 20:00 UTC+8 with winners announced Dec. 21. The pool steps up with participation: from 2,000 USDT plus 10 OG Pass NFTs at the start to 10,000 USDT plus 20 NFTs above 50,000 participants; USDT prizes go to 80-400 winners and are sent to the linked Privy wallet within five business days of the announcement. Note: this is a draw, not a guaranteed airdrop — most entrants win nothing. OG Pass supply is capped at 5,000 and the project says holders get future airdrop eligibility and multipliers, but no token or conversion rules have been published, so it is not guaranteed to be worth anything. One entry per X and Telegram account, and the share post must stay live until results are announced. Use only moss.site and beta.moss.site; it never asks for private keys/mnemonics, deposits or token approvals — anything that does is a fake.',
-    deadline: '2026-12-20',
-    tags: [
-      { zh: '抽奖/潜在空投', en: 'Draw / potential airdrop' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金', en: 'Zero cost' }
-    ],
-    link: 'https://beta.moss.site/og-pass-draw',
-    checklist_zh: [
-      '打开官方活动页 beta.moss.site/og-pass-draw 通读规则与奖池阶梯（认准官方域名，勿点第三方空投链接），确认 12 月 20 日 20:00（UTC+8）截止',
-      '连接钱包或创建 Privy 钱包（奖励打入该钱包；切勿输入私钥/助记词，官方从不索要，也不要求存款或代币授权）',
-      '绑定 X 账号并关注官方 @MossAI_Official，再加入官方 Telegram beta 群，完成三项验证任务',
-      '按页面提示在 X 发布分享帖并保留到 12 月 21 日公布名单，删帖可能取消资格；每个 X 与 Telegram 账号只能参加一次',
-      '12 月 21 日在官方 X 看中奖名单，中奖后按官方 Telegram 指引领取，USDT 在 5 个工作日内到账；未中奖也无损失，勿买任何自称 Moss 的代币'
-    ],
-    checklist_en: [
-      'Open the official draw page beta.moss.site/og-pass-draw and read the rules and prize tiers (verify the official domain; never use third-party airdrop links), noting the Dec. 20, 20:00 UTC+8 cutoff',
-      'Connect a wallet or create a Privy wallet (rewards are sent there; never enter private keys/mnemonics — the project never asks, and requires no deposit or token approval)',
-      'Link your X account, follow the official @MossAI_Official, and join the official Telegram beta group to complete the three verification tasks',
-      'Post the share post on X as prompted and keep it live until results on Dec. 21, as deleting it may void your entry; one entry per X and Telegram account',
-      'Check the winner list on the official X on Dec. 21 and, if you win, follow the official Telegram claim instructions — USDT arrives within five business days. If you do not win you lose nothing; never buy any token claiming to be Moss'
-    ],
-    checklist_links: ['https://beta.moss.site/og-pass-draw', 'https://beta.moss.site/og-pass-draw', 'https://beta.moss.site/og-pass-draw', 'https://beta.moss.site/og-pass-draw', 'https://beta.moss.site/og-pass-draw']
   },
   {
     id: 'airdrop-20261218-flop-testnet',
