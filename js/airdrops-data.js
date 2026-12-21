@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261222-inaya-network',
+    name_zh: 'Inaya Network Genesis 空投（BNB 测试网加密存储，上传文件赚 INAYA，白皮书预留总量 3.3%）',
+    name_en: 'Inaya Network Genesis Airdrop (Encrypted Storage on BNB Chain Testnet; Upload Files to Earn INAYA From a Whitepaper Pool of 3.3% of Supply)',
+    desc_zh: '约 15 分钟上手 + 上传 30 个测试文件 · 0 资金（BNB Chain 测试网，需连接专用测试钱包、领免费测试币付 gas，不要求存款）：Inaya Network 是客户端加密的去中心化存储项目，目前只在 BNB Chain 测试网运行。白皮书预留 100 万枚 INAYA（固定总量 3000 万枚的 3.33%）作 Genesis 空投，称测试网奖励在 TGE 时按资格与反女巫检查兑换为主网分配；应用内每成功上传一个文件记 0.01 INAYA、每钱包上限 0.3 INAYA（即 30 次上传封顶），贡献者表单与推荐另有份额（推荐奖励需经 Didit 做 KYC，不想实名就只做上传）。注意：TGE 日期、兑换比例、领取日期与快照均未公布，代币尚未上线、测试 INAYA 无价值，不保证最终有收益；项目未经独立安全审计，只上传无意义的测试文件、绝不传真实资料；只认官网 inayanetwork.com，不索要私钥/助记词，任何卖 INAYA 或白名单的都是诈骗。无公布截止日。',
+    desc_en: '~15 minutes to set up + 30 test-file uploads · zero cost (BNB Chain Testnet; a dedicated test wallet required, free test tokens cover gas, no deposit): Inaya Network is a client-side-encrypted decentralized storage project currently live only on BNB Chain Testnet. Its whitepaper reserves 1,000,000 INAYA (3.33% of the fixed 30,000,000 supply) for the Genesis Airdrop and says testnet rewards convert to mainnet allocations at TGE subject to eligibility and anti-Sybil checks; each successful upload records 0.01 INAYA up to a 0.3 INAYA per-wallet cap (30 uploads fill it), with contributor forms and referrals taking separate shares (referral rewards require Didit KYC — skip referrals if you do not want identity checks). Note: no TGE date, conversion rate, claim date or snapshot has been announced, the token is not live and test INAYA has no value, so no payout is guaranteed. The project has no independent security audit: upload only dummy files, never real data. Official site only: inayanetwork.com. Never share private keys/mnemonics; anyone selling INAYA or whitelist spots is a scam. No end date has been announced.',
+    deadline: '',
+    tags: [
+      { zh: '测试网交互', en: 'Testnet tasks' },
+      { zh: '潜在空投（白皮书预留 3.3%）', en: 'Potential airdrop (3.3% whitepaper pool)' },
+      { zh: '需连接测试钱包', en: 'Test wallet required' },
+      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
+    ],
+    link: 'https://www.inayanetwork.com/',
+    checklist_zh: [
+      '先看官网 inayanetwork.com 与白皮书（认准官方域名，勿点第三方空投链接），确认接受 TGE 与兑换比例未公布、可能零收益',
+      '准备一个空的专用测试钱包并切换到 BNB Chain 测试网（Chain ID 97），绝不用存有真实资产的钱包',
+      '在官网连接钱包完成免费签名注册，领测试 INAYA 与测试 mUSDT（每次 500 测试 INAYA + 100 测试 mUSDT）',
+      '上传 30 个无意义的测试文件（每次记 0.01 INAYA、钱包上限 0.3 INAYA），在 Genesis Airdrop 页确认进度封顶；绝不上传真实资料',
+      '可选：填贡献者表单；推荐奖励需 Didit KYC，不想实名就跳过。等官方公布 TGE 与领取安排，全程不输入私钥/助记词'
+    ],
+    checklist_en: [
+      'Read the official site inayanetwork.com and its whitepaper first (verify the official domain; never use third-party airdrop links) and accept that the TGE and conversion rate are unannounced and the payout may be zero',
+      'Prepare an empty dedicated test wallet and switch it to BNB Chain Testnet (Chain ID 97); never use a wallet holding real assets',
+      'Connect the wallet on the official site, sign up with the free signature and claim test INAYA and test mUSDT (500 test INAYA + 100 test mUSDT per request)',
+      'Upload 30 dummy test files (0.01 INAYA each, 0.3 INAYA wallet cap) and confirm the cap on the Genesis Airdrop tab; never upload real data',
+      'Optional: submit a contributor form; referral rewards require Didit KYC, so skip them if you do not want identity checks. Wait for official TGE and claim announcements; never enter private keys/mnemonics'
+    ],
+    checklist_links: ['https://www.inayanetwork.com/', '', 'https://www.inayanetwork.com/', '', '']
+  },
+  {
     id: 'airdrop-20261221-ghostdrive',
     name_zh: 'Ghostdrive 激励测试网积分（加密存储/AI 记忆，节点/知识/治理赚积分，官方称主网从社区分配兑换）',
     name_en: 'Ghostdrive Incentivised Testnet Points (Encrypted Storage and AI Memory; Nodes, Knowledge and Governance Earn Points the Project Says Convert From the Community Allocation at Mainnet)',
@@ -217,35 +247,5 @@ window.TOKVS_AIRDROPS = [
       'Check the hourly XAUT rewards in your spot account and redeem the staked assets under the official rules after mining ends on Dec 24; never enter private keys/mnemonics'
     ],
     checklist_links: ['https://www.gate.com/announcements/article/103246', '', 'https://www.gate.com/announcements/article/103246', '', '']
-  },
-  {
-    id: 'airdrop-20261213-aro-network',
-    name_zh: 'ARO Network 测试网 S2（跑节点赚 Jade 积分，官方称计入未来 $ARO 空投资格）',
-    name_en: 'ARO Network Testnet S2 (Run a Node to Earn Jade Points the Docs Say Count Toward Future $ARO Drops)',
-    desc_zh: '约 20 分钟上手 + 节点长期在线 · 0 资金（免费节点即可，可选硬件 ARO Pod 需真金购买、非必需）：面向 AI 智能体的边缘网络 ARO Network 测试网 S2 进行中，用闲置家庭宽带与设备资源跑 ARO Desktop 或 ARO Mobile 节点赚 Jade 积分，每日释放 1 亿 Jade（ARO Lite 500 万、标准节点 9500 万）；官方文档称 Jade 与 Badge 是测试网结束后未来 $ARO 空投资格的关键指标，S2 每月另拨总量 0.8%（S1 已拨 5%）。注意：Jade 是积分、不是代币，兑换比例、TGE 与领取日期均未公布，不保证有价值；跑节点会共享你的家庭 IP 与带宽，介意者勿参加；只认官方域名 aro.network 与 docs.aro.network，不索要私钥/助记词，谨防仿冒。测试网无公布截止日。',
-    desc_en: '~20 minutes to set up + node stays online · zero cost (free node is enough; the optional ARO Pod hardware costs real money and is not required): ARO Network, an edge network for AI agents, is running Testnet S2. Run an ARO Desktop or ARO Mobile node sharing idle residential bandwidth and device resources to earn Jade points, with 100,000,000 Jade released daily (5,000,000 for ARO Lite, 95,000,000 for standard nodes). The official docs say Jade and Badges are key metrics for future $ARO drop eligibility after the testnet, with an extra 0.8% of total supply allocated per month during S2 on top of 5% from S1. Note: Jade are points, not tokens — the conversion rate, TGE and claim dates are unannounced and value is not guaranteed. Running a node shares your residential IP address and bandwidth; skip it if that bothers you. Official domains only: aro.network and docs.aro.network. Never share private keys/mnemonics; beware of fakes. No testnet end date has been announced.',
-    deadline: '',
-    tags: [
-      { zh: '测试网节点', en: 'Testnet node' },
-      { zh: '潜在空投（Jade 积分）', en: 'Potential airdrop (Jade points)' },
-      { zh: '需共享家庭宽带/IP', en: 'Shares residential bandwidth/IP' },
-      { zh: '0 资金（免费节点）', en: 'Zero cost (free node)' }
-    ],
-    link: 'https://docs.aro.network/campaign-hub/testnet-s2/',
-    checklist_zh: [
-      '先读官方测试网 S2 文档 docs.aro.network（认准官方域名，只用官网入口，勿点第三方空投链接），确认接受共享家庭 IP 与带宽',
-      '在官方 Dashboard 注册 ARO 账号（只认 aro.network 域名），不要买任何自称 ARO 的代币',
-      '下载并安装 ARO Desktop 或 ARO Mobile 节点，按官方指引绑定节点并保持在线贡献闲置带宽与设备资源',
-      '在 Dashboard 跟踪每日 Jade 积分与 Badge 收集情况，Jade 每日池 1 亿按资源贡献分配',
-      '等官方公布测试网结束、兑换比例与 $ARO 发放安排；全程不输入私钥/助记词、不点任何领取页面'
-    ],
-    checklist_en: [
-      'Read the official Testnet S2 docs at docs.aro.network first (verify the official domain; use only the official entry, never third-party airdrop links) and confirm you accept sharing your residential IP and bandwidth',
-      'Register an ARO account on the official Dashboard (aro.network domain only); never buy any token claiming to be ARO',
-      'Download and install an ARO Desktop or ARO Mobile node, bind it following the official guide and keep it online contributing idle bandwidth and device resources',
-      'Track your daily Jade points and Badge collection in the Dashboard; the 100,000,000 daily Jade pool is split by resource contribution',
-      'Wait for the official testnet-end, conversion-rate and $ARO distribution announcements; never enter private keys/mnemonics and never open any claim page'
-    ],
-    checklist_links: ['https://docs.aro.network/campaign-hub/testnet-s2/', '', '', '', '']
   }
 ];
