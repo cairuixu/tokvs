@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261224-iceroot',
+    name_zh: 'IceRoot 公开测试网（抗量子 L1，领测试 tROOT 转账体验，草案预留 10% 给测试网与上线参与）',
+    name_en: 'IceRoot Public Testnet (Post-Quantum Layer 1; Claim Test tROOT and Try Transfers, With a Draft 10% Reserved for Testnet and Launch Participation)',
+    desc_zh: '约 15–20 分钟上手 · 0 资金（公开测试网，需新建专用测试钱包、加入官方 Discord 领测试币，不要求存款）：IceRoot 是 Mono Labs 开发的抗量子 Layer 1（ML-DSA-65 签名、无智能合约、原生数字资产），公开测试网 2026 年 12 月 11 日上线（Chain ID 17668，地址以 tice1 开头），主网目标 2027 年 2 月 5 日（须先过测试与独立审计）。官方草案拟在创世发行 1 亿枚 ROOT，其中 1000 万枚（10%）预留给测试网与上线参与，另有 5 万枚社区奖励池（每 7 天最多发 5000 枚）与 GitHub 赏金；但参与计分、个人上限、地址绑定与截止日均未公布，奖励属酌情发放、不保证人人有份。玩法：装官方钱包选 Public Testnet，在官方 Discord 的 #faucet 频道发「testnet 10 你的地址」领测试 tROOT（每人每月上限 100 枚），再向第二个测试地址转账并在浏览器核对。注意：ROOT 尚未上线、测试 tROOT 无价值且不结转，项目无已公布审计，只用新建的空钱包、绝不导入存有真实资产的钱包助记词；只认官网 iceroot.com 与文档 docs.iceroot.com，不索要私钥/助记词，任何卖 ROOT 或声称可领取的都是诈骗。无公布截止日，限 18 岁以上。',
+    desc_en: '~15-20 minutes to set up · zero cost (public testnet; a fresh dedicated test wallet and the official Discord faucet required, no deposit): IceRoot is a post-quantum Layer 1 from Mono Labs (ML-DSA-65 signatures, no smart contracts, native digital assets) whose public testnet opened Dec. 11, 2026 (Chain ID 17668, addresses start with tice1), with mainnet targeted for Feb. 5, 2027 subject to testing and independent audits. The draft genesis plan issues 100M ROOT with 10M (10%) reserved for testnet and launch participation, plus a 50,000 ROOT community rewards pool (at most 5,000 per seven days) and GitHub bounties; but scoring, per-person caps, address binding and deadlines are unpublished and rewards are discretionary, so nothing is guaranteed. How it works: install the official wallet, select Public Testnet, post "testnet 10 <your address>" in the official Discord #faucet channel for test tROOT (up to 100 per person per month), then send some to a second testnet address and verify it in the explorer. Note: ROOT is not live, test tROOT has no value and does not carry over, and no audit has been published — use a brand-new empty wallet and never import the recovery phrase of a wallet holding real assets. Official domains only: iceroot.com and docs.iceroot.com. Never share private keys/mnemonics; anyone selling ROOT or claiming a claim is open is a scammer. No closing date announced; 18+ only.',
+    deadline: '',
+    tags: [
+      { zh: '测试网交互', en: 'Testnet tasks' },
+      { zh: '潜在空投（草案预留 10%）', en: 'Potential airdrop (10% draft pool)' },
+      { zh: '需新建测试钱包 + Discord', en: 'Fresh test wallet + Discord required' },
+      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
+    ],
+    link: 'https://docs.iceroot.com/getting-started/introduction/',
+    checklist_zh: [
+      '打开官方文档 docs.iceroot.com 通读测试网说明（认准 iceroot.com 官方域名，勿点第三方空投链接），确认 ROOT 未上线、奖励不保证',
+      '从官网 iceroot.com 下载页装官方钱包（核对发布者为 Mono Labs R&D LLC），新建一个空的专用测试钱包，绝不导入真实钱包的助记词',
+      '在钱包设置里选择 Public Testnet（Chain ID 17668），复制以 tice1 开头的收款地址',
+      '加入官方 Discord，在 #faucet 频道发「testnet 10 你的地址」领测试 tROOT（每月上限 100 枚）；只发公开地址，绝不发私钥/助记词',
+      '向自己的第二个测试地址转一小笔 tROOT 并在官方浏览器核对到账；留意官方公布的参与计分与地址绑定规则，不买任何自称 ROOT 的代币'
+    ],
+    checklist_en: [
+      'Read the testnet guide at the official docs, docs.iceroot.com (verify the iceroot.com domain; never use third-party airdrop links), noting ROOT is not live and rewards are not guaranteed',
+      'Install the official wallet from the downloads page at iceroot.com (check the publisher is Mono Labs R&D LLC) and create a fresh, empty test wallet; never import the recovery phrase of a real wallet',
+      'Select Public Testnet in the wallet settings (Chain ID 17668) and copy your receiving address starting with tice1',
+      'Join the official Discord and post "testnet 10 <your address>" in the #faucet channel for test tROOT (up to 100 per month); share only your public address, never private keys/mnemonics',
+      'Send a small amount of tROOT to a second testnet address of yours and verify it in the official explorer; watch for official scoring and address-binding rules, and never buy any token claiming to be ROOT'
+    ],
+    checklist_links: ['https://docs.iceroot.com/getting-started/introduction/', '', '', '', '']
+  },
+  {
     id: 'airdrop-20261222-inaya-network',
     name_zh: 'Inaya Network Genesis 空投（BNB 测试网加密存储，上传文件赚 INAYA，白皮书预留总量 3.3%）',
     name_en: 'Inaya Network Genesis Airdrop (Encrypted Storage on BNB Chain Testnet; Upload Files to Earn INAYA From a Whitepaper Pool of 3.3% of Supply)',
@@ -188,35 +218,6 @@ window.TOKVS_AIRDROPS = [
       'Check your WP on the board and optionally invite friends (120 WP per qualified referral, first ten); never enter private keys/mnemonics or approve any token spend'
     ],
     checklist_links: ['https://writ.fi/early', 'https://writ.fi/early', 'https://writ.fi/early', 'https://writ.fi/earn', 'https://writ.fi/early']
-  },
-  {
-    id: 'airdrop-20261215-gama-first-firing',
-    name_zh: 'GAMA First Firing 测试网 Heat 积分（GIWA Sepolia，12 月 24 日截止；100 Heat 抽一次奖）',
-    name_en: 'GAMA First Firing Testnet Heat Points (GIWA Sepolia, Closes Dec 24; 100 Heat per Prize Draw)',
-    desc_zh: '约 15–25 分钟上手 + 每日任务 · 0 资金（测试网，需连接钱包、用免费测试 ETH）：GAMA 是 GIWA（Upbit 运营方 Dunamu 的以太坊 L2）上的代币发行与社交交易平台，现运行于 GIWA Sepolia 测试网。First Firing 活动 11 月 24 日开启、12 月 24 日 04:56（UTC）截止：交易/发行 Tiles、发交易观点、做 X 任务与邀请赚 Heat，每 100 Heat 可抽一次奖，奖池宣称含 1105 万枚 GAMA、1 万 USDT 与手机耳机等实物。注意：这是抽奖不是保底空投，单次抽奖可能无奖；官方未公布 Heat 兑换代币的比例、也未确认单独空投，GAMA 奖金主网后才发放；需绑定 X 账号（部分任务有粉丝数/账号年龄要求）；合约未经审计，只用专用测试钱包、只认官网 launch.gamatiles.com，不索要私钥/助记词，谨防仿冒。',
-    desc_en: '~15–25 minutes to set up + daily tasks · zero cost (testnet; wallet connection and free test ETH required): GAMA is a token launchpad and social trading app on GIWA, the Ethereum layer 2 from Upbit operator Dunamu, currently on the GIWA Sepolia testnet. Its First Firing campaign opened Nov 24 and closes Dec 24 at 04:56 UTC: earn Heat by trading or launching Tiles, posting trade calls, completing X tasks and inviting friends, then spend 100 Heat per prize draw from an advertised pool of 11.05M GAMA, 10,000 USDT and physical prizes such as phones and earbuds. Note: this is a prize draw, not a guaranteed airdrop — a draw may win nothing. No Heat-to-token conversion rate or separate airdrop has been announced, and GAMA prizes are paid after mainnet launch. Linking an X account is required (some tasks have follower-count or account-age requirements). Contracts are unaudited; use a dedicated testnet wallet and only the official site launch.gamatiles.com. Never share private keys/mnemonics; beware of fakes.',
-    deadline: '2026-12-24',
-    tags: [
-      { zh: '测试网积分', en: 'Testnet points' },
-      { zh: '需连接钱包', en: 'Wallet connection' },
-      { zh: '0 资金（测试 ETH）', en: 'Zero cost (test ETH)' }
-    ],
-    link: 'https://launch.gamatiles.com/firing',
-    checklist_zh: [
-      '打开官网活动页 launch.gamatiles.com/firing 通读规则（认准官方域名，勿点第三方空投链接）',
-      '用专用测试钱包登录并切换到 GIWA Sepolia 网络（链 ID 91342），绑定 X 账号',
-      '从 GIWA 官方水龙头领免费测试 ETH，不要往测试钱包转入真实资金',
-      '做 Earn Heat 任务：交易 Tiles、发交易观点、完成 X 任务（每天只有一次 Tile 发行计 Heat）',
-      '攒满 100 Heat 后抽一次奖并查看结果；12 月 24 日截止前用完 Heat，不买任何自称 GAMA 的主网代币'
-    ],
-    checklist_en: [
-      'Open the official campaign page at launch.gamatiles.com/firing and read the rules (verify the official domain; never use third-party airdrop links)',
-      'Log in with a dedicated testnet wallet, switch to GIWA Sepolia (chain ID 91342), and link your X account',
-      'Claim free test ETH from the official GIWA faucet; never send real funds to the testnet wallet',
-      'Complete Earn Heat tasks: trade Tiles, post trade calls and finish X tasks (only one Tile launch per day counts for Heat)',
-      'Spend 100 Heat per prize draw and check the result; use up your Heat before the Dec 24 close and never buy any mainnet token claiming to be GAMA'
-    ],
-    checklist_links: ['https://launch.gamatiles.com/firing', 'https://launch.gamatiles.com/firing', '', 'https://launch.gamatiles.com/firing', 'https://launch.gamatiles.com/firing']
   },
   {
     id: 'airdrop-20261214-gate-xaut-launchpool',
