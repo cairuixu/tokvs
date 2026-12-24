@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261225-gate-strato-launchpool',
+    name_zh: 'Gate Launchpool 第 391 期 STRATO（质押 BTC/ETH/STRATO 分 143,670 枚，1 月 13 日截止）',
+    name_en: 'Gate Launchpool #391 STRATO (Stake BTC, ETH or STRATO to Share 143,670 STRATO, Closes Jan 13)',
+    desc_zh: '约 10 分钟操作 + 资金占用至 1 月 13 日 · 需预存资金质押（交易所活动，需 Gate 账号与身份验证 KYC）：Gate Launchpool 第 391 期 Strato（STRATO，面向实物资产的 Layer 1），挖矿期 2026 年 12 月 23 日 04:00 至 2027 年 1 月 13 日 04:00（UTC），质押 BTC、ETH 或 STRATO 按小时分共 143,670 枚 STRATO（BTC 池 57,468 枚、ETH 池 57,468 枚、STRATO 池 28,734 枚），奖励每小时发放到现货账户、100% 解锁。注意：这是需预存真实资金的交易所活动，不是免费空投——质押的币价涨跌自担，STRATO 是早期项目、价格波动可能很大；质押上限由 60 天总交易量决定，英国等受限地区不可参加。先算清奖池与占用资金再质押。只认 Gate 官方公告页，不索要私钥/助记词，谨防仿冒活动页。',
+    desc_en: '~10 minutes to join + funds locked until Jan 13 · pre-funded staking required (exchange campaign; Gate account and identity verification/KYC required): Gate Launchpool project #391 is Strato (STRATO), a Layer 1 for real-world assets. The mining period runs Dec 23, 2026 at 04:00 UTC to Jan 13, 2027 at 04:00 UTC; stake BTC, ETH or STRATO to share 143,670 STRATO in total (57,468 in the BTC pool, 57,468 in the ETH pool, 28,734 in the STRATO pool), paid hourly to your spot account and 100% unlocked. Note: this is an exchange campaign that needs real funds deposited, not a free airdrop — price moves on staked coins are yours to bear, and STRATO is an early-stage project whose price can swing hard. Staking caps depend on your 60-day total trading volume, and restricted locations including the United Kingdom cannot take part. Do the maths on pool size versus locked funds before staking. Official Gate announcement only. Never share private keys/mnemonics; beware of fake campaign pages.',
+    deadline: '2027-01-13',
+    tags: [
+      { zh: '交易所活动（Gate Launchpool）', en: 'Exchange campaign (Gate Launchpool)' },
+      { zh: '需预存资金质押', en: 'Pre-funded staking required' },
+      { zh: '需 KYC 身份验证', en: 'KYC identity verification required' },
+      { zh: '奖池 143,670 STRATO', en: '143,670 STRATO prize pool' }
+    ],
+    link: 'https://www.gate.io/announcements/article/103442',
+    checklist_zh: [
+      '打开 Gate 官方公告页通读第 391 期 STRATO 规则（认准 Gate 官方域名，只用官网入口，勿点第三方活动链接）',
+      '登录 Gate 账号并完成身份验证（KYC）；英国等受限地区不可参加',
+      '确认接受资金占用与币价风险：质押 BTC、ETH 或 STRATO 至 1 月 13 日 04:00（UTC），总奖池 143,670 枚 STRATO，早期项目价格波动可能很大',
+      '在 Launchpool 页面选池并点 Participate 质押（最低 0.000001 BTC / 0.00003 ETH / 1 STRATO）；质押上限由 60 天总交易量决定',
+      '每小时在现货账户查收 STRATO 奖励，1 月 13 日挖矿结束后按官方规则赎回质押资产；全程不输入私钥/助记词'
+    ],
+    checklist_en: [
+      'Open the official Gate announcement and read the #391 STRATO rules (verify the official Gate domain; use only the official entry, never third-party campaign links)',
+      'Log in to your Gate account and complete identity verification (KYC); restricted locations including the United Kingdom cannot take part',
+      'Confirm you accept the lock-up and price risk: BTC, ETH or STRATO stays staked until Jan 13 at 04:00 UTC, the whole pool is 143,670 STRATO, and an early-stage token can swing hard',
+      'Pick a pool on the Launchpool page and click Participate to stake (minimums: 0.000001 BTC, 0.00003 ETH or 1 STRATO); staking caps depend on your 60-day total trading volume',
+      'Check the hourly STRATO rewards in your spot account and redeem the staked assets under the official rules after mining ends on Jan 13; never enter private keys/mnemonics'
+    ],
+    checklist_links: ['https://www.gate.io/announcements/article/103442', '', 'https://www.gate.io/announcements/article/103442', '', '']
+  },
+  {
     id: 'airdrop-20261224-iceroot',
     name_zh: 'IceRoot 公开测试网（抗量子 L1，领测试 tROOT 转账体验，草案预留 10% 给测试网与上线参与）',
     name_en: 'IceRoot Public Testnet (Post-Quantum Layer 1; Claim Test tROOT and Try Transfers, With a Draft 10% Reserved for Testnet and Launch Participation)',
@@ -218,35 +248,5 @@ window.TOKVS_AIRDROPS = [
       'Check your WP on the board and optionally invite friends (120 WP per qualified referral, first ten); never enter private keys/mnemonics or approve any token spend'
     ],
     checklist_links: ['https://writ.fi/early', 'https://writ.fi/early', 'https://writ.fi/early', 'https://writ.fi/earn', 'https://writ.fi/early']
-  },
-  {
-    id: 'airdrop-20261214-gate-xaut-launchpool',
-    name_zh: 'Gate Launchpool 第 389 期 XAUT（质押 BTC/ETH/XAUT 分 20 枚 Tether Gold，12 月 24 日截止）',
-    name_en: 'Gate Launchpool #389 XAUT (Stake BTC, ETH or XAUT to Share 20 Tether Gold, Closes Dec 24)',
-    desc_zh: '约 10 分钟操作 + 资金占用至 12 月 24 日 · 需预存资金质押（交易所活动，需 Gate 账号与身份验证 KYC）：Gate Launchpool 第 389 期 XAUT（Tether Gold），挖矿期 12 月 10 日 12:00 至 12 月 24 日 12:00（UTC），质押 BTC、ETH 或 XAUT 按小时分共 20 枚 XAUT（BTC 池 8 枚、ETH 池 8 枚、XAUT 池 4 枚），奖励每小时发放到现货账户、100% 解锁。注意：这是需预存真实资金的交易所活动，不是免费空投——质押的币价涨跌自担；BTC/ETH 池另有 60 天内交易量须达 6 万美元的要求，未达标取消资格；英国等受限地区不可参加；总奖池仅 20 枚 XAUT，人均收益可能很小，先算清再质押。只认 Gate 官方公告页，不索要私钥/助记词，谨防仿冒活动页。',
-    desc_en: '~10 minutes to join + funds locked until Dec 24 · pre-funded staking required (exchange campaign; Gate account and identity verification/KYC required): Gate Launchpool project #389 is XAUT (Tether Gold). The mining period runs Dec 10 at 12:00 UTC to Dec 24 at 12:00 UTC; stake BTC, ETH or XAUT to share 20 XAUT in total (8 in the BTC pool, 8 in the ETH pool, 4 in the XAUT pool), paid hourly to your spot account and 100% unlocked. Note: this is an exchange campaign that needs real funds deposited, not a free airdrop — price moves on staked coins are yours to bear. The BTC and ETH pools also require $60,000 of trading volume within 60 days or you are disqualified, and restricted locations including the United Kingdom cannot take part. The whole pool is only 20 XAUT, so per-user rewards may be tiny — do the maths before staking. Official Gate announcement only. Never share private keys/mnemonics; beware of fake campaign pages.',
-    deadline: '2026-12-24',
-    tags: [
-      { zh: '交易所活动（Gate Launchpool）', en: 'Exchange campaign (Gate Launchpool)' },
-      { zh: '需预存资金质押', en: 'Pre-funded staking required' },
-      { zh: '需 KYC 身份验证', en: 'KYC identity verification required' },
-      { zh: '奖池 20 XAUT', en: '20 XAUT prize pool' }
-    ],
-    link: 'https://www.gate.com/announcements/article/103246',
-    checklist_zh: [
-      '打开 Gate 官方公告页通读第 389 期 XAUT 规则（认准 gate.com 官方域名，只用官网入口，勿点第三方活动链接）',
-      '登录 Gate 账号并完成身份验证（KYC）；英国等受限地区不可参加',
-      '确认接受资金占用与币价风险：质押 BTC、ETH 或 XAUT 至 12 月 24 日 12:00（UTC），总奖池仅 20 枚 XAUT，人均可能很小',
-      '在 Launchpool 页面选池并点 Participate 质押（最低 0.000001 BTC / 0.00003 ETH / 0.00003 XAUT）；BTC/ETH 池注意 60 天内交易量须达 6 万美元，未达标取消资格',
-      '每小时在现货账户查收 XAUT 奖励，12 月 24 日挖矿结束后按官方规则赎回质押资产；全程不输入私钥/助记词'
-    ],
-    checklist_en: [
-      'Open the official Gate announcement and read the #389 XAUT rules (verify the gate.com domain; use only the official entry, never third-party campaign links)',
-      'Log in to your Gate account and complete identity verification (KYC); restricted locations including the United Kingdom cannot take part',
-      'Confirm you accept the lock-up and price risk: BTC, ETH or XAUT stays staked until Dec 24 at 12:00 UTC, and the whole pool is only 20 XAUT, so per-user rewards may be tiny',
-      'Pick a pool on the Launchpool page and click Participate to stake (minimums: 0.000001 BTC, 0.00003 ETH or 0.00003 XAUT); BTC and ETH pools require $60,000 of trading volume within 60 days or you are disqualified',
-      'Check the hourly XAUT rewards in your spot account and redeem the staked assets under the official rules after mining ends on Dec 24; never enter private keys/mnemonics'
-    ],
-    checklist_links: ['https://www.gate.com/announcements/article/103246', '', 'https://www.gate.com/announcements/article/103246', '', '']
   }
 ];
