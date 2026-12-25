@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261226-qms-network',
+    name_zh: 'QMS Network Testnet 2 + Discord Quanta 积分（抗量子 L1，领测试币兑换/加流动性，月榜前 20 有奖励）',
+    name_en: 'QMS Network Testnet 2 + Discord Quanta Points (Post-Quantum Layer 1; Faucet, Swaps and Liquidity, Monthly Top 20 Rewarded)',
+    desc_zh: '约 15 分钟上手 + 按 Discord 挑战持续参与 · 0 资金（公开测试网，需新建专用测试钱包、加入官方 Discord，不要求存款）：QMS Network 是面向后量子时代的 EVM 兼容 Layer 1，Testnet 2 于 2026 年 12 月 2 日上线（Chain ID 19480，主网目标 2027 年一至二季度），DWF Labs 领投 250 万美元 pre-seed。玩法：把 QMS 测试网加进钱包，从官方水龙头领测试 QMS（每次 10 枚、24 小时最多 4 次），在 QWAP 上兑换与加流动性，再到官方 Discord 按公告做 Quanta 积分挑战（先绑定钱包再开始）；Quanta 月榜前 20 名有奖励，但奖励内容未公布。注意：官方明确未宣布任何空投或代币，条款写明测试网参与不赋予主网代币权利、奖励由项目方酌情决定且可取消，测试 QMS 无价值且测试网可能重置——只当免费体验，别投入真金；只认官网 qms.finance 与文档 docs.qms.finance，不索要私钥/助记词，任何卖 QMS 或声称可领取的都是诈骗。无公布截止日，限 18 岁以上。',
+    desc_en: '~15 minutes to set up + ongoing Discord challenges · zero cost (public testnet; a fresh dedicated test wallet and the official Discord required, no deposit): QMS Network is an EVM-compatible Layer 1 built for the post-quantum era; Testnet 2 opened Dec. 2, 2026 (Chain ID 19480, mainnet targeted for Q1-Q2 2027) and DWF Labs led a $2.5M pre-seed round. How it works: add the QMS testnet to your wallet, claim test QMS from the official faucet (10 per request, up to four requests per 24 hours), swap and add liquidity on QWAP, then join the official Discord and follow its Quanta points challenges (submit your wallet before you start); the monthly Quanta top 20 receive rewards, but what they are has not been disclosed. Note: QMS has announced no airdrop or token, and its terms state testnet use grants no right to mainnet tokens, with rewards discretionary and cancellable; test QMS has no value and the testnet may reset — treat it as a free trial and never put real money in. Official domains only: qms.finance and docs.qms.finance. Never share private keys/mnemonics; anyone selling QMS or claiming a claim is open is a scammer. No closing date announced; 18+ only.',
+    deadline: '',
+    tags: [
+      { zh: '测试网交互', en: 'Testnet tasks' },
+      { zh: 'Discord 积分（Quanta）', en: 'Discord points (Quanta)' },
+      { zh: '需新建测试钱包 + Discord', en: 'Fresh test wallet + Discord required' },
+      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
+    ],
+    link: 'https://qms.finance/news/welcome-to-qms-testnet-2',
+    checklist_zh: [
+      '打开官网 qms.finance 的 Testnet 2 公告通读规则（认准 qms.finance 官方域名，勿点第三方空投链接），确认官方未承诺空投、奖励酌情发放',
+      '准备一个空的专用测试钱包，按官方文档 docs.qms.finance 添加 QMS 测试网（Chain ID 19480，RPC https://rpc.testnet.qms.finance），绝不用存有真实资产的钱包',
+      '从官方水龙头 faucet.testnet.qms.finance 领测试 QMS（每次 10 枚、24 小时最多 4 次）；只填公开地址，绝不填私钥/助记词',
+      '在 QWAP 上用测试币做兑换与加流动性，在官方浏览器 testnet.qmsscan.io 核对交易；测试币无价值，勿向任何人购买',
+      '加入官方 Discord，先按公告绑定钱包，再做当期 Quanta 挑战并留意月榜前 20 奖励公告；全程不转入真实资金、不买任何自称 QMS 的代币'
+    ],
+    checklist_en: [
+      'Read the Testnet 2 announcement at the official site qms.finance (verify the qms.finance domain; never use third-party airdrop links), noting no airdrop is promised and rewards are discretionary',
+      'Prepare an empty dedicated test wallet and add the QMS testnet following the official docs at docs.qms.finance (Chain ID 19480, RPC https://rpc.testnet.qms.finance); never use a wallet holding real assets',
+      'Claim test QMS from the official faucet at faucet.testnet.qms.finance (10 per request, up to four per 24 hours); enter only your public address, never private keys/mnemonics',
+      'Swap test tokens and add liquidity on QWAP, then verify the transactions in the official explorer at testnet.qmsscan.io; test tokens have no value — never buy them from anyone',
+      'Join the official Discord, submit your wallet as the announcements direct before starting, then do the current Quanta challenges and watch for the monthly top-20 reward posts; never send real funds or buy any token claiming to be QMS'
+    ],
+    checklist_links: ['https://qms.finance/news/welcome-to-qms-testnet-2', '', '', '', '']
+  },
+  {
     id: 'airdrop-20261225-gate-strato-launchpool',
     name_zh: 'Gate Launchpool 第 391 期 STRATO（质押 BTC/ETH/STRATO 分 143,670 枚，1 月 13 日截止）',
     name_en: 'Gate Launchpool #391 STRATO (Stake BTC, ETH or STRATO to Share 143,670 STRATO, Closes Jan 13)',
@@ -219,34 +249,5 @@ window.TOKVS_AIRDROPS = [
       'Check your points and rank on the official points page and return weekly to stay active (200 points for four weeks in a row); never enter private keys/mnemonics or buy any token claiming to be Kenomic'
     ],
     checklist_links: ['https://kenomic.ai/', 'https://app.kenomic.ai/points/leaderboard', '', '', 'https://app.kenomic.ai/points/leaderboard']
-  },
-  {
-    id: 'airdrop-20261216-writ-fi',
-    name_zh: 'Writ Fi Early Access 测试网 Writ Points（GIWA Sepolia 比特币期权，基础任务 950 分）',
-    name_en: 'Writ Fi Early Access Writ Points (Bitcoin Options on GIWA Sepolia, 950 Points in Base Quests)',
-    desc_zh: '约 15–20 分钟上手 · 0 资金（测试网，需连接钱包、用免费测试 USDC/BTC，部分任务需 X 账号）：Writ Fi 是 GIWA（Upbit 运营方以太坊 L2）Sepolia 测试网上的链上比特币期权台，卖出全额抵押的看跌/备兑看涨期权、先收权利金。Early Access 积分板已对所有人开放：加入得 100 WP、X 与学习任务 650 WP、写第一张测试期权 200 WP，基础任务共 950 WP，邀请每名合格好友另得 120 WP（前 10 名）。注意：官方明说 Writ Points 只是早期参与度量、不是代币、无现金价值、不承诺空投，未公布代币/TGE/兑换比例与截止日；合约未经审计，项目方未公开团队与融资，只用专用测试钱包、只认官网 writ.fi，加入只需免费签名，任何要求授权转账/代币花费或索要私钥/助记词的都是仿冒站。',
-    desc_en: '~15–20 minutes to set up · zero cost (testnet; wallet connection and free test USDC/BTC required, some quests need an X account): Writ Fi is an on-chain Bitcoin options desk on GIWA Sepolia, the testnet of Upbit operator Dunamu\'s Ethereum layer 2, where you write fully collateralised cash-secured puts and covered calls and collect the premium upfront. Its Early Access points board is open to everyone: 100 WP for joining, 650 WP from X and learning quests, and 200 WP for writing your first test option — 950 WP across the base quests, plus 120 WP per qualified referral for the first ten. Note: Writ states plainly that Writ Points measure early participation, are not a token, have no cash value and promise no airdrop; no token, TGE, conversion rate or closing date has been announced. Contracts are unaudited and the team and funding are undisclosed. Use a dedicated testnet wallet and only the official site writ.fi; joining takes one free signature, and any site asking you to approve a transfer or token spend, or for private keys/mnemonics, is a fake.',
-    deadline: '',
-    tags: [
-      { zh: '测试网积分', en: 'Testnet points' },
-      { zh: '需连接钱包', en: 'Wallet connection' },
-      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
-    ],
-    link: 'https://writ.fi/early',
-    checklist_zh: [
-      '打开官网积分板 writ.fi/early 通读规则（认准官方域名 writ.fi，勿点第三方空投链接）',
-      '用桌面浏览器以专用测试钱包登录并签名加入（只签名、不转账），按提示切换/添加 GIWA Sepolia 网络，得 100 WP',
-      '做 X 与学习任务：关注、发帖、点赞转发与读官方文章，逐项在积分板验证，共 650 WP',
-      '打开 writ.fi/earn 期权台，领免费测试资金，选一个价格与周五到期日写第一张测试期权，得 200 WP；只用测试币，不转入真实资金',
-      '回积分板确认 WP 到账，可用邀请链接拉好友（每名合格好友 120 WP、前 10 名）；全程不输入私钥/助记词、不批准任何代币花费授权'
-    ],
-    checklist_en: [
-      'Open the official points board at writ.fi/early and read the rules (verify the writ.fi domain; never use third-party airdrop links)',
-      'On a desktop browser, sign in with a dedicated testnet wallet and sign to join (signature only, no transfer), switch to or add GIWA Sepolia when prompted, and collect 100 WP',
-      'Complete the X and learning quests — follow, post, like, repost and read the official article — verifying each on the board for 650 WP in total',
-      'Open the options desk at writ.fi/earn, claim free test funds, and write your first test option by picking a price and a Friday expiry for 200 WP; test tokens only, never send real funds',
-      'Check your WP on the board and optionally invite friends (120 WP per qualified referral, first ten); never enter private keys/mnemonics or approve any token spend'
-    ],
-    checklist_links: ['https://writ.fi/early', 'https://writ.fi/early', 'https://writ.fi/early', 'https://writ.fi/earn', 'https://writ.fi/early']
   }
 ];
