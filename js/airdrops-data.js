@@ -14,6 +14,35 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261228-mmix-mistvale',
+    name_zh: 'MMIX Mistvale 测试网积分（每天建造/升级一块地得 100 分，需连钱包 + X 账号领免费测试 gas）',
+    name_en: 'MMIX Mistvale Testnet Points (Build or Upgrade One Plot Daily for 100 Points; Wallet + X Account and Free Testnet Gas)',
+    desc_zh: '约 10–15 分钟上手 + 每天几分钟 · 0 资金（测试网，需连接专用钱包并绑定 X 账号，测试 gas 免费，不要求存款）：MMIX 是计划 2027 年上线主网的 Layer 1（项目 FAQ 称 EVM 兼容），Mistvale 是其测试网上的建造小游戏——山坡上 9 块地，每天可建造或升级一块得 100 积分，旅馆/别墅接待客人每日产出客人积分，餐厅、泳池、水疗、寺庙等设施提高客人收益，客人积分最多可积存 3 天，首次建造得 Settler 徽章。新用户先到官方 Community Hub（hub.mmix.io）连接钱包与 X 账号、领取免费测试 gas，再用同一钱包进 Mistvale。注意：官方未公布积分兑换比例、个人额度、领取方式与截止日，FAQ 只说奖励计划细节将在主网前公布——积分不保证换成代币，只当免费体验；绑定 X 会把社交身份与钱包关联，只用与真实资产隔离的专用钱包；只认官网 mistvale.mmix.io 与 hub.mmix.io，不索要私钥/助记词，任何卖 MMIX 代币或声称可领取的都是诈骗。无公布截止日，限 18 岁以上。',
+    desc_en: '~10-15 minutes to set up + a few minutes daily · zero cost (testnet; a dedicated wallet linked to an X account required, testnet gas is free, no deposit): MMIX is a Layer 1 targeting a 2027 mainnet launch (EVM-compatible per the project FAQ), and Mistvale is a building game on its testnet — nine plots on a hillside, one build or upgrade per day for 100 points, tents and villas hosting guests who earn guest points daily, amenities such as a restaurant, pool, spa and temple raising guest earnings, guest points bankable for up to three days, and a Settler badge for your first build. New users start at the official Community Hub (hub.mmix.io) to connect a wallet and X account and claim free testnet gas, then enter Mistvale with the same wallet. Note: no points conversion rate, personal allocation, claim route or closing date has been announced — the FAQ says reward-programme details will come before launch — so points are not guaranteed to become tokens; treat it as a free trial. Linking X ties a social identity to your wallet, so use a dedicated wallet kept separate from real assets. Official domains only: mistvale.mmix.io and hub.mmix.io. Never share private keys/mnemonics; anyone selling MMIX tokens or claiming a claim is open is a scammer. No closing date announced; 18+ only.',
+    deadline: '',
+    tags: [
+      { zh: '测试网积分', en: 'Testnet points' },
+      { zh: '需连钱包 + X 账号', en: 'Wallet + X account required' },
+      { zh: '0 资金（免费测试 gas）', en: 'Zero cost (free testnet gas)' }
+    ],
+    link: 'https://mistvale.mmix.io/',
+    checklist_zh: [
+      '打开官方 Mistvale 页面 mistvale.mmix.io 通读规则（认准 mmix.io 官方域名，勿点第三方空投链接），确认积分兑换与截止日均未公布、不承诺空投',
+      '按页面指引到官方 Community Hub（hub.mmix.io），用与真实资产隔离的专用钱包连接并绑定 X 账号，领取免费测试 gas；绝不输入私钥/助记词',
+      '用同一钱包回到 Mistvale，点选一块地查看可建造项目，完成首次建造领取 Settler 徽章（100 积分）',
+      '之后每天建造或升级一块地（100 积分），优先旅馆/别墅与增益设施让客人积分每日产出；客人积分最多积存 3 天，别长期不收',
+      '留意官方 Hub 与 FAQ 的奖励计划公告（主网计划 2027 年）；全程不转入真实资金、不买任何自称 MMIX 的代币'
+    ],
+    checklist_en: [
+      'Open the official Mistvale page at mistvale.mmix.io and read the rules (verify the mmix.io domain; never use third-party airdrop links), noting no points conversion or closing date is announced and no airdrop is promised',
+      'Follow the page to the official Community Hub (hub.mmix.io), connect a dedicated wallet kept separate from real assets, link your X account and claim free testnet gas; never enter private keys/mnemonics',
+      'Return to Mistvale with the same wallet, tap a plot to see what it can become, and complete your first build to earn the Settler badge (100 points)',
+      'Build or upgrade one plot daily (100 points), favouring lodging and amenity builds so guest points accrue every day; guest points bank for at most three days, so do not leave them uncollected',
+      'Watch the official Hub and FAQ for reward-programme announcements (mainnet planned for 2027); never send real funds or buy any token claiming to be MMIX'
+    ],
+    checklist_links: ['https://mistvale.mmix.io/', 'https://hub.mmix.io/', 'https://mistvale.mmix.io/', '', '']
+  },
+  {
     id: 'airdrop-20261226-qms-network',
     name_zh: 'QMS Network Testnet 2 + Discord Quanta 积分（抗量子 L1，领测试币兑换/加流动性，月榜前 20 有奖励）',
     name_en: 'QMS Network Testnet 2 + Discord Quanta Points (Post-Quantum Layer 1; Faucet, Swaps and Liquidity, Monthly Top 20 Rewarded)',
@@ -220,34 +249,5 @@ window.TOKVS_AIRDROPS = [
       'Repeat paid inference regularly and watch official announcements: earning runs from block 448,897 for up to about 90 days, with no published conversion rate or end date — never buy any token claiming to be FLOP'
     ],
     checklist_links: ['https://ask.flop.finance/docs/official-links', '', '', '', 'https://ask.flop.finance/docs/official-links']
-  },
-  {
-    id: 'airdrop-20261217-kenomic',
-    name_zh: 'Kenomic 测试网积分（AI 设计/模拟/发行代币，发行一枚 500 分，主网计划 2027 年）',
-    name_en: 'Kenomic Testnet Points (Design, Simulate and Launch Tokens With AI, 500 Points per Launch, Mainnet Planned for 2027)',
-    desc_zh: '约 20–30 分钟上手 + 每周任务 · 0 资金（测试网，需连接钱包、用免费测试 ETH 与 K2USD 测试美元）：Kenomic 是用 AI 代理 Keni 设计、模拟、发行与管理代币的一体化平台，现运行于 Base Sepolia、Arbitrum Sepolia 与 Ethereum Sepolia 测试网，主网计划 2027 年上线。积分规则（官方积分页）：连接钱包 50 分、保存首个代币设计 100 分、与 Keni 聊天每 5 条消息 10 分（每天至多 3 次）、在测试网发行代币每枚 500 分、用 K2USD 首次交易每种新代币 50 分、连续四周活跃 200 分，另有分享、邀请与交易量里程碑积分。注意：官方未宣布任何代币或空投，也未公布积分兑换比例，积分不保证有价值；活动无公布截止日且可能暂停（暂停时余额与历史保留）；只用专用测试钱包、只认官网 kenomic.ai 与应用 app.kenomic.ai，不索要私钥/助记词，谨防仿冒。',
-    desc_en: '~20–30 minutes to set up + weekly quests · zero cost (testnet; wallet connection and free test ETH and K2USD test dollars required): Kenomic is an all-in-one platform for designing, simulating, launching and managing tokens with its AI agent Keni, currently on the Base Sepolia, Arbitrum Sepolia and Ethereum Sepolia testnets, with mainnet planned for 2027. Points per the official points page: 50 for connecting a wallet, 100 for saving your first token design, 10 for every five messages chatting with Keni (up to three times a day), 500 per token launched on testnet, 50 for your first K2USD trade in each new token, and 200 for staying active four weeks in a row, plus sharing, referral and trading-volume milestone points. Note: no token or airdrop has been announced and no points conversion rate is published, so points are not guaranteed to be worth anything. No closing date has been announced and the campaign can pause (balances and history are kept if it does). Use a dedicated testnet wallet and only the official site kenomic.ai and app app.kenomic.ai. Never share private keys/mnemonics; beware of fakes.',
-    deadline: '',
-    tags: [
-      { zh: '测试网积分', en: 'Testnet points' },
-      { zh: '需连接钱包', en: 'Wallet connection' },
-      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
-    ],
-    link: 'https://kenomic.ai/',
-    checklist_zh: [
-      '打开官网 kenomic.ai 通读说明（认准官方域名，只用官网入口，勿点第三方空投链接），确认主网计划 2027 年、积分不承诺空投',
-      '进入官方应用 app.kenomic.ai，用专用测试钱包连接（得 50 分），按提示切换到 Base Sepolia、Arbitrum Sepolia 或 Ethereum Sepolia 测试网',
-      '与 AI 代理 Keni 聊天设计第一个代币并保存（100 分），再改设计跑模拟；聊天每 5 条消息 10 分、每天至多 3 次',
-      '在测试网发行你的代币（每枚 500 分），用免费 K2USD 交易他人发行的新代币（每种首次交易 50 分）；只用测试资金，不转入真实资金',
-      '在官方积分页核对积分与排名，每周回来保持活跃（连续四周 200 分）；全程不输入私钥/助记词、不买任何自称 Kenomic 的代币'
-    ],
-    checklist_en: [
-      'Open the official site kenomic.ai and read the overview (verify the official domain; use only the official entry, never third-party airdrop links), noting mainnet is planned for 2027 and points promise no airdrop',
-      'Enter the official app app.kenomic.ai and connect a dedicated testnet wallet (50 points), switching to Base Sepolia, Arbitrum Sepolia or Ethereum Sepolia when prompted',
-      'Chat with the AI agent Keni to design and save your first token (100 points), then tweak the design and run a simulation; chatting pays 10 points per five messages, up to three times a day',
-      'Launch your token on testnet (500 points per token) and trade other launched tokens with free K2USD (50 points for the first trade in each); test funds only, never send real funds',
-      'Check your points and rank on the official points page and return weekly to stay active (200 points for four weeks in a row); never enter private keys/mnemonics or buy any token claiming to be Kenomic'
-    ],
-    checklist_links: ['https://kenomic.ai/', 'https://app.kenomic.ai/points/leaderboard', '', '', 'https://app.kenomic.ai/points/leaderboard']
   }
 ];
