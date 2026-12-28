@@ -14,6 +14,31 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261229-kenomic',
+    name_zh: 'Kenomic 测试网积分（AI 设计/发射测试代币赚分：发射一次 500 分、首个设计 100 分，免费测试资金）',
+    name_en: 'Kenomic Testnet Points (Design and Launch Test Tokens with AI: 500 Points per Launch, 100 for Your First Design, Free Test Funds)',
+    desc_zh: '约 20 分钟上手 + 每周几分钟 · 0 资金（测试网，需连接专用钱包，gas 为水龙头免费测试 ETH，交易用无价值的 K2USD 测试美元，不要求存款）：Kenomic 是用 AI 智能体 Keni 设计、模拟、发射和管理代币的平台，现运行于 Base/Arbitrum/Ethereum Sepolia 测试网，主网计划 2027 年。积分规则：连钱包 50 分、保存首个代币设计 100 分、与 Keni 聊天每 5 条 10 分（每天最多 3 次）、重跑模拟 50 分（每天最多 5 次）、测试网发射代币 500 分/个（每天最多 3 个）、用 K2USD 首次交易每个新代币 50 分，连续活跃 4 周另奖 200 分；绑邮箱与 X 账号可提升倍率（最高 3 倍，X 账号须满 3 个月）。注意：官方未公布代币、空投份额、积分兑换比例与截止日，积分只当早期使用记录、可能一文不值；不要为追分购买付费模拟额度；只认官网 kenomic.ai 与 app.kenomic.ai，不索要私钥/助记词，任何声称可领取 Kenomic 代币的都是诈骗。无公布截止日。',
+    desc_en: '~20 minutes to set up + a few minutes weekly · zero cost (testnet; a dedicated wallet required, gas is free test ETH from the faucet and trades use worthless K2USD test dollars, no deposit): Kenomic is a platform for designing, simulating, launching and managing tokens with its AI agent Keni, live on Base, Arbitrum and Ethereum Sepolia testnets with mainnet planned for 2027. Points: connect a wallet 50, save your first token design 100, chat with Keni 10 per five messages (up to 3x daily), re-run a simulation 50 (up to 5x daily), launch a testnet token 500 each (up to 3 daily), first K2USD trade on each new token 50, plus 200 for four active weeks in a row; linking email and X raises the multiplier (up to 3x, X account must be at least three months old). Note: no token, airdrop share, points conversion or end date is announced — treat points as an early-use record that may be worth nothing; never buy paid simulation credits to chase points; only trust kenomic.ai and app.kenomic.ai, never share a seed phrase, and any site claiming a Kenomic token claim is a scam. No announced deadline.',
+    deadline: '',
+    tags: [{zh: '测试网积分', en: 'Testnet points'}, {zh: '零资金', en: 'Zero cost'}, {zh: '需连钱包', en: 'Wallet required'}, {zh: '未确认空投', en: 'Airdrop unconfirmed'}],
+    link: 'https://app.kenomic.ai/points',
+    checklist_zh: [
+      '从官网 kenomic.ai 进入 app.kenomic.ai，准备一个与真实资产隔离的专用钱包连接（签名登录），切到 Sepolia 测试网',
+      '在应用内领免费测试 ETH 作 gas，并铸造 50,000 K2USD 测试美元（每天可领一次）；可选绑邮箱与 X 账号提升积分倍率',
+      '和 Keni 聊天或用设计表单做出第一个代币设计并保存（+100 分），跑一次模拟（+50 分）',
+      '把代币发射到测试网（+500 分/个，每天最多 3 个；预售可选、不加分），再用 K2USD 交易别人发射的代币（每个首笔 +50 分）',
+      '每周至少做一次设计/模拟/发射保持活跃（连 4 周 +200 分），在 Points 页看积分与排名；官方未公布兑换规则，不要买付费额度追分'
+    ],
+    checklist_en: [
+      'Enter app.kenomic.ai from the official kenomic.ai site and connect a dedicated wallet kept separate from real assets (signature sign-in), switched to a Sepolia testnet',
+      'Claim free test ETH for gas in the app and mint 50,000 K2USD test dollars (once daily); optionally link email and X to raise your points multiplier',
+      'Design your first token with Keni or the design form and save it (+100 points), then run a simulation (+50)',
+      'Launch the token on testnet (+500 each, up to 3 daily; a presale is optional and pays no extra), then trade tokens others launched with K2USD (+50 for the first trade on each)',
+      'Stay active weekly with a design, simulation or launch (four weeks in a row pays +200) and check points and rank on the Points page; no conversion rules are announced, so never buy paid credits to chase points'
+    ],
+    checklist_links: ['https://app.kenomic.ai/points', '', '', '', 'https://app.kenomic.ai/points']
+  },
+  {
     id: 'airdrop-20261228-mmix-mistvale',
     name_zh: 'MMIX Mistvale 测试网积分（每天建造/升级一块地得 100 分，需连钱包 + X 账号领免费测试 gas）',
     name_en: 'MMIX Mistvale Testnet Points (Build or Upgrade One Plot Daily for 100 Points; Wallet + X Account and Free Testnet Gas)',
@@ -219,35 +244,5 @@ window.TOKVS_AIRDROPS = [
       'Daily routine: six Auras swaps, two liquidity adds, five small transfers plus the dashboard quests, then check your XP; do not multi-account, as the project has purged farming accounts'
     ],
     checklist_links: ['https://www.asentum.com/roadmap', '', '', '', '']
-  },
-  {
-    id: 'airdrop-20261218-flop-testnet',
-    name_zh: 'Flop Labs FLOP 测试网凭证（付费 AI 推理赚凭证，创世空投拟兑换主网 FLOP）',
-    name_en: 'Flop Labs FLOP Testnet Vouchers (Paid AI Inference Earns Vouchers Toward the Genesis Airdrop)',
-    desc_zh: '约 15–30 分钟上手 + 持续使用 · 0 资金（测试网，需连接专用钱包、用官方水龙头免费测试 FLOP 付费推理）：FLOP 是让 AI 代理购买算力、矿工提供推理的网络，测试网 2026 年 11 月 24 日上线，11 月 30 日区块 448897 起有效工作开始计凭证（voucher），拟在创世空投兑换主网 FLOP，计分期最长约 90 天。代理路线最适合新手：在 FLOP Chat 选 Testnet、连接专用钱包或 passkey 钱包，从官方水龙头领测试 FLOP（首领 1 枚，24 小时滚动上限 10 枚，续领与已结算推理花费挂钩），用钱包付费模式发短提示词并核对链上结算；免费试用不计凭证，凭证按单次会话托管额与实际处理算力定价的较低者计算，12 月 9 日规则已调整并追溯重算。注意：尚无主网代币、未公布兑换比例与确切截止日，测试 FLOP 无价值、网络可能重置，凭证不保证有价值；只认官网 flop.finance 与官方链接页 ask.flop.finance，不索要私钥/助记词、不要求存款，任何自称 FLOP 主网代币的都是假的。',
-    desc_en: '~15–30 minutes to set up + ongoing use · zero cost (testnet; a dedicated wallet and free test FLOP from the official faucet required to pay for inference): FLOP is a network where AI agents buy compute and miners serve inference; its testnet opened Nov. 24, 2026 and eligible work began earning vouchers at block 448,897 on Nov. 30, intended to convert into mainnet FLOP at the genesis airdrop over a season of up to about 90 days. The agent route suits beginners: open FLOP Chat on Testnet, connect a dedicated or passkey wallet, claim test FLOP from the official faucet (1 FLOP first, up to 10 per rolling 24 hours, refills tied to settled inference spend), send short prompts in wallet-paid mode and check on-chain settlement; free usage earns no vouchers, and vouchers equal the lower of session escrow or compute actually processed at a fixed price, recalculated retroactively under rules changed Dec. 9. Note: there is no mainnet token, no published conversion rate or firm end date, test FLOP has no value and the network may reset, so vouchers are not guaranteed to be worth anything; use only flop.finance and the official-links page ask.flop.finance — it never asks for a seed phrase or a deposit, and any claimed mainnet FLOP token is fake.',
-    deadline: '',
-    tags: [
-      { zh: '测试网', en: 'Testnet' },
-      { zh: '凭证/潜在空投', en: 'Vouchers / potential airdrop' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试网）', en: 'Zero cost (testnet)' }
-    ],
-    link: 'https://ask.flop.finance/docs/official-links',
-    checklist_zh: [
-      '打开官方链接页 ask.flop.finance 核对官网 flop.finance、水龙头 faucet.flop.network 等官方域名（只用官方入口，勿点第三方空投链接）',
-      '准备一个专用钱包或 passkey 钱包，在 FLOP Chat 选择 Testnet 并连接（切勿输入私钥/助记词，官方从不索要）',
-      '从官方水龙头领测试 FLOP（首领 1 枚，24 小时滚动上限 10 枚），确认到账的是测试网而非主网',
-      '用钱包付费模式发送短提示词做 AI 推理，核对回执与链上结算；免费试用不计凭证，别白忙',
-      '定期重复付费推理并留意官方公告：计分自区块 448897 起、最长约 90 天，兑换比例与截止日未公布，勿买任何自称 FLOP 的代币'
-    ],
-    checklist_en: [
-      'Open the official-links page ask.flop.finance and verify the official domains such as flop.finance and the faucet at faucet.flop.network (official entry points only, never third-party airdrop links)',
-      'Prepare a dedicated or passkey wallet, select Testnet in FLOP Chat and connect (never enter a private key or seed phrase — the project never asks)',
-      'Claim test FLOP from the official faucet (1 FLOP first, up to 10 per rolling 24 hours) and confirm it arrived on the testnet, not mainnet',
-      'Send short prompts in wallet-paid mode to buy AI inference and check the receipt and on-chain settlement; free usage earns no vouchers',
-      'Repeat paid inference regularly and watch official announcements: earning runs from block 448,897 for up to about 90 days, with no published conversion rate or end date — never buy any token claiming to be FLOP'
-    ],
-    checklist_links: ['https://ask.flop.finance/docs/official-links', '', '', '', 'https://ask.flop.finance/docs/official-links']
   }
 ];
