@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261230-titan-exchange',
+    name_zh: 'Titan Exchange 测试网周积分（Canton 永续 DEX，领 10,000 测试 USDCx 交易，首单 250 分）',
+    name_en: 'Titan Exchange Testnet Weekly Points (Canton Perps DEX; Claim 10,000 Test USDCx and Trade, 250 Points for Your First Trade)',
+    desc_zh: '约 15 分钟上手 + 每周几次小额测试交易 · 0 资金（测试网，需连接专用钱包并输入邀请码解锁交易，领 10,000 枚无价值测试 USDCx，不要求存款）：Titan 是建在 Canton Network 上的永续合约 DEX（匿名订单簿+暗池），公开测试网已上线，积分按周发放——注册并完成首笔交易 250 分，之后按每周交易量、盈亏与邀请计分，12 月 24 日刚发过一轮积分，团队称主网详细更新在 1 月。注意：官方未公布代币、空投份额与积分兑换比例，积分只当早期使用记录、可能一文不值；测试网目前邀请制，没有邀请码就先等公开开放，不要买码、不要用陌生人的推荐链接注册；只认官网 titanx.cc 与文档 docs.titanx.cc，不索要私钥/助记词，任何要求转入真实 USDC/USDT 激活水龙头的都是诈骗。无公布截止日。',
+    desc_en: '~15 minutes to set up + a few small test trades weekly · zero cost (testnet; a dedicated wallet and an invite code to unlock trading required, claim 10,000 worthless test USDCx, no deposit): Titan is a perpetual futures DEX on Canton Network (anonymised order book plus dark pools) with a live public testnet and weekly points — 250 points for signing up and placing your first trade, then weekly scoring on volume, PnL and referrals; points were last distributed on Dec. 24 and the team says detailed mainnet updates come in January. Note: no token, airdrop share or points conversion is announced, so treat points as an early-use record that may be worth nothing. The testnet is invite-only for now; without a code, wait for public access rather than buying one or registering through a stranger referral link. Official domains only: titanx.cc and docs.titanx.cc. Never share private keys/mnemonics; anyone asking you to send real USDC/USDT to activate the faucet is a scammer. No announced deadline.',
+    deadline: '',
+    tags: [
+      { zh: '测试网积分', en: 'Testnet points' },
+      { zh: '需连钱包 + 邀请码', en: 'Wallet + invite code required' },
+      { zh: '0 资金（测试 USDCx）', en: 'Zero cost (test USDCx)' },
+      { zh: '未确认空投', en: 'Airdrop unconfirmed' }
+    ],
+    link: 'https://docs.titanx.cc/docs/getting-started/first-trade',
+    checklist_zh: [
+      '先读官方文档 docs.titanx.cc 的首单指南，确认测试网地址 testnet.titanx.cc、测试 USDCx 无价值且不带入主网，积分兑换未公布',
+      '打开测试网，用与真实资产隔离的专用钱包连接（签名登录）；页面要求邀请码时只用官方渠道给的码，没有就等公开开放，不要买码',
+      '点 Claim testnet tokens 领 10,000 测试 USDCx，等余额到账；全程不转入任何真实资金',
+      '在 Trade 页选 BTC-USDCX 等市场，用最低杠杆下小额市价/限价单完成首笔交易（注册+首单共 250 分），再平仓',
+      '之后每周做几次不同市场的小额测试交易（按交易量/盈亏计周积分），在面板看积分与排名；官方未公布兑换规则，不要为刷量多号操作'
+    ],
+    checklist_en: [
+      'Read the first-trade guide at docs.titanx.cc first, confirming the testnet address (testnet.titanx.cc), that test USDCx has no value and does not carry to mainnet, and that no points conversion is announced',
+      'Open the testnet and connect a dedicated wallet kept separate from real assets (signature sign-in); if an invite code is asked for, use only one from official channels — without one, wait for public access and never buy a code',
+      'Click Claim testnet tokens for 10,000 test USDCx and wait for the balance to land; never send in any real funds',
+      'On the Trade page pick a market such as BTC-USDCX and place a small market or limit order at the lowest leverage to complete your first trade (250 points for sign-up plus first trade), then close it',
+      'Trade small across different markets a few times each week (weekly points follow volume and PnL) and check points and rank on the dashboard; no conversion rules are announced, so do not multi-account to farm volume'
+    ],
+    checklist_links: ['https://docs.titanx.cc/docs/getting-started/first-trade', '', '', '', '']
+  },
+  {
     id: 'airdrop-20261229-kenomic',
     name_zh: 'Kenomic 测试网积分（AI 设计/发射测试代币赚分：发射一次 500 分、首个设计 100 分，免费测试资金）',
     name_en: 'Kenomic Testnet Points (Design and Launch Test Tokens with AI: 500 Points per Launch, 100 for Your First Design, Free Test Funds)',
@@ -215,34 +245,5 @@ window.TOKVS_AIRDROPS = [
       'Keep doing verified work you can sustain — knowledge contributions, DAO proposals, bug reports or running a node (a node needs an always-on device, so count the power cost first) — and check your points and official mainnet and conversion announcements regularly'
     ],
     checklist_links: ['https://www.ghostdrive.com/News/join-the-testnet-wallet-test-drive-dao', '', '', 'https://www.ghostdrive.com/News/join-the-testnet-wallet-test-drive-dao', '']
-  },
-  {
-    id: 'airdrop-20261220-asentum',
-    name_zh: 'Asentum 激励测试网 XP（抗量子 L1，每日兑换/加流动性赚 XP，官方称 XP 按主网空投发放）',
-    name_en: 'Asentum Incentivised Testnet XP (Post-Quantum Layer 1; Daily Swaps and Liquidity Earn XP the Project Says the Mainnet Airdrop Pays On)',
-    desc_zh: '约 15–20 分钟/天 · 0 资金（测试网，需连接原生 ase1 钱包、绑定 X 账号，用免费测试 ASE）：Asentum 是主打抗量子签名的 Layer 1，激励测试网 2026 年 9 月 17 日开启 XP 计分，官方称 XP 是主网空投的发放依据。日常任务：在官方 DEX Auras 兑换每次 25 XP（每日上限 150）、加流动性每次 45 XP（上限 90）、小额转账每次 10 XP（上限 50），另有每日任务与连续活跃倍数；水龙头每 6 小时领 5 枚测试 ASE（以面板倒计时为准）。注意：官方未公布空投池规模、XP 兑换比例、快照与截止日，XP 不保证有价值；12 月 8 日官方曾清退约 8.8 万个刷量账号共 1.03 亿 XP，勿多号刷量。可选的质押倍数需买入主网 ASE 并锁 30 天、是真金风险，新手不要碰；只认官网 asentum.com 与空投面板 airdrop.asentum.com，不索要私钥/助记词，谨防仿冒。',
-    desc_en: '~15-20 minutes a day · zero cost (testnet; a native ase1 wallet, a linked X account and free test ASE required): Asentum is a Layer 1 built around post-quantum signatures, and its incentivised testnet started XP scoring on Sept. 17, 2026, with the project stating XP is what the mainnet airdrop pays out on. Daily routine: swaps on the official Auras DEX pay 25 XP each (150 cap), adding liquidity 45 XP each (90 cap) and small transfers 10 XP each (50 cap), plus daily quests and an activity-streak multiplier; the faucet drips 5 test ASE every six hours (trust the dashboard countdown). Note: no airdrop pool size, XP conversion rate, snapshot or closing date has been published, so XP is not guaranteed to be worth anything; on Dec. 8 the project purged about 103M XP from roughly 88,000 accounts flagged for farming, so do not multi-account. The optional staking multiplier requires buying mainnet ASE and locking it for 30 days — real money at real risk, skip it as a beginner. Official domains only: asentum.com and the dashboard at airdrop.asentum.com. Never share private keys/mnemonics; beware of fakes.',
-    deadline: '',
-    tags: [
-      { zh: '测试网积分', en: 'Testnet points' },
-      { zh: '需连接钱包 + X 账号', en: 'Wallet + X account required' },
-      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
-    ],
-    link: 'https://www.asentum.com/roadmap',
-    checklist_zh: [
-      '打开官网 asentum.com 路线图页确认激励测试网状态（认准官方域名，只用官网入口，勿点第三方空投链接）',
-      '进入官方空投面板 airdrop.asentum.com 注册并绑定 X 账号（水龙头验证需要，另有 XP 倍数加成）',
-      '按官方钱包指引创建原生 ase1 测试钱包并绑定到面板（MetaMask 无法签原生交易）；助记词离线备份，绝不输入任何网站',
-      '点 Faucet drip 领 5 枚测试 ASE（每 6 小时一次），只用测试币，不转入真实资金、不买主网 ASE 质押',
-      '每日做满：Auras 兑换 6 次、加流动性 2 次、小额转账 5 次加面板每日任务，在面板核对 XP；勿多号刷量，官方已清退刷量账号'
-    ],
-    checklist_en: [
-      'Open the roadmap page at asentum.com to confirm the incentivised testnet status (verify the official domain; use only the official entry, never third-party airdrop links)',
-      'Register on the official dashboard at airdrop.asentum.com and link your X account (needed for faucet verification, and it adds an XP multiplier)',
-      'Create a native ase1 testnet wallet following the official wallet guide and link it to the dashboard (MetaMask cannot sign these native transactions); back up the recovery phrase offline and never type it into any website',
-      'Click Faucet drip for 5 test ASE (once every six hours); test tokens only — never send real funds or buy mainnet ASE for the staking multiplier',
-      'Daily routine: six Auras swaps, two liquidity adds, five small transfers plus the dashboard quests, then check your XP; do not multi-account, as the project has purged farming accounts'
-    ],
-    checklist_links: ['https://www.asentum.com/roadmap', '', '', '', '']
   }
 ];
