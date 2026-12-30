@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<script src="/js/route-guard-404.js?v=20261230a"></script>
+<!-- tokvs-lang-router -->
+<script>
+(function () {
+  try {
+    var KEY = 'tokvs_lang';
+    var LANGS = ['zh', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ja', 'ko'];
+    var _ua = navigator.userAgent || '';
+    if (/bot|crawl|spider|slurp|googlebot|bingbot|yandex|baidu|duckduckbot|gptbot|ccbot|anthropic|facebookexternalhit|twitterbot/i.test(_ua)) return;
+    function norm(p) {
+      if (!p) return '/';
+      if (p.slice(-11) === '/index.html') p = p.slice(0, -10);
+      if (p === 'index.html') p = '/';
+      if (p.length > 5 && p.slice(-5) === '.html') p = p.slice(0, -5);
+      if (p.length > 1 && p.slice(-1) === '/') p = p.slice(0, -1);
+      return p || '/';
+    }
+    function treeOf(p) {
+      var seg = norm(p).split('/')[1] || '';
+      return LANGS.indexOf(seg) !== -1 && seg !== 'zh' ? seg : 'zh';
+    }
+    function mapLang(s) {
+      s = String(s || '').toLowerCase();
+      if (s.indexOf('zh') === 0) return 'zh';
+      var c = ['es', 'fr', 'de', 'it', 'pt', 'ja', 'ko', 'en'];
+      for (var i = 0; i < c.length; i++) { if (s.indexOf(c[i]) === 0) return c[i]; }
+      return null;
+    }
+    function destFor(want, cur) {
+      var c = norm(cur), tree = treeOf(c), rest;
+      if (tree === 'zh') rest = c === '/' ? '' : c;
+      else rest = c.slice(3);
+      if (want === 'zh') return rest === '' ? '/' : rest;
+      if (rest === '') return '/' + want + '/';
+      return '/' + want + rest;
+    }
+    var PAGES = ["airdrops", "disclosure", "exchanges", "guides/airdrop-guide", "guides/avoid-scams", "guides/best-crypto-exchange-2026", "guides/best-crypto-exchange-for-beginners", "guides/best-crypto-wallet-for-beginners", "guides/binance-vs-coinbase", "guides/binance-vs-okx", "guides/binance-vs-okx-fees-2026", "guides/bitcoin-vs-ethereum", "guides/buy-usdt", "guides/can-you-buy-usdt-with-paypal", "guides/choose-exchange", "guides/crypto-fees", "guides/crypto-futures-fees-comparison", "guides/crypto-taxes-for-beginners", "guides/exchanges-to-avoid", "guides/how-to-buy-bitcoin", "guides/how-to-buy-bitcoin-with-paypal", "guides/how-to-buy-crypto-for-beginners", "guides/how-to-buy-dogecoin", "guides/how-to-buy-ethereum", "guides/how-to-buy-solana", "guides/how-to-buy-usdt-in-australia", "guides/how-to-buy-usdt-in-brazil", "guides/how-to-buy-usdt-in-canada", "guides/how-to-buy-usdt-in-eea", "guides/how-to-buy-usdt-in-europe", "guides/how-to-buy-usdt-in-india", "guides/how-to-buy-usdt-in-nigeria", "guides/how-to-buy-usdt-in-philippines", "guides/how-to-buy-usdt-in-turkey", "guides/how-to-buy-usdt-in-uk", "guides/how-to-buy-usdt-in-usa", "guides/how-to-buy-usdt-in-vietnam", "guides/how-to-buy-usdt-on-binance-p2p", "guides/how-to-buy-usdt-with-bank-transfer", "guides/how-to-buy-usdt-with-debit-card", "guides/how-to-buy-xrp", "guides/how-to-keep-your-binance-account-safe", "guides/how-to-sell-crypto", "guides/how-to-withdraw-from-binance", "guides/index", "guides/is-binance-safe", "guides/leverage-guide", "guides/lowest-fee-crypto-exchange", "guides/okx-vs-bybit", "guides/stablecoins", "guides/wallet-safety", "guides/what-is-bitcoin", "guides/what-is-cryptocurrency", "guides/what-is-usdt", "", "methodology", "reviews/binance", "reviews/bitget", "reviews/bybit", "reviews/okx", "start/step1", "start/step2", "start/step3", "start/step4", "start/step5", "tools", "tools/quiz"];
+    function existsPage(dest) {
+      var d = norm(dest);
+      var tree = treeOf(d), rest = tree === 'zh' ? (d === '/' ? '' : d.slice(1)) : d.slice(4);
+      return PAGES.indexOf(rest) !== -1 || rest === 'guides' || rest.indexOf('guides/') === 0;
+    }
+    var cur = norm(location.pathname);
+    var curTree = treeOf(cur);
+    document.addEventListener('click', function (e) {
+      try {
+        var t = e && e.target;
+        var a = t && t.closest ? t.closest('a') : null;
+        if (!a || !a.pathname) return;
+        if (a.host && location.host && a.host !== location.host) return;
+        var tt = treeOf(norm(a.pathname));
+        if (tt !== curTree) { try { localStorage.setItem(KEY, tt); } catch (ignore1) {} }
+      } catch (ignore2) {}
+    });
+    function bindSelect() {
+      var sel = document.querySelector('.lang-select');
+      if (!sel) return;
+      sel.value = curTree;
+      sel.addEventListener('change', function () {
+        var want = sel.value;
+        if (LANGS.indexOf(want) === -1) return;
+        try { localStorage.setItem(KEY, want); } catch (ignore3) {}
+        var dest = destFor(want, cur);
+        if (dest !== cur && existsPage(dest)) location.href = dest + location.search + location.hash;
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindSelect);
+    else bindSelect();
+    var _explicit = (function () { var s = norm(location.pathname).split('/')[1] || ''; return LANGS.indexOf(s) !== -1 && s !== 'zh'; })();
+    if (_explicit) { try { localStorage.setItem(KEY, curTree); } catch (ignore5) {} return; }
+    var pref = null;
+    try { pref = localStorage.getItem(KEY); } catch (ignore4) {}
+    var want = null;
+    if (pref && LANGS.indexOf(pref) !== -1) want = pref;
+    else {
+      var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+      for (var j = 0; j < langs.length; j++) { var m = mapLang(langs[j]); if (m) { want = m; break; } }
+      if (!want) want = 'en';
+    }
+    if (want === curTree) return;
+    var dest = destFor(want, cur);
+    if (!existsPage(dest)) return;
+    location.replace(dest + location.search + location.hash);
+  } catch (ignore0) {}
+})();
+</script>
+
+<title>如何在孟加拉国用 bKash 和 Nagad 买 USDT — TokVS</title>
+<meta name="description" content="USDT P2P 在孟加拉国如何通过 bKash、Nagad 和 Rocket 运作——外加孟加拉国银行的禁令、法律风险、付款方式对比与安全规则。">
+<link rel="canonical" href="https://tokvs.com/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="zh-CN" href="https://tokvs.com/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="en" href="https://tokvs.com/en/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="es" href="https://tokvs.com/es/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="fr" href="https://tokvs.com/fr/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="de" href="https://tokvs.com/de/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="it" href="https://tokvs.com/it/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="pt" href="https://tokvs.com/pt/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="ja" href="https://tokvs.com/ja/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="ko" href="https://tokvs.com/ko/guides/how-to-buy-usdt-in-bangladesh">
+<link rel="alternate" hreflang="x-default" href="https://tokvs.com/en/guides/how-to-buy-usdt-in-bangladesh">
+<meta property="og:title" content="在孟加拉国用 bKash 和 Nagad 买 USDT — TokVS">
+<meta property="og:site_name" content="TokVS">
+<meta property="og:description" content="USDT P2P 在孟加拉国如何通过 bKash、Nagad 和 Rocket 运作——外加孟加拉国银行的禁令、法律风险、付款方式对比与安全规则。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tokvs.com/guides/how-to-buy-usdt-in-bangladesh">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../styles.css?v=20261031a">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#12150F">
+<!-- tokvs-jsonld -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TokVS", "item": "https://tokvs.com/"}, {"@type": "ListItem", "position": 2, "name": "教程", "item": "https://tokvs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "在孟加拉国买 USDT", "item": "https://tokvs.com/guides/how-to-buy-usdt-in-bangladesh"}]}, {"@type": "Article", "headline": "如何在孟加拉国用 bKash 和 Nagad 买 USDT", "description": "USDT P2P 在孟加拉国如何通过 bKash、Nagad 和 Rocket 运作——外加孟加拉国银行的禁令、法律风险、付款方式对比与安全规则。", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "TokVS", "url": "https://tokvs.com/"}, "publisher": {"@type": "Organization", "name": "TokVS", "url": "https://tokvs.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tokvs.com/guides/how-to-buy-usdt-in-bangladesh", "dateModified": "2026-12-30"}, "inLanguage": "zh-CN"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "在孟加拉国买 USDT 合法吗？", "acceptedAnswer": {"@type": "Answer", "text": "不合法。孟加拉国银行 2022 年 9 月 15 日的 FE Circular No. 24 称，在孟加拉国境内、从孟加拉国发出或向孟加拉国进行以获取虚拟资产的交易不被允许，在孟加拉国运营的每个人都必须避免交易它们。一份日期为 2026 年 10 月 29 日的综合通函称这些限制仍然有效。本页解释 P2P 如何运作，让你判断风险；它不是交易推荐。"}}, {"@type": "Question", "name": "USDT 因为是稳定币而豁免吗？", "acceptedAnswer": {"@type": "Answer", "text": "没有宣布对 USDT 的豁免。2022 年通函只排除孟加拉国银行认可的法币、证券和其他金融资产的数字表示，而 USDT 不被孟加拉国银行认可。在禁令下把 USDT 与任何其他虚拟资产同等对待。"}}, {"@type": "Question", "name": "Binance P2P 为 BDT 列出 bKash 和 Nagad 吗？", "acceptedAnswer": {"@type": "Answer", "text": "是。截至 2026 年 12 月 30 日核查，Binance P2P BDT 付款方式筛选列出 bKash、Nagad、Rocket、银行转账和 upay 等。境外平台上的列出不是孟加拉国规则下的许可：孟加拉国银行已表示，银行和 bKash、Nagad 等移动金融服务被禁止兑换、转移或交易虚拟资产。"}}, {"@type": "Question", "name": "我的 bKash、Nagad 或银行账户会被冻结吗？", "acceptedAnswer": {"@type": "Answer", "text": "会，那是真实风险。银行和移动金融服务提供商被指示不得为虚拟资产交易提供便利，所以用于 P2P 付款的账户可能被限制或关闭，底层交易也可能招致《1947 年外汇管理法》下的法律后果。不要用别人的账户，也不要错标或拆分付款来隐藏用途。"}}, {"@type": "Question", "name": "报价之外 P2P 还花什么？", "acceptedAnswer": {"@type": "Answer", "text": "报价已经包括商家高于参考美元汇率的溢价，该溢价随需求变动。你的移动货币或银行服务商也可能按其当前费率收取自己的汇款或提现费，所以确认前在付款 App 里查看总额。比较全包塔卡成本，不只是标题 USDT 价格。"}}, {"@type": "Question", "name": "如果卖家不释放 USDT 怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "把一切留在平台内：不要取消已付款订单，在订单时限关闭前发起平台申诉，上传你的付款收据和聊天记录。永远不要把对话移到平台外，也永远不要因为卖家要求就向另一个号码再付一次。"}}]}
+</script>
+<style>.updated{font-size:12.5px;color:#8A9082;margin:10px 0 0}</style>
+<!-- tokvs-ga -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKCZ5P0BLR"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-ZKCZ5P0BLR');
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a') : null;
+  if (!a || !a.href) return;
+  var h = a.hostname || '';
+  var ex = h.indexOf('binance') !== -1 ? 'binance' : h.indexOf('okx') !== -1 ? 'okx' : h.indexOf('bybit') !== -1 ? 'bybit' : h.indexOf('bitget') !== -1 ? 'bitget' : null;
+  if (!ex) return;
+  try { gtag('event', 'referral_click', { exchange: ex, page: location.pathname }); } catch (e2) {}
+});
+</script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><line x1="35" y1="27" x2="35" y2="73" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><line x1="60" y1="53" x2="60" y2="95" stroke="#E5322D" stroke-width="4" stroke-linecap="round"/><line x1="86" y1="15" x2="86" y2="65" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><rect x="27.5" y="35" width="15" height="29" rx="3.5" fill="#00C853"/><rect x="52.5" y="61" width="15" height="25" rx="3.5" fill="#E5322D"/><rect x="78.5" y="23" width="15" height="33" rx="3.5" fill="#00C853"/><polyline points="35,27 60,53 86,15" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/><polygon points="86,3 96,14 78,17" fill="#FFFFFF" opacity=".95"/></svg><span class="logo-name">TokVS</span></a>
+    <nav class="main">
+      <a href="../start/step1.html">新手路径</a><a href="index.html" class="on">教程</a><a href="../exchanges.html">交易所</a><a href="../airdrops.html">空投</a><a href="../tools.html">工具</a>
+    </nav>
+    <div class="top-right"><select class="lang-select" aria-label="Language"><option value="zh" selected>中文</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="ja">日本語</option><option value="ko">한국어</option></select></div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="page-head">
+    <div class="card">
+      <div class="crumbs"><a href="../index.html">首页</a> / <a href="index.html">教程</a> / 在孟加拉国买 USDT</div>
+      <h1>如何在孟加拉国用 bKash 和 Nagad 买 USDT</h1>
+      <p class="sub">P2P 是孟加拉国通常描述塔卡换 USDT 交易的方式——一边是 bKash、Nagad 或 Rocket，另一边是托管。先读法律警告：孟加拉国银行不允许这些交易。</p>
+      <p class="updated">更新于 2026 年 12 月 30 日 · TokVS · 阅读约 7 分钟</p>
+      <p class="note">来源与方法： <a href="../methodology.html">我们怎么核查</a> · <a href="../exchanges.html#availability">国家可用性表</a> · 数据会变，操作前请以官网为准。</p>
+      <!-- tokvs-hero-cta -->
+      <div class="ref-btns hero-cta">
+        <div class="ref-btn"><div class="cic" style="background:#F7931A;">B</div><div><div class="tt">Binance</div><div class="dd">全球最大、流动性最深</div></div><a class="go" href="https://account.binance.com/register?ref=76257270&?registerChannel=user_center" target="_blank" rel="nofollow noopener">去 Binance 注册</a></div>
+        <div class="ref-btn"><div class="cic" style="background:#12150F;">O</div><div><div class="tt">OKX</div><div class="dd">产品线齐全，语言支持好</div></div><a class="go" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="card article prose">
+      <div class="callout warn"><b>法律警告——先读这个，再读其他任何内容：</b>孟加拉国银行的 FE Circular No. 24（2022 年 9 月 15 日）称，在孟加拉国境内、从孟加拉国发出或向孟加拉国进行以获取虚拟资产的交易<b>不被允许</b>，所有在孟加拉国运营的个人、实体和机构应避免交易虚拟资产或为其兑换、转移或交易提供便利。一份日期为 2026 年 10 月 29 日的综合通函称这些限制仍然有效。孟加拉国没有持牌的加密交易所。本指南解释机制与风险，让你能做出知情决定；它不鼓励违反孟加拉国规则，也不包含规避银行或监管控制的说明。</div>
+
+      <h2>简短回答</h2>
+      <div class="table-wrap"><table class="fee">
+        <thead><tr><th>问题</th><th>回答（2026 年 12 月 30 日核查）</th></tr></thead>
+        <tbody>
+          <tr><td>在孟加拉国买 USDT 被允许吗？</td><td>不允许——孟加拉国银行禁止获取虚拟资产；限制于 2026 年 10 月 29 日重申</td></tr>
+          <tr><td>有持牌的本地交易所吗？</td><td>没有持牌加密交易所；没有牌照制度</td></tr>
+          <tr><td>Binance P2P 为 BDT 列出哪些付款方式？</td><td>bKash、Nagad、Rocket、银行转账、upay 及变体（平台列出，不是本地许可）</td></tr>
+          <tr><td>bKash / Nagad / 银行可以为加密交易提供便利吗？</td><td>不可以——被禁止兑换、转移或交易虚拟资产</td></tr>
+          <tr><td>主要实际风险</td><td>账户受限或关闭、法律风险、诈骗、没有本地消费者保护</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>孟加拉国银行实际上说了什么</h2>
+      <ul>
+        <li><strong>2022 年 9 月 15 日——FE Circular No. 24：</strong>虚拟货币在《1947 年外汇管理法》下不被承认为货币，既不是获批准的外汇，也不是获批准的交易或投资形式。</li>
+        <li><strong>同一通函：</strong>在孟加拉国境内、从孟加拉国发出或向孟加拉国进行以获取虚拟资产的任何交易不被允许；为兑换、转移或交易提供便利也不被允许。</li>
+        <li><strong>出口收入：</strong>以任何形式（包括加密货币）把出口收入 留在国外，违反 1947 年法案。自由职业者：不要把 USDT 当作在境外持有出口收入的合法方式。</li>
+        <li><strong>2026 年 10 月 29 日——综合通函（FEPD-2 Circular No. 09）：</strong>2022 年的限制（2022 年末向银行和金融机构重申）仍然有效。</li>
+        <li><strong>后果：</strong>通函把违反行为视为违反 1947 年法案第 5(1)(e) 条，依第 23(1) 条可被追究。对通函的新闻报道指出，处罚可包括监禁、罚款或两者。就你自己的情况向孟加拉国律师寻求意见——本页是一般信息，不是法律意见。</li>
+      </ul>
+      <p>USDT 没有特殊通行。通函只豁免<em>孟加拉国银行认可的</em>法币和其他金融资产的数字表示——而 USDT 不被孟加拉国银行认可。</p>
+
+      <h2>P2P 如何运作（机制）</h2>
+      <p>在 P2P 市场上你不是从交易所买。你与另一个用户交易：订单开启时卖家的 USDT 锁定在平台托管中，买家通过约定的付款方式付塔卡，付款确认后卖家释放 USDT。托管保护你免于卖家在该订单内直接拿钱走人——它对法律风险、账户冻结或平台外约定的任何事都无能为力。</p>
+      <p class="in-cta">本指南提及的平台账户：<a class="btn-ref" href="https://account.binance.com/register?ref=76257270&?registerChannel=user_center" target="_blank" rel="nofollow noopener">去 Binance 注册</a> <a class="btn-ref" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a></p>
+
+      <h2>付款方式对比</h2>
+      <div class="table-wrap"><table class="fee">
+        <thead><tr><th>方式</th><th>在 Binance P2P（BDT）列出？</th><th>体验如何</th><th>注意</th></tr></thead>
+        <tbody>
+          <tr><td>bKash</td><td>是——热门筛选</td><td>快速的移动货币转账；广告最多</td><td>按当前费率的服务商费用；账户受限风险</td></tr>
+          <tr><td>Nagad</td><td>是——热门筛选</td><td>快速的移动货币转账；广告多</td><td>与 bKash 相同的法律与账户风险</td></tr>
+          <tr><td>Rocket</td><td>是</td><td>移动货币转账；广告少于 bKash/Nagad</td><td>选择更少可能意味着报价更差</td></tr>
+          <tr><td>银行转账</td><td>是</td><td>较慢，书面记录更正式</td><td>银行被指示不得为虚拟资产交易提供便利</td></tr>
+          <tr><td>upay</td><td>是</td><td>移动货币转账；广告池小</td><td>选择前比较全包价格</td></tr>
+        </tbody>
+      </table></div>
+      <p>上面的可用情况是 2026 年 12 月 30 日核查时 Binance P2P BDT 付款方式筛选显示的内容；广告和方式会变。一种方式被境外平台列出，并不使它在孟加拉国的使用合法。</p>
+
+      <h2>一步步来：一笔 P2P 买入订单如何运行</h2>
+      <ol>
+        <li><strong>先核查法律立场。</strong>如果你在孟加拉国，上面的央行立场适用于你。下面步骤中的任何内容都改变不了这一点。</li>
+        <li>打开 P2P → <strong>买入</strong> → <strong>USDT</strong> → 法币 <strong>BDT</strong>，然后按付款方式筛选（bKash、Nagad、Rocket 或银行转账）。</li>
+        <li><strong>审查商家：</strong>已完成订单数、完成率、账号年龄，以及广告的条款与限额。跳过任何把你推向平台外的人。</li>
+        <li>输入塔卡金额并下单。卖家的 USDT 锁定在托管中，你的付款时限开始。</li>
+        <li>从<strong>你自己名下</strong>的账户，付<strong>准确的</strong>金额，到订单中显示的信息——只付那些信息。</li>
+        <li>在平台内把订单标记为已付款，等待释放，并在关闭任何东西之前确认资金钱包里的 USDT。</li>
+        <li>保留收据、订单号和聊天记录。如果出问题，在平台内申诉。</li>
+      </ol>
+
+      <h2>解读塔卡报价</h2>
+      <ul>
+        <li>P2P USDT/BDT 报价通常<strong>高于</strong>参考美元汇率。那道差距是商家溢价——你的真实成本。</li>
+        <li>需求飙升时溢价扩大。拉得过大的报价是等待的理由，不是匆忙的理由。</li>
+        <li>比较<strong>全包</strong>成本：报价溢价加上你的付款服务商按当前费率收取的任何汇款或提现费。</li>
+        <li>也跨付款方式比较——最便宜的 bKash 广告和最便宜的银行转账广告很少同价。</li>
+      </ul>
+
+      <h2>安全规则</h2>
+      <ul>
+        <li><strong>留在平台内。</strong>平台外的“更好汇率”去掉托管——盗窃的经典局。</li>
+        <li><strong>姓名必须一致。</strong>你的交易所资料和你的 bKash、Nagad、Rocket 或银行账户应使用同一姓名。永远不要从第三方账户付款，也不要接受付款进第三方账户。</li>
+        <li><strong>卖出时，只相信你自己的 App。</strong>只有在塔卡出现在你自己的余额和记录里后才释放加密资产——永远不要凭截图或短信。</li>
+        <li><strong>不要伪装付款。</strong>错标用途、拆分金额以躲避监控，或经他人账户路由，都会在禁令之上增加法律风险。本指南不会帮助做任何这些事。</li>
+        <li><strong>保护账户：</strong>验证器 App 2FA、防钓鱼码、提币白名单、只用官方 App。</li>
+        <li><strong>保留记录</strong>，包括每笔订单、收据和释放——你可能在申诉、与银行交涉或找律师时需要它们。</li>
+      </ul>
+      <div class="callout warn"><b>黄金规则：</b>托管只存在于平台内 · 两边都是你自己的名字 · 加密资产移动前钱已在你自己的 App 里确认 · 永远不要伪装或拆分付款。</div>
+
+      <h2>卖 USDT 换塔卡</h2>
+      <p>反向订单的运作方式相同：你的 USDT 锁定在托管中，买家付到你的 bKash、Nagad、Rocket 或银行账户，你只有在自己的 App 里确认钱后才释放。法律立场相同——禁令涵盖交易和提供便利，两个方向都一样——接收 P2P 付款与发送它们带有相同的账户受限风险。</p>
+
+      <h2>更安全、合法的替代选择</h2>
+      <ul>
+        <li><strong>等持牌路线。</strong>在孟加拉国建立一条之前，没有合规的本地入金口可推荐。</li>
+        <li><strong>自由职业者和出口商：</strong>通过获批准的银行渠道接收收入；以加密形式把出口收入 留在国外违反上面引用的规则。</li>
+        <li><strong>先学习：</strong>在任何地方冒金钱风险之前，先了解 USDT 是什么、钱包如何运作——从<a href="what-is-usdt.html">USDT 是什么</a>和<a href="wallet-safety.html">钱包安全</a>开始。</li>
+        <li><strong>已经持有加密资产？</strong>通函聚焦于交易和提供便利；你的确切立场取决于你的事实。孟加拉国律师，而不是指南页面，才是正确的下一步。</li>
+      </ul>
+
+      <!-- tokvs-end-cta -->
+      <div class="callout good cta-end">
+        <b>还在调研？</b>先比较平台、开启 2FA，并在任何订单之前重读上面的法律警告。本站教程会带你走完剩下的部分。
+        <div class="ref-btns">
+        <div class="ref-btn"><div class="cic" style="background:#F7931A;">B</div><div><div class="tt">Binance</div><div class="dd">全球最大、流动性最深</div></div><a class="go" href="https://account.binance.com/register?ref=76257270&?registerChannel=user_center" target="_blank" rel="nofollow noopener">去 Binance 注册</a></div>
+        <div class="ref-btn"><div class="cic" style="background:#12150F;">O</div><div><div class="tt">OKX</div><div class="dd">产品线齐全，语言支持好</div></div><a class="go" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a></div>
+        </div>
+        <p class="note">费率和直接注册完全一样——我们的链接不让你多花一分钱。</p>
+      </div>
+
+      <h2>常见问题</h2>
+      <h3>在孟加拉国买 USDT 合法吗？</h3>
+      <p>不合法。孟加拉国银行 2022 年 9 月 15 日的 FE Circular No. 24 称，在孟加拉国境内、从孟加拉国发出或向孟加拉国进行以获取虚拟资产的交易不被允许，在孟加拉国运营的每个人都必须避免交易它们。一份日期为 2026 年 10 月 29 日的综合通函称这些限制仍然有效。本页解释 P2P 如何运作，让你判断风险；它不是交易推荐。</p>
+      <h3>USDT 因为是稳定币而豁免吗？</h3>
+      <p>没有宣布对 USDT 的豁免。2022 年通函只排除孟加拉国银行认可的法币、证券和其他金融资产的数字表示，而 USDT 不被孟加拉国银行认可。在禁令下把 USDT 与任何其他虚拟资产同等对待。</p>
+      <h3>Binance P2P 为 BDT 列出 bKash 和 Nagad 吗？</h3>
+      <p>是。截至 2026 年 12 月 30 日核查，Binance P2P BDT 付款方式筛选列出 bKash、Nagad、Rocket、银行转账和 upay 等。境外平台上的列出不是孟加拉国规则下的许可：孟加拉国银行已表示，银行和 bKash、Nagad 等移动金融服务被禁止兑换、转移或交易虚拟资产。</p>
+      <h3>我的 bKash、Nagad 或银行账户会被冻结吗？</h3>
+      <p>会，那是真实风险。银行和移动金融服务提供商被指示不得为虚拟资产交易提供便利，所以用于 P2P 付款的账户可能被限制或关闭，底层交易也可能招致《1947 年外汇管理法》下的法律后果。不要用别人的账户，也不要错标或拆分付款来隐藏用途。</p>
+      <h3>报价之外 P2P 还花什么？</h3>
+      <p>报价已经包括商家高于参考美元汇率的溢价，该溢价随需求变动。你的移动货币或银行服务商也可能按其当前费率收取自己的汇款或提现费，所以确认前在付款 App 里查看总额。比较全包塔卡成本，不只是标题 USDT 价格。</p>
+      <h3>如果卖家不释放 USDT 怎么办？</h3>
+      <p>把一切留在平台内：不要取消已付款订单，在订单时限关闭前发起平台申诉，上传你的付款收据和聊天记录。永远不要把对话移到平台外，也永远不要因为卖家要求就向另一个号码再付一次。</p>
+      <h2>继续阅读</h2>
+      <ul>
+        <li><a href="buy-usdt.html">如何购买 USDT：全部方式对比</a></li>
+        <li><a href="how-to-buy-usdt-on-binance-p2p.html">如何在 Binance P2P 上买 USDT</a></li>
+        <li><a href="avoid-scams.html">加密货币是骗局吗？8 种骗局要认清</a></li>
+        <li><a href="what-is-usdt.html">USDT 是什么？</a></li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="foot-card">
+    <div class="foot">
+      <div class="col" style="flex:1.4;">
+        <div class="flogo"><svg width="22" height="22" viewBox="0 0 120 120" aria-hidden="true" focusable="false" style="vertical-align:-5px;margin-right:9px"><line x1="35" y1="27" x2="35" y2="73" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><line x1="60" y1="53" x2="60" y2="95" stroke="#E5322D" stroke-width="4" stroke-linecap="round"/><line x1="86" y1="15" x2="86" y2="65" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><rect x="27.5" y="35" width="15" height="29" rx="3.5" fill="#00C853"/><rect x="52.5" y="61" width="15" height="25" rx="3.5" fill="#E5322D"/><rect x="78.5" y="23" width="15" height="33" rx="3.5" fill="#00C853"/><polyline points="35,27 60,53 86,15" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/><polygon points="86,3 96,14 78,17" fill="#FFFFFF" opacity=".95"/></svg>TokVS</div>
+        <a href="../index.html" style="margin-top:10px;">首页</a><a href="../airdrops.html">每日空投</a><a href="../exchanges.html">交易所对比</a>
+      </div>
+      <div class="col" style="flex:1;"><b>新手入门</b><a href="../start/step1.html">新手路径</a><a href="index.html">教程</a><a href="../start/step5.html">买第一枚币</a></div>
+      <div class="col" style="flex:1;"><b>测评</b><a href="../reviews/binance.html">Binance</a><a href="../reviews/okx.html">OKX</a><a href="../reviews/bybit.html">Bybit</a><a href="../reviews/bitget.html">Bitget</a></div>
+      <div class="col" style="flex:1;"><b>工具</b><a href="../tools.html#watchlist">自选提醒</a><a href="../tools.html#calendar">事件日历</a><a href="../exchanges.html#calculator">手续费计算器</a></div>
+    </div>
+    <div class="disclosure">本站含有返佣链接。通过我们的链接注册不会让你多花钱。加密货币价格波动剧烈；这里没有任何内容是投资建议——风险请自己判断。</div>
+  </div>
+</footer>
+
+<style>.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid #E5E7E0;padding:10px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}.sticky-cta span{font-size:13.5px;font-weight:700;color:#2A2E27;flex:1}.sticky-cta .btn-ref{padding:9px 18px;font-size:13.5px}.sticky-cta .sx{background:none;border:none;font-size:20px;line-height:1;color:#8A9082;cursor:pointer;padding:4px 8px}@media (min-width:641px){.sticky-cta{display:none!important}}</style>
+<div class="sticky-cta" id="stickyCta"><span>还没有账号？3 分钟完成注册 →</span><a class="btn-ref" href="https://account.binance.com/register?ref=76257270&?registerChannel=user_center" target="_blank" rel="nofollow noopener">注册</a><button class="sx" aria-label="关闭" onclick="document.getElementById('stickyCta').style.display='none'">×</button></div>
+<script>
+/* mobile footer accordion: collapse footer groups on small screens */
+(function(){if(!window.matchMedia||!window.matchMedia('(max-width:640px)').matches)return;document.querySelectorAll('.foot .col').forEach(function(col){var t=null;for(var i=0;i<col.children.length;i++){if(col.children[i].tagName==='B'){t=col.children[i];break;}}if(!t||col.classList.contains('acc'))return;col.classList.add('acc');t.setAttribute('role','button');t.setAttribute('tabindex','0');t.setAttribute('aria-expanded','false');function tg(){var o=col.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');}t.addEventListener('click',tg);t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tg();}});});})();
+</script>
+<script src="../js/mobile-read.js?v=20261030i" defer></script>
+</body>
+</html>

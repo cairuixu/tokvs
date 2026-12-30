@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<script src="/js/route-guard-404.js?v=20261230a"></script>
+<!-- tokvs-lang-router -->
+<script>
+(function () {
+  try {
+    var KEY = 'tokvs_lang';
+    var LANGS = ['zh', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ja', 'ko'];
+    var _ua = navigator.userAgent || '';
+    if (/bot|crawl|spider|slurp|googlebot|bingbot|yandex|baidu|duckduckbot|gptbot|ccbot|anthropic|facebookexternalhit|twitterbot/i.test(_ua)) return;
+    function norm(p) {
+      if (!p) return '/';
+      if (p.slice(-11) === '/index.html') p = p.slice(0, -10);
+      if (p === 'index.html') p = '/';
+      if (p.length > 5 && p.slice(-5) === '.html') p = p.slice(0, -5);
+      if (p.length > 1 && p.slice(-1) === '/') p = p.slice(0, -1);
+      return p || '/';
+    }
+    function treeOf(p) {
+      var seg = norm(p).split('/')[1] || '';
+      return LANGS.indexOf(seg) !== -1 && seg !== 'zh' ? seg : 'zh';
+    }
+    function mapLang(s) {
+      s = String(s || '').toLowerCase();
+      if (s.indexOf('zh') === 0) return 'zh';
+      var c = ['es', 'fr', 'de', 'it', 'pt', 'ja', 'ko', 'en'];
+      for (var i = 0; i < c.length; i++) { if (s.indexOf(c[i]) === 0) return c[i]; }
+      return null;
+    }
+    function destFor(want, cur) {
+      var c = norm(cur), tree = treeOf(c), rest;
+      if (tree === 'zh') rest = c === '/' ? '' : c;
+      else rest = c.slice(3);
+      if (want === 'zh') return rest === '' ? '/' : rest;
+      if (rest === '') return '/' + want + '/';
+      return '/' + want + rest;
+    }
+    var PAGES = ["airdrops", "disclosure", "exchanges", "guides/airdrop-guide", "guides/avoid-scams", "guides/best-crypto-exchange-2026", "guides/best-crypto-exchange-for-beginners", "guides/best-crypto-wallet-for-beginners", "guides/binance-vs-coinbase", "guides/binance-vs-okx", "guides/binance-vs-okx-fees-2026", "guides/bitcoin-vs-ethereum", "guides/buy-usdt", "guides/can-you-buy-usdt-with-paypal", "guides/choose-exchange", "guides/crypto-fees", "guides/crypto-futures-fees-comparison", "guides/crypto-taxes-for-beginners", "guides/exchanges-to-avoid", "guides/how-to-buy-bitcoin", "guides/how-to-buy-bitcoin-with-paypal", "guides/how-to-buy-crypto-for-beginners", "guides/how-to-buy-dogecoin", "guides/how-to-buy-ethereum", "guides/how-to-buy-solana", "guides/how-to-buy-usdt-in-australia", "guides/how-to-buy-usdt-in-brazil", "guides/how-to-buy-usdt-in-canada", "guides/how-to-buy-usdt-in-eea", "guides/how-to-buy-usdt-in-europe", "guides/how-to-buy-usdt-in-india", "guides/how-to-buy-usdt-in-nigeria", "guides/how-to-buy-usdt-in-philippines", "guides/how-to-buy-usdt-in-turkey", "guides/how-to-buy-usdt-in-uk", "guides/how-to-buy-usdt-in-usa", "guides/how-to-buy-usdt-in-vietnam", "guides/how-to-buy-usdt-on-binance-p2p", "guides/how-to-buy-usdt-with-bank-transfer", "guides/how-to-buy-usdt-with-debit-card", "guides/how-to-buy-xrp", "guides/how-to-keep-your-binance-account-safe", "guides/how-to-sell-crypto", "guides/how-to-withdraw-from-binance", "guides/index", "guides/is-binance-safe", "guides/leverage-guide", "guides/lowest-fee-crypto-exchange", "guides/okx-vs-bybit", "guides/stablecoins", "guides/wallet-safety", "guides/what-is-bitcoin", "guides/what-is-cryptocurrency", "guides/what-is-usdt", "", "methodology", "reviews/binance", "reviews/bitget", "reviews/bybit", "reviews/okx", "start/step1", "start/step2", "start/step3", "start/step4", "start/step5", "tools", "tools/quiz"];
+    function existsPage(dest) {
+      var d = norm(dest);
+      var tree = treeOf(d), rest = tree === 'zh' ? (d === '/' ? '' : d.slice(1)) : d.slice(4);
+      return PAGES.indexOf(rest) !== -1 || rest === 'guides' || rest.indexOf('guides/') === 0;
+    }
+    var cur = norm(location.pathname);
+    var curTree = treeOf(cur);
+    document.addEventListener('click', function (e) {
+      try {
+        var t = e && e.target;
+        var a = t && t.closest ? t.closest('a') : null;
+        if (!a || !a.pathname) return;
+        if (a.host && location.host && a.host !== location.host) return;
+        var tt = treeOf(norm(a.pathname));
+        if (tt !== curTree) { try { localStorage.setItem(KEY, tt); } catch (ignore1) {} }
+      } catch (ignore2) {}
+    });
+    function bindSelect() {
+      var sel = document.querySelector('.lang-select');
+      if (!sel) return;
+      sel.value = curTree;
+      sel.addEventListener('change', function () {
+        var want = sel.value;
+        if (LANGS.indexOf(want) === -1) return;
+        try { localStorage.setItem(KEY, want); } catch (ignore3) {}
+        var dest = destFor(want, cur);
+        if (dest !== cur && existsPage(dest)) location.href = dest + location.search + location.hash;
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindSelect);
+    else bindSelect();
+    var _explicit = (function () { var s = norm(location.pathname).split('/')[1] || ''; return LANGS.indexOf(s) !== -1 && s !== 'zh'; })();
+    if (_explicit) { try { localStorage.setItem(KEY, curTree); } catch (ignore5) {} return; }
+    var pref = null;
+    try { pref = localStorage.getItem(KEY); } catch (ignore4) {}
+    var want = null;
+    if (pref && LANGS.indexOf(pref) !== -1) want = pref;
+    else {
+      var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+      for (var j = 0; j < langs.length; j++) { var m = mapLang(langs[j]); if (m) { want = m; break; } }
+      if (!want) want = 'en';
+    }
+    if (want === curTree) return;
+    var dest = destFor(want, cur);
+    if (!existsPage(dest)) return;
+    location.replace(dest + location.search + location.hash);
+  } catch (ignore0) {}
+})();
+</script>
+
+<title>如何在菲律宾用 GCash 买 USDT — TokVS</title>
+<meta name="description" content="在菲律宾用 GCash 买 USDT：GCrypto 与 OKX、Bybit P2P 对比，GCash 付款分步说明，Binance 状态、限额与安全规则。">
+<link rel="canonical" href="https://tokvs.com/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="zh-CN" href="https://tokvs.com/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="en" href="https://tokvs.com/en/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="es" href="https://tokvs.com/es/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="fr" href="https://tokvs.com/fr/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="de" href="https://tokvs.com/de/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="it" href="https://tokvs.com/it/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="pt" href="https://tokvs.com/pt/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="ja" href="https://tokvs.com/ja/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="ko" href="https://tokvs.com/ko/guides/how-to-buy-usdt-with-gcash">
+<link rel="alternate" hreflang="x-default" href="https://tokvs.com/en/guides/how-to-buy-usdt-with-gcash">
+<meta property="og:title" content="如何在菲律宾用 GCash 买 USDT — TokVS">
+<meta property="og:site_name" content="TokVS">
+<meta property="og:description" content="在菲律宾用 GCash 买 USDT：GCrypto 与 OKX、Bybit P2P 对比，GCash 付款分步说明，Binance 状态、限额与安全规则。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tokvs.com/guides/how-to-buy-usdt-with-gcash">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../styles.css?v=20261031a">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#12150F">
+<!-- tokvs-jsonld -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TokVS", "item": "https://tokvs.com/"}, {"@type": "ListItem", "position": 2, "name": "教程", "item": "https://tokvs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "用 GCash 买 USDT", "item": "https://tokvs.com/guides/how-to-buy-usdt-with-gcash"}]}, {"@type": "Article", "headline": "如何在菲律宾用 GCash 买 USDT", "description": "在菲律宾用 GCash 买 USDT：GCrypto 与 OKX、Bybit P2P 对比，GCash 付款分步说明，Binance 状态、限额与安全规则。", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "TokVS", "url": "https://tokvs.com/"}, "publisher": {"@type": "Organization", "name": "TokVS", "url": "https://tokvs.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tokvs.com/guides/how-to-buy-usdt-with-gcash", "dateModified": "2026-12-30"}, "inLanguage": "zh-CN"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "我能直接在 GCash 内买 USDT 吗？", "acceptedAnswer": {"@type": "Answer", "text": "能。GCash App 内的 GCrypto 让符合条件的用户买卖和管理加密资产，GCash 称 GCrypto 由 PDAX 提供支持。你必须年满 18 岁，是 Fully Verified 的 GCash 用户，资料已更新且邮箱已验证。买入或发送前查看显示的 USDT 网络。"}}, {"@type": "Question", "name": "Binance 在菲律宾可用吗？", "acceptedAnswer": {"@type": "Answer", "text": "不能作为正常的公开注册路线。菲律宾 SEC 于 2023 年 11 月发出警告，NTC 于 2024 年 3 月下令 ISP 屏蔽 Binance 网站，该 App 也从菲律宾应用商店下架。2026 年本地合作伙伴 BlockShoals 进入 SEC StratBox 沙盒测试，但那是受监督的测试，不是全面公开重启。我们不提供绕过屏蔽的方法。"}}, {"@type": "Question", "name": "OKX 和 Bybit 在菲律宾有牌照吗？", "acceptedAnswer": {"@type": "Answer", "text": "没有。在一份日期为 2025 年 8 月 1 日的警告中，菲律宾 SEC 点名 OKX 和 Bybit，称其为在菲律宾没有 SEC 牌照、注册或授权来运营或向公众招揽投资的平台，两者都不在日期为 2026 年 7 月 15 日的 BSP VASP 名单上。GCash P2P 报价可能存在，但你不会有与 BSP 名单上提供商相同的本地救济途径。"}}, {"@type": "Question", "name": "我应该先比较哪条 GCash 路线？", "acceptedAnswer": {"@type": "Answer", "text": "比较确认页面上每 USDT 的最终比索成本，不要比较标题报价。GCrypto 是由 PDAX 提供支持的 App 内路线；OKX 和 Bybit P2P 取决于商家报价和你在托管内的 GCash 付款。Coins.ph 和 PDAX 是付款前要查看的另两个 BSP 名单上的本地选项。"}}, {"@type": "Question", "name": "GCrypto 钱包限额是多少？", "acceptedAnswer": {"@type": "Answer", "text": "截至 2026 年 12 月 30 日核查，GCash Help 列出 Fully Verified 和 GCash Plus 用户从 GCash Wallet 到 GCrypto 的每日充值限额均为 PHP 100,000。提回 GCash Wallet 的限额列为 Fully Verified 用户每月 PHP 100,000、GCash Plus 每月 PHP 500,000。限额会变，所以在 App 内确认。"}}, {"@type": "Question", "name": "如果 P2P 商家不释放我的 USDT 怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "付款后不要取消订单，也不要把对话移到平台外。保留你的 GCash 收据、截图和订单号，然后在订单内发起平台申诉。托管只有在交易留在 P2P 订单内时才保护你。"}}]}
+</script>
+<style>.updated{font-size:12.5px;color:#8A9082;margin:10px 0 0}</style>
+<!-- tokvs-ga -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKCZ5P0BLR"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-ZKCZ5P0BLR');
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a') : null;
+  if (!a || !a.href) return;
+  var h = a.hostname || '';
+  var ex = h.indexOf('binance') !== -1 ? 'binance' : h.indexOf('okx') !== -1 ? 'okx' : h.indexOf('bybit') !== -1 ? 'bybit' : h.indexOf('bitget') !== -1 ? 'bitget' : null;
+  if (!ex) return;
+  try { gtag('event', 'referral_click', { exchange: ex, page: location.pathname }); } catch (e2) {}
+});
+</script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><line x1="35" y1="27" x2="35" y2="73" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><line x1="60" y1="53" x2="60" y2="95" stroke="#E5322D" stroke-width="4" stroke-linecap="round"/><line x1="86" y1="15" x2="86" y2="65" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><rect x="27.5" y="35" width="15" height="29" rx="3.5" fill="#00C853"/><rect x="52.5" y="61" width="15" height="25" rx="3.5" fill="#E5322D"/><rect x="78.5" y="23" width="15" height="33" rx="3.5" fill="#00C853"/><polyline points="35,27 60,53 86,15" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/><polygon points="86,3 96,14 78,17" fill="#FFFFFF" opacity=".95"/></svg><span class="logo-name">TokVS</span></a>
+    <nav class="main">
+      <a href="../start/step1.html">新手路径</a><a href="index.html" class="on">教程</a><a href="../exchanges.html">交易所</a><a href="../airdrops.html">空投</a><a href="../tools.html">工具</a>
+    </nav>
+    <div class="top-right"><select class="lang-select" aria-label="Language"><option value="zh" selected>中文</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="ja">日本語</option><option value="ko">한국어</option></select></div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="page-head">
+    <div class="card">
+      <div class="crumbs"><a href="../index.html">首页</a> / <a href="index.html">教程</a> / 用 GCash 买 USDT</div>
+      <h1>如何在菲律宾用 GCash 买 USDT</h1>
+      <p class="sub">有两件不同的事都被叫做“用 GCash 买”：GCash App 内的 GCrypto，和用 GCash 付给 P2P 商家。点付款前，先比较路线、牌照状态和最终的比索报价。</p>
+      <p class="updated">更新于 2026 年 12 月 30 日 · TokVS · 阅读约 6 分钟</p>
+      <p class="note">来源与方法： <a href="../methodology.html">我们怎么核查</a> · <a href="../exchanges.html#availability">国家可用性表</a> · 状态与限额于 2026 年 12 月 30 日核查；操作前请以官网为准。</p>
+      <!-- tokvs-hero-cta -->
+      <div class="ref-btns hero-cta">
+        <div class="ref-btn"><div class="cic" style="background:#12150F;">O</div><div><div class="tt">OKX</div><div class="dd">GCash P2P 路线——见下方菲律宾状态说明</div></div><a class="go" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a></div>
+        <div class="ref-btn"><div class="cic" style="background:#0EA5E9;">B</div><div><div class="tt">Bybit</div><div class="dd">GCash P2P 路线——见下方菲律宾状态说明</div></div><a class="go" href="https://www.bybit.com/invite?ref=NMAYO7&medium=referral&utm_campaign=evergreen&share_to=link" target="_blank" rel="nofollow noopener">去 Bybit 注册</a></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="card article prose">
+      <h2>先看菲律宾的状态核查</h2>
+      <div class="callout warn"><b>Binance 不是菲律宾的正常注册路线。</b>菲律宾证券交易委员会（SEC）于 2023 年 11 月就 Binance 无注册运营发出警告。2024 年 3 月，国家电信委员会（NTC）下令互联网服务商屏蔽 Binance 网站，该 App 也从菲律宾应用商店下架。2026 年，本地合作伙伴 BlockShoals Technologies 进入 SEC 战略沙盒（StratBox）测试——这是受监督的沙盒测试，不是全面公开重启。不要把 Binance 当作在菲律宾通常可用，也不要用绕过手段规避屏蔽。</div>
+      <p>同样的坦诚也适用于下面的 P2P 路线。在一份日期为 2025 年 8 月 1 日的警告中，SEC 点名 <strong>OKX 和 Bybit</strong>，称其为在菲律宾没有 SEC 牌照、注册或运营授权的平台。两者都不在菲律宾中央银行（Bangko Sentral ng Pilipinas，BSP）日期为 2026 年 7 月 15 日的虚拟资产服务提供商（VASP）名单上。GCash P2P 报价仍可以是实际拿来比较的报价——但本地持牌路线是 GCrypto（由 PDAX 提供支持）、Coins.ph 和 PDAX。选择前先权衡这个取舍。</p>
+
+      <h2>路线对比：GCash 进，USDT 出</h2>
+      <div class="table-wrap"><table class="fee">
+        <thead><tr><th>路线</th><th>GCash 如何参与</th><th>菲律宾状态</th><th>注意</th></tr></thead>
+        <tbody>
+          <tr><td><strong>GCrypto（在 GCash 内）</strong></td><td>从你的 GCash Wallet 给 GCrypto Trading Wallet 充值，然后在 App 内买 USDT</td><td>由 PDAX 提供支持，PDAX 是 BSP 名单上的活跃 VASP（名单日期 2026 年 7 月 15 日）</td><td>需要 Fully Verified 账户；比较最终报价；钱包限额适用</td></tr>
+          <tr><td><strong>OKX P2P</strong></td><td>在托管 P2P 订单内用 GCash 付给商家</td><td>在 SEC 日期为 2025 年 8 月 1 日的警告中被点名为未注册；不在 BSP VASP 名单上</td><td>审查商家；GCash 姓名必须与你的已验证姓名一致</td></tr>
+          <tr><td><strong>Bybit P2P</strong></td><td>在托管 P2P 订单内用 GCash 付给商家</td><td>在 SEC 日期为 2025 年 8 月 1 日的警告中被点名为未注册；不在 BSP VASP 名单上</td><td>审查商家；确认你的金额确实有 GCash 报价在列</td></tr>
+          <tr><td><strong>Coins.ph</strong></td><td>用 App 内显示的选项给你的 Coins.ph 比索余额入金，然后买 USDT</td><td>Betur Inc.（Coins.ph）是 BSP 名单上的活跃 VASP（2026 年 7 月 15 日）</td><td>发送前在 App 内查看当前入金选项与手续费</td></tr>
+          <tr><td><strong>PDAX</strong></td><td>给 PDAX 入金，然后用比索交易 USDT</td><td>Philippine Digital Asset Exchange（PDAX）是 BSP 名单上的活跃 VASP（2026 年 7 月 15 日）</td><td>在确认页面查看你所选方式的入金手续费</td></tr>
+        </tbody>
+      </table></div>
+      <p>简短版：<strong>GCrypto 是最简单的持牌 App 内路线；OKX/Bybit P2P 是附带未注册平台警告的商家报价路线；Coins.ph 和 PDAX 是本地交易所的替代选择。</strong>用一个数字比较它们全部——每收到 1 USDT 最终付出的比索。</p>
+      <p class="in-cta">在比较 P2P 报价？<a class="btn-ref" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a> <a class="btn-ref" href="https://www.bybit.com/invite?ref=NMAYO7&medium=referral&utm_campaign=evergreen&share_to=link" target="_blank" rel="nofollow noopener">去 Bybit 注册</a></p>
+
+      <h2>路线 1：GCash 内的 GCrypto</h2>
+      <ol>
+        <li>打开 GCash → <strong>GInvest → GCrypto</strong>。你需要年满 18 岁、Fully Verified，资料已更新且邮箱已验证。</li>
+        <li>从你的 GCash Wallet 给 GCrypto Trading Wallet 充值。</li>
+        <li>选 USDT，输入比索金额，读确认页面：收到的 USDT、网络，以及显示的任何手续费。</li>
+        <li>确认，然后在做其他任何事之前先查看 GCrypto 余额里的 USDT。</li>
+      </ol>
+      <p>GCash 称 GCrypto 由 PDAX 提供支持。截至 2026 年 12 月 30 日核查，GCash Help 列出从 GCash Wallet 到 GCrypto 的<strong>每日充值限额 PHP 100,000</strong>，以及提回 GCash Wallet 的限额：Fully Verified 用户<strong>每月 PHP 100,000</strong>（GCash Plus 为<strong>每月 PHP 500,000</strong>）。限额会变——以 App 页面为准。</p>
+      <p>GCash Help 还列出多个网络上的 USDT，包括 Ethereum（ERC20）和 Tron（TRC20）。如果你之后把 USDT 发出去，你选的网络必须与收款钱包或交易所完全一致。</p>
+
+      <h2>路线 2：OKX 或 Bybit P2P，用 GCash 付款</h2>
+      <ol>
+        <li>交易前验证你的交易所账户并启用验证器 App 的 2FA。</li>
+        <li>打开 P2P → 买入 → USDT → PHP → 付款方式：<strong>GCash</strong>。</li>
+        <li>审查商家：已完成订单、完成率、账号年龄和条款。跳过全新或含糊的报价，无论多便宜。</li>
+        <li>下单。商家的 USDT 锁定在托管中，你的付款计时开始。</li>
+        <li>在 GCash App 里付到订单上显示的准确号码和姓名。附言：只写订单号。</li>
+        <li>点“已转账”，等待释放，并在关闭订单前确认账户里的 USDT。</li>
+      </ol>
+      <p>先用一笔小额测试订单熟悉流程。你在 P2P 上的成本主要是商家报价与市场价之差，所以在确定金额前比较两三家商家——以及 GCrypto 的报价。</p>
+
+      <h2>路线 3：Coins.ph 或 PDAX</h2>
+      <p>两者都在 BSP 日期为 2026 年 7 月 15 日的活跃 VASP 名单上——Coins.ph 在 Betur Inc. 名下，PDAX 在 Philippine Digital Asset Exchange 名下。流程是同一想法的本地交易所版本：验证、用 App 内显示的方式入金比索、买 USDT、确认余额。入金选项和手续费会变，所以看实时页面，不要看旧截图或社交媒体帖子。</p>
+
+      <h2>GCash 付款安全规则</h2>
+      <ul>
+        <li><strong>只付订单上的信息。</strong>聊天里发来的另一个 GCash 号码，每一次都是诈骗局。</li>
+        <li><strong>姓名必须一致。</strong>你的 GCash 账户名应与你已验证的交易所姓名一致；第三方付款会导致订单取消、资金卡住。</li>
+        <li><strong>永远不要在付款附言里写加密相关的词。</strong>只写订单号。</li>
+        <li><strong>付款后永远不要取消。</strong>如果商家拖延，带上你的 GCash 收据在订单内申诉。</li>
+        <li><strong>留在托管内。</strong>平台外的“更好汇率”会去掉你唯一的保护。</li>
+        <li><strong>忽略聊天和社交媒体里的“客服”。</strong>真正的客服永远不会索要你的密码、OTP 或助记词。</li>
+      </ul>
+      <div class="callout warn"><b>任何较大额买入之前：</b>重新核查平台当前在菲律宾的状态、每 USDT 的最终比索报价、USDT 网络，以及确认页面上的提币手续费。这四项里任何一项看起来不对，就停下——报价会刷新，错误不会。</div>
+
+      <h2>买入之后</h2>
+      <p>记录每笔交易：日期、付出的比索、收到的 USDT、所用路线和订单 ID。如果你把 USDT 移到另一个钱包或交易所，先发一小笔测试，并让两边网络一致——TRC20 和 ERC20 地址不可互换。当金额开始变得重要时，在决定 USDT 应该放在哪里之前，先读我们的<a href="wallet-safety.html">钱包安全指南</a>。</p>
+
+      <!-- tokvs-end-cta -->
+      <div class="callout good cta-end">
+        <b>准备好比较了？</b>先查看 GCash 里 GCrypto 的报价，再比较 OKX 和 Bybit P2P 商家报价——记住两者都在 SEC 2025 年 8 月 1 日的警告中被点名为在菲律宾未注册。按每 USDT 的最终比索和你接受的状态取舍来选，不要按标题汇率选。
+        <div class="ref-btns">
+        <div class="ref-btn"><div class="cic" style="background:#12150F;">O</div><div><div class="tt">OKX</div><div class="dd">GCash P2P 路线——见下方菲律宾状态说明</div></div><a class="go" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a></div>
+        <div class="ref-btn"><div class="cic" style="background:#0EA5E9;">B</div><div><div class="tt">Bybit</div><div class="dd">GCash P2P 路线——见下方菲律宾状态说明</div></div><a class="go" href="https://www.bybit.com/invite?ref=NMAYO7&medium=referral&utm_campaign=evergreen&share_to=link" target="_blank" rel="nofollow noopener">去 Bybit 注册</a></div>
+        </div>
+        <p class="note">费率和直接注册完全一样——我们的链接不让你多花一分钱。</p>
+      </div>
+
+      <h3>我能直接在 GCash 内买 USDT 吗？</h3>
+      <p>能。GCash App 内的 GCrypto 让符合条件的用户买卖和管理加密资产，GCash 称 GCrypto 由 PDAX 提供支持。你必须年满 18 岁，是 Fully Verified 的 GCash 用户，资料已更新且邮箱已验证。买入或发送前查看显示的 USDT 网络。</p>
+      <h3>Binance 在菲律宾可用吗？</h3>
+      <p>不能作为正常的公开注册路线。菲律宾 SEC 于 2023 年 11 月发出警告，NTC 于 2024 年 3 月下令 ISP 屏蔽 Binance 网站，该 App 也从菲律宾应用商店下架。2026 年本地合作伙伴 BlockShoals 进入 SEC StratBox 沙盒测试，但那是受监督的测试，不是全面公开重启。我们不提供绕过屏蔽的方法。</p>
+      <h3>OKX 和 Bybit 在菲律宾有牌照吗？</h3>
+      <p>没有。在一份日期为 2025 年 8 月 1 日的警告中，菲律宾 SEC 点名 OKX 和 Bybit，称其为在菲律宾没有 SEC 牌照、注册或授权来运营或向公众招揽投资的平台，两者都不在日期为 2026 年 7 月 15 日的 BSP VASP 名单上。GCash P2P 报价可能存在，但你不会有与 BSP 名单上提供商相同的本地救济途径。</p>
+      <h3>我应该先比较哪条 GCash 路线？</h3>
+      <p>比较确认页面上每 USDT 的最终比索成本，不要比较标题报价。GCrypto 是由 PDAX 提供支持的 App 内路线；OKX 和 Bybit P2P 取决于商家报价和你在托管内的 GCash 付款。Coins.ph 和 PDAX 是付款前要查看的另两个 BSP 名单上的本地选项。</p>
+      <h3>GCrypto 钱包限额是多少？</h3>
+      <p>截至 2026 年 12 月 30 日核查，GCash Help 列出 Fully Verified 和 GCash Plus 用户从 GCash Wallet 到 GCrypto 的每日充值限额均为 PHP 100,000。提回 GCash Wallet 的限额列为 Fully Verified 用户每月 PHP 100,000、GCash Plus 每月 PHP 500,000。限额会变，所以在 App 内确认。</p>
+      <h3>如果 P2P 商家不释放我的 USDT 怎么办？</h3>
+      <p>付款后不要取消订单，也不要把对话移到平台外。保留你的 GCash 收据、截图和订单号，然后在订单内发起平台申诉。托管只有在交易留在 P2P 订单内时才保护你。</p>
+      <h2>继续阅读</h2>
+      <ul>
+        <li><a href="how-to-buy-usdt-in-philippines.html">如何在菲律宾买 USDT：GCash、Maya 与 P2P 指南</a></li>
+        <li><a href="buy-usdt.html">如何购买 USDT：全部方式对比</a></li>
+        <li><a href="avoid-scams.html">加密货币是骗局吗？8 种骗局要认清</a></li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="foot-card">
+    <div class="foot">
+      <div class="col" style="flex:1.4;">
+        <div class="flogo"><svg width="22" height="22" viewBox="0 0 120 120" aria-hidden="true" focusable="false" style="vertical-align:-5px;margin-right:9px"><line x1="35" y1="27" x2="35" y2="73" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><line x1="60" y1="53" x2="60" y2="95" stroke="#E5322D" stroke-width="4" stroke-linecap="round"/><line x1="86" y1="15" x2="86" y2="65" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><rect x="27.5" y="35" width="15" height="29" rx="3.5" fill="#00C853"/><rect x="52.5" y="61" width="15" height="25" rx="3.5" fill="#E5322D"/><rect x="78.5" y="23" width="15" height="33" rx="3.5" fill="#00C853"/><polyline points="35,27 60,53 86,15" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/><polygon points="86,3 96,14 78,17" fill="#FFFFFF" opacity=".95"/></svg>TokVS</div>
+        <a href="../index.html" style="margin-top:10px;">首页</a><a href="../airdrops.html">每日空投</a><a href="../exchanges.html">交易所对比</a>
+      </div>
+      <div class="col" style="flex:1;"><b>新手入门</b><a href="../start/step1.html">新手路径</a><a href="index.html">教程</a><a href="../start/step5.html">买第一枚币</a></div>
+      <div class="col" style="flex:1;"><b>测评</b><a href="../reviews/binance.html">Binance</a><a href="../reviews/okx.html">OKX</a><a href="../reviews/bybit.html">Bybit</a><a href="../reviews/bitget.html">Bitget</a></div>
+      <div class="col" style="flex:1;"><b>工具</b><a href="../tools.html#watchlist">自选提醒</a><a href="../tools.html#calendar">事件日历</a><a href="../exchanges.html#calculator">手续费计算器</a></div>
+    </div>
+    <div class="disclosure">本站含有返佣链接。通过我们的链接注册不会让你多花钱。加密货币价格波动剧烈；这里没有任何内容是投资建议——风险请自己判断。</div>
+  </div>
+</footer>
+
+<style>.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid #E5E7E0;padding:10px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}.sticky-cta span{font-size:13.5px;font-weight:700;color:#2A2E27;flex:1}.sticky-cta .btn-ref{padding:9px 18px;font-size:13.5px}.sticky-cta .sx{background:none;border:none;font-size:20px;line-height:1;color:#8A9082;cursor:pointer;padding:4px 8px}@media (min-width:641px){.sticky-cta{display:none!important}}</style>
+<div class="sticky-cta" id="stickyCta"><span>在 OKX 比较 GCash P2P 报价 →</span><a class="btn-ref" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册</a><button class="sx" aria-label="关闭" onclick="document.getElementById('stickyCta').style.display='none'">×</button></div>
+<script>
+/* mobile footer accordion: collapse footer groups on small screens */
+(function(){if(!window.matchMedia||!window.matchMedia('(max-width:640px)').matches)return;document.querySelectorAll('.foot .col').forEach(function(col){var t=null;for(var i=0;i<col.children.length;i++){if(col.children[i].tagName==='B'){t=col.children[i];break;}}if(!t||col.classList.contains('acc'))return;col.classList.add('acc');t.setAttribute('role','button');t.setAttribute('tabindex','0');t.setAttribute('aria-expanded','false');function tg(){var o=col.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');}t.addEventListener('click',tg);t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tg();}});});})();
+</script>
+<script src="../js/mobile-read.js?v=20261030i" defer></script>
+</body>
+</html>
