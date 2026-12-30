@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20261231-asentum',
+    name_zh: 'Asentum 激励测试网 XP（抗量子 Layer 1，每日兑换/加池/转账攒 XP，主网空投按 XP 发）',
+    name_en: 'Asentum Incentivised Testnet XP (Post-Quantum Layer 1; Daily Swaps, Liquidity and Transfers Earn XP Toward the Mainnet Airdrop)',
+    desc_zh: '每天约 15–20 分钟 · 0 资金（测试网，需连接专用原生钱包 + 绑定 X 账号领水龙头，不要求存款；可选质押加速需买主网 ASE，不要为加速花钱）：Asentum 是抗量子 Layer 1，激励测试网自 2026 年 9 月 17 日开放，官方称主网空投按 XP 发放。每日上限：Auras 兑换 6 次（每次 25 XP、上限 150）、加流动性 2 次（每次 45 XP、上限 90）、小额转账 5 次（每次 10 XP、上限 50），另有每日任务（00:00 UTC 重置）；水龙头每 6 小时领 5 枚无价值测试 ASE（页面冷却以面板倒计时为准）。注意：XP 兑换比例、快照与主网日期均未公布，第三方所称 6,000 万 ASE（6%）分配未在官方页核实，XP 可能一文不值；项目曾大批清除刷量账户 XP，不要多号。只认官网 asentum.com 与空投面板 airdrop.asentum.com，助记词只离线抄、绝不输入任何网站，任何要求付费领测试币或质押解锁空投的都是诈骗。无公布截止日。',
+    desc_en: '~15-20 minutes daily · zero cost (testnet; a dedicated native wallet and a linked X account for the faucet required, no deposit; an optional staking multiplier requires buying mainnet ASE — do not spend for the boost): Asentum is a post-quantum Layer 1 whose incentivised testnet opened on Sep. 17, 2026, and the project says the mainnet airdrop pays out on XP. Daily caps: 6 swaps on Auras (25 XP each, cap 150), 2 liquidity adds (45 XP each, cap 90) and 5 small transfers (10 XP each, cap 50), plus daily quests resetting at 00:00 UTC; the faucet gives 5 worthless test ASE every 6 hours (trust the dashboard countdown). Note: no XP conversion rate, snapshot or mainnet date is published, and the 60M ASE (6%) allocation cited by third parties is not verified on official pages, so XP may be worth nothing; the project has purged farming accounts in bulk, so do not multi-account. Official domains only: asentum.com and the airdrop dashboard at airdrop.asentum.com. Write your recovery phrase down offline and never type it into any site; anyone charging for test tokens or staking to unlock the airdrop is a scammer. No announced deadline.',
+    deadline: '',
+    tags: [
+      { zh: '测试网 XP', en: 'Testnet XP' },
+      { zh: '需连钱包 + 绑 X', en: 'Wallet + X link required' },
+      { zh: '0 资金（测试 ASE）', en: 'Zero cost (test ASE)' },
+      { zh: '兑换比例未公布', en: 'Conversion rate unpublished' }
+    ],
+    link: 'https://airdrop.asentum.com',
+    checklist_zh: [
+      '只从官网 asentum.com 进入空投面板 airdrop.asentum.com 并登录、设用户名，核对地址栏域名；确认 XP 兑换比例未公布、测试 ASE 无价值',
+      '绑定 X 账号（领水龙头验证 + XP 倍率），不要为任何可选质押加速买主网 ASE',
+      '按官方钱包指南创建全新的 Asentum 原生钱包（ase1 地址，MetaMask 签不了原生交易），恢复词离线抄下，绑定到面板',
+      '点 Faucet drip 领 5 枚测试 ASE（每 6 小时一次，以面板倒计时为准）；全程不转入真实资金、不付费买测试币',
+      '每天做满：Auras 兑换 6 次、加流动性 2 次、小额转账 5 次并完成每日任务，在面板核对 XP；不要多号刷量'
+    ],
+    checklist_en: [
+      'Enter the airdrop dashboard at airdrop.asentum.com only via the official asentum.com, sign in and set a username, checking the address bar; note the XP conversion rate is unpublished and test ASE has no value',
+      'Link your X account (faucet verification plus an XP multiplier); never buy mainnet ASE for any optional staking boost',
+      'Create a fresh native Asentum wallet (ase1 address; MetaMask cannot sign these native transactions) from the official wallet guide, write the recovery phrase down offline, and link it to the dashboard',
+      'Click Faucet drip for 5 test ASE (once every 6 hours, per the dashboard countdown); never send in real funds or pay for test tokens',
+      'Daily: 6 swaps on Auras, 2 liquidity adds, 5 small transfers and the daily quests, then check XP on the dashboard; do not multi-account to farm'
+    ],
+    checklist_links: ['https://airdrop.asentum.com', '', '', 'https://airdrop.asentum.com', '']
+  },
+  {
     id: 'airdrop-20261230-titan-exchange',
     name_zh: 'Titan Exchange 测试网周积分（Canton 永续 DEX，领 10,000 测试 USDCx 交易，首单 250 分）',
     name_en: 'Titan Exchange Testnet Weekly Points (Canton Perps DEX; Claim 10,000 Test USDCx and Trade, 250 Points for Your First Trade)',
@@ -216,34 +246,5 @@ window.TOKVS_AIRDROPS = [
       'Optional: submit a contributor form; referral rewards require Didit KYC, so skip them if you do not want identity checks. Wait for official TGE and claim announcements; never enter private keys/mnemonics'
     ],
     checklist_links: ['https://www.inayanetwork.com/', '', 'https://www.inayanetwork.com/', '', '']
-  },
-  {
-    id: 'airdrop-20261221-ghostdrive',
-    name_zh: 'Ghostdrive 激励测试网积分（加密存储/AI 记忆，节点/知识/治理赚积分，官方称主网从社区分配兑换）',
-    name_en: 'Ghostdrive Incentivised Testnet Points (Encrypted Storage and AI Memory; Nodes, Knowledge and Governance Earn Points the Project Says Convert From the Community Allocation at Mainnet)',
-    desc_zh: '约 10 分钟上手 + 持续贡献 · 0 资金（测试网，需连接专用测试钱包、无 gas、不要求存款）：Ghostdrive 是加密存储与 AI 记忆应用，激励测试网 2026 年 11 月 6 日上线，公开主网目标 2027 年 3 月 6 日（须先过外部审计）。只认可核实工作：节点在线 10 分/天、被采纳的 bug 报告 50/200/1000 分、合并的代码 PR 100–500 分、通过审核的知识贡献 150 分、成立的 DAO 提案 100 分，邀请得被邀请人积分的 3.69%（180 天、每月上限 369 分）；注册、关注、转发不计分。官方称积分主网时从社区活动分配（DRIVE 总量 3.69 亿枚的 9.63%、约 3553 万枚、90 天一波）经领取树兑换，但 DAO 尚未决定测试网份额、未公布兑换比例，官方明说积分不是代币、不保证有价值，测试 DRIVE 无价值且可能重置。注意：跑节点需一台常开电脑或小服务器、是时间与电费成本，新手先做知识贡献与 DAO 投票；应用会显示 24 个恢复词，离线抄下、绝不发给任何人或输入其他网站；只认官网 ghostdrive.com，不索要存款，任何卖测试币或白名单的都是诈骗。无公布截止日。',
-    desc_en: '~10 minutes to set up + ongoing contributions · zero cost (testnet; a dedicated test wallet required, no gas, no deposit): Ghostdrive is an encrypted storage and AI-memory app whose incentivised testnet opened Nov. 6, 2026, with public mainnet targeted for Mar. 6, 2027 after an external audit. Only verified work counts: 10 points per day of node uptime, 50/200/1,000 for accepted bug reports by severity, 100-500 for merged code pull requests, 150 for admitted knowledge contributions and 100 for DAO proposals that stand, plus 3.69% of invitees\' verified points for 180 days capped at 369 a month; signing up, following or reposting earns nothing. The project says points convert at mainnet through a claim tree paid from the Community activity allocation (9.63% of the 369M DRIVE supply, about 35.53M, in 90-day waves), but the DAO has not set the testnet share or any conversion rate, and it states plainly that points are not tokens and nothing is guaranteed; test DRIVE has no value and may be reset. Note: running a node needs an always-on computer or small server, a real time and power cost — beginners should start with knowledge contributions and DAO voting. The app shows 24 recovery words: write them down offline and never send them to anyone or type them into another site. Official site only: ghostdrive.com; no deposit is ever required, and anyone selling test tokens or whitelist spots is a scammer. No closing date announced.',
-    deadline: '',
-    tags: [
-      { zh: '测试网积分', en: 'Testnet points' },
-      { zh: '需连接钱包', en: 'Wallet required' },
-      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
-    ],
-    link: 'https://www.ghostdrive.com/News/join-the-testnet-wallet-test-drive-dao',
-    checklist_zh: [
-      '打开官方测试网指南 ghostdrive.com 通读规则（认准官方域名，只用官网入口，勿点第三方空投链接），确认积分不保证兑换、无需存款',
-      '在官网用 passkey 创建 Ghostdrive 保险库，离线抄下应用显示的 24 个恢复词，绝不发给任何人、绝不输入其他网站',
-      '完成新手步骤（封存一个测试文件、向 Ghost 提问、铸造 Ghost 名字），再在设置里绑定一个专用测试钱包并指定领取钱包',
-      '按官方指南领免费测试 DRIVE 并申请加入 DAO 投票（无 gas、测试币无价值，勿向任何人购买）',
-      '选力所能及的可核实贡献持续做：知识贡献、DAO 提案、bug 报告或跑节点（节点需常开设备，先算电费），定期核对积分并留意官方主网与兑换公告'
-    ],
-    checklist_en: [
-      'Open the official testnet guide at ghostdrive.com and read the rules (verify the official domain; official entry points only, never third-party airdrop links), noting points are not guaranteed to convert and no deposit is required',
-      'Create your Ghostdrive vault on the official site with a passkey and write down the 24 recovery words offline; never send them to anyone or type them into another site',
-      'Finish the onboarding steps (seal a test file, ask Ghost a question, mint a Ghost name), then link a dedicated test wallet in Settings and name your claim wallet',
-      'Claim free test DRIVE and apply to join the DAO to vote, following the official guide (no gas; test tokens have no value — never buy them from anyone)',
-      'Keep doing verified work you can sustain — knowledge contributions, DAO proposals, bug reports or running a node (a node needs an always-on device, so count the power cost first) — and check your points and official mainnet and conversion announcements regularly'
-    ],
-    checklist_links: ['https://www.ghostdrive.com/News/join-the-testnet-wallet-test-drive-dao', '', '', 'https://www.ghostdrive.com/News/join-the-testnet-wallet-test-drive-dao', '']
   }
 ];
