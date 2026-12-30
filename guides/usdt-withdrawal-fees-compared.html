@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<script src="/js/route-guard-404.js?v=20261230a"></script>
+<!-- tokvs-lang-router -->
+<script>
+(function () {
+  try {
+    var KEY = 'tokvs_lang';
+    var LANGS = ['zh', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ja', 'ko'];
+    var _ua = navigator.userAgent || '';
+    if (/bot|crawl|spider|slurp|googlebot|bingbot|yandex|baidu|duckduckbot|gptbot|ccbot|anthropic|facebookexternalhit|twitterbot/i.test(_ua)) return;
+    function norm(p) {
+      if (!p) return '/';
+      if (p.slice(-11) === '/index.html') p = p.slice(0, -10);
+      if (p === 'index.html') p = '/';
+      if (p.length > 5 && p.slice(-5) === '.html') p = p.slice(0, -5);
+      if (p.length > 1 && p.slice(-1) === '/') p = p.slice(0, -1);
+      return p || '/';
+    }
+    function treeOf(p) {
+      var seg = norm(p).split('/')[1] || '';
+      return LANGS.indexOf(seg) !== -1 && seg !== 'zh' ? seg : 'zh';
+    }
+    function mapLang(s) {
+      s = String(s || '').toLowerCase();
+      if (s.indexOf('zh') === 0) return 'zh';
+      var c = ['es', 'fr', 'de', 'it', 'pt', 'ja', 'ko', 'en'];
+      for (var i = 0; i < c.length; i++) { if (s.indexOf(c[i]) === 0) return c[i]; }
+      return null;
+    }
+    function destFor(want, cur) {
+      var c = norm(cur), tree = treeOf(c), rest;
+      if (tree === 'zh') rest = c === '/' ? '' : c;
+      else rest = c.slice(3);
+      if (want === 'zh') return rest === '' ? '/' : rest;
+      if (rest === '') return '/' + want + '/';
+      return '/' + want + rest;
+    }
+    var PAGES = ["airdrops", "disclosure", "exchanges", "guides/airdrop-guide", "guides/avoid-scams", "guides/best-crypto-exchange-2026", "guides/best-crypto-exchange-for-beginners", "guides/best-crypto-wallet-for-beginners", "guides/binance-vs-coinbase", "guides/binance-vs-okx", "guides/binance-vs-okx-fees-2026", "guides/bitcoin-vs-ethereum", "guides/buy-usdt", "guides/can-you-buy-usdt-with-paypal", "guides/choose-exchange", "guides/crypto-fees", "guides/crypto-futures-fees-comparison", "guides/crypto-taxes-for-beginners", "guides/exchanges-to-avoid", "guides/how-to-buy-bitcoin", "guides/how-to-buy-bitcoin-with-paypal", "guides/how-to-buy-crypto-for-beginners", "guides/how-to-buy-dogecoin", "guides/how-to-buy-ethereum", "guides/how-to-buy-solana", "guides/how-to-buy-usdt-in-australia", "guides/how-to-buy-usdt-in-brazil", "guides/how-to-buy-usdt-in-canada", "guides/how-to-buy-usdt-in-eea", "guides/how-to-buy-usdt-in-europe", "guides/how-to-buy-usdt-in-india", "guides/how-to-buy-usdt-in-nigeria", "guides/how-to-buy-usdt-in-philippines", "guides/how-to-buy-usdt-in-turkey", "guides/how-to-buy-usdt-in-uk", "guides/how-to-buy-usdt-in-usa", "guides/how-to-buy-usdt-in-vietnam", "guides/how-to-buy-usdt-on-binance-p2p", "guides/how-to-buy-usdt-with-bank-transfer", "guides/how-to-buy-usdt-with-debit-card", "guides/how-to-buy-xrp", "guides/how-to-keep-your-binance-account-safe", "guides/how-to-sell-crypto", "guides/how-to-withdraw-from-binance", "guides/index", "guides/is-binance-safe", "guides/leverage-guide", "guides/lowest-fee-crypto-exchange", "guides/okx-vs-bybit", "guides/stablecoins", "guides/wallet-safety", "guides/what-is-bitcoin", "guides/what-is-cryptocurrency", "guides/what-is-usdt", "", "methodology", "reviews/binance", "reviews/bitget", "reviews/bybit", "reviews/okx", "start/step1", "start/step2", "start/step3", "start/step4", "start/step5", "tools", "tools/quiz"];
+    function existsPage(dest) {
+      var d = norm(dest);
+      var tree = treeOf(d), rest = tree === 'zh' ? (d === '/' ? '' : d.slice(1)) : d.slice(4);
+      return PAGES.indexOf(rest) !== -1 || rest === 'guides' || rest.indexOf('guides/') === 0;
+    }
+    var cur = norm(location.pathname);
+    var curTree = treeOf(cur);
+    document.addEventListener('click', function (e) {
+      try {
+        var t = e && e.target;
+        var a = t && t.closest ? t.closest('a') : null;
+        if (!a || !a.pathname) return;
+        if (a.host && location.host && a.host !== location.host) return;
+        var tt = treeOf(norm(a.pathname));
+        if (tt !== curTree) { try { localStorage.setItem(KEY, tt); } catch (ignore1) {} }
+      } catch (ignore2) {}
+    });
+    function bindSelect() {
+      var sel = document.querySelector('.lang-select');
+      if (!sel) return;
+      sel.value = curTree;
+      sel.addEventListener('change', function () {
+        var want = sel.value;
+        if (LANGS.indexOf(want) === -1) return;
+        try { localStorage.setItem(KEY, want); } catch (ignore3) {}
+        var dest = destFor(want, cur);
+        if (dest !== cur && existsPage(dest)) location.href = dest + location.search + location.hash;
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindSelect);
+    else bindSelect();
+    var _explicit = (function () { var s = norm(location.pathname).split('/')[1] || ''; return LANGS.indexOf(s) !== -1 && s !== 'zh'; })();
+    if (_explicit) { try { localStorage.setItem(KEY, curTree); } catch (ignore5) {} return; }
+    var pref = null;
+    try { pref = localStorage.getItem(KEY); } catch (ignore4) {}
+    var want = null;
+    if (pref && LANGS.indexOf(pref) !== -1) want = pref;
+    else {
+      var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+      for (var j = 0; j < langs.length; j++) { var m = mapLang(langs[j]); if (m) { want = m; break; } }
+      if (!want) want = 'en';
+    }
+    if (want === curTree) return;
+    var dest = destFor(want, cur);
+    if (!existsPage(dest)) return;
+    location.replace(dest + location.search + location.hash);
+  } catch (ignore0) {}
+})();
+</script>
+
+<title>USDT 提币手续费对比：Binance vs OKX vs Bybit 按网络看 — TokVS</title>
+<meta name="description" content="Binance、OKX 和 Bybit 按网络的 USDT 提币手续费与最低额——TRC20、ERC20、BEP20、Solana、Arbitrum、Polygon、TON 和 Optimism。2026 年 12 月 30 日核查。">
+<link rel="canonical" href="https://tokvs.com/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="zh-CN" href="https://tokvs.com/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="en" href="https://tokvs.com/en/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="es" href="https://tokvs.com/es/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="fr" href="https://tokvs.com/fr/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="de" href="https://tokvs.com/de/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="it" href="https://tokvs.com/it/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="pt" href="https://tokvs.com/pt/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="ja" href="https://tokvs.com/ja/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="ko" href="https://tokvs.com/ko/guides/usdt-withdrawal-fees-compared">
+<link rel="alternate" hreflang="x-default" href="https://tokvs.com/en/guides/usdt-withdrawal-fees-compared">
+<meta property="og:title" content="USDT 提币手续费：Binance vs OKX vs Bybit — TokVS">
+<meta property="og:site_name" content="TokVS">
+<meta property="og:description" content="Binance、OKX 和 Bybit 上按网络的每笔 USDT 提币手续费与最低额。2026 年 12 月 30 日核查。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tokvs.com/guides/usdt-withdrawal-fees-compared">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../styles.css?v=20261031a">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#12150F">
+<!-- tokvs-jsonld -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TokVS", "item": "https://tokvs.com/"}, {"@type": "ListItem", "position": 2, "name": "教程", "item": "https://tokvs.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "USDT 提币手续费对比", "item": "https://tokvs.com/guides/usdt-withdrawal-fees-compared"}]}, {"@type": "Article", "headline": "USDT 提币手续费对比：Binance vs OKX vs Bybit 按网络看", "description": "Binance、OKX 和 Bybit 按网络的 USDT 提币手续费与最低额——TRC20、ERC20、BEP20、Solana、Arbitrum、Polygon、TON 和 Optimism。2026 年 12 月 30 日核查。", "datePublished": "2026-12-30", "author": {"@type": "Organization", "name": "TokVS", "url": "https://tokvs.com/"}, "publisher": {"@type": "Organization", "name": "TokVS", "url": "https://tokvs.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tokvs.com/guides/usdt-withdrawal-fees-compared", "dateModified": "2026-12-30"}, "inLanguage": "zh-CN"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "提 USDT 哪个网络最便宜？", "acceptedAnswer": {"@type": "Answer", "text": "取决于交易所和接收方支持什么。在 Binance，BEP20（BNB Smart Chain）在我们 2026 年 12 月 30 日核查时是每笔提币 0.01 USDT。在 OKX，Arbitrum One（USDT0）是 0.0023 USDT，Polygon（USDT0）是 0.011 USDT。最便宜的网络只有在收款方确实能在那条链上收到 USDT 时才有帮助。"}}, {"@type": "Question", "name": "TRC20 还是发 USDT 的便宜方式吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。TRC20（Tron）在我们 2026 年 12 月 30 日的核查中是 Binance 和 OKX 上最贵的常用网络：两家都是每笔提币 2 USDT，最低额 Binance 为 5 USDT、OKX 为 10 USDT。ERC20 在两家都更便宜——Binance 0.4 USDT，OKX 0.13 USDT。"}}, {"@type": "Question", "name": "OKX 支持用 BEP20 提 USDT 吗？", "acceptedAnswer": {"@type": "Answer", "text": "OKX 的官方提币费率清单在我们 2026 年 12 月 30 日核查时没有列出 USDT 的 BEP20（BNB Smart Chain）。如果你的收款方只接受 BEP20，就从列出它的交易所提币——Binance 收 0.01 USDT、最低额 5 USDT——或选收款方支持的另一个网络。"}}, {"@type": "Question", "name": "提币手续费是按金额的百分比收吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是——它是按币种和网络定的每笔固定金额。在同一网络提 10 USDT 或 10,000 USDT 手续费相同，所以手续费对小额提币的负担大得多。合并成少次大额提币通常总成本更低。"}}, {"@type": "Question", "name": "选错网络会怎样？", "acceptedAnswer": {"@type": "Answer", "text": "USDT 可能丢失。提币网络必须与收款地址支持的网络一致——TRC20、ERC20 和 BEP20 地址不可互换。先查看收款方的充币页面；对新目的地，先发一小笔测试，再发全额。"}}, {"@type": "Question", "name": "为什么表里没有 Bybit 的数字？", "acceptedAnswer": {"@type": "Answer", "text": "Bybit 在其 Crypto Deposit/Withdrawal Status 页面和提币窗口公布各网络的手续费与最低额，而我们在 2026 年 12 月 30 日无法从官方公开页面核实实时数字——所以与其抄第三方数字，不如在确认前于提币页面查看准确手续费。三家交易所的手续费都随网络状况变化；你提币页面上的数字才是你要付的。"}}]}
+</script>
+<style>.updated{font-size:12.5px;color:#8A9082;margin:10px 0 0}</style>
+<!-- tokvs-ga -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKCZ5P0BLR"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-ZKCZ5P0BLR');
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a') : null;
+  if (!a || !a.href) return;
+  var h = a.hostname || '';
+  var ex = h.indexOf('binance') !== -1 ? 'binance' : h.indexOf('okx') !== -1 ? 'okx' : h.indexOf('bybit') !== -1 ? 'bybit' : h.indexOf('bitget') !== -1 ? 'bitget' : null;
+  if (!ex) return;
+  try { gtag('event', 'referral_click', { exchange: ex, page: location.pathname }); } catch (e2) {}
+});
+</script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="logo" href="../index.html"><svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><line x1="35" y1="27" x2="35" y2="73" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><line x1="60" y1="53" x2="60" y2="95" stroke="#E5322D" stroke-width="4" stroke-linecap="round"/><line x1="86" y1="15" x2="86" y2="65" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><rect x="27.5" y="35" width="15" height="29" rx="3.5" fill="#00C853"/><rect x="52.5" y="61" width="15" height="25" rx="3.5" fill="#E5322D"/><rect x="78.5" y="23" width="15" height="33" rx="3.5" fill="#00C853"/><polyline points="35,27 60,53 86,15" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/><polygon points="86,3 96,14 78,17" fill="#FFFFFF" opacity=".95"/></svg><span class="logo-name">TokVS</span></a>
+    <nav class="main">
+      <a href="../start/step1.html">新手路径</a><a href="index.html" class="on">教程</a><a href="../exchanges.html">交易所</a><a href="../airdrops.html">空投</a><a href="../tools.html">工具</a>
+    </nav>
+    <div class="top-right"><select class="lang-select" aria-label="Language"><option value="zh" selected>中文</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="ja">日本語</option><option value="ko">한국어</option></select></div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="page-head">
+    <div class="card">
+      <div class="crumbs"><a href="../index.html">首页</a> / <a href="index.html">教程</a> / USDT 提币手续费对比</div>
+      <h1>USDT 提币手续费对比</h1>
+      <p class="sub">在 Binance、OKX 和 Bybit 提一笔 USDT 要花多少，按网络逐个看——手续费与最低额并排对比。</p>
+      <p class="updated">更新于 2026 年 12 月 30 日 · TokVS · 阅读约 4 分钟</p>
+      <p class="note">来源与方法： <a href="../methodology.html">我们怎么核查</a> · <a href="../exchanges.html#availability">国家可用性表</a> · 2026 年 12 月 30 日核查——提币手续费随网络状况变化，你提币页面上显示的数字才是你要付的。</p>
+      <!-- tokvs-hero-cta -->
+      <div class="ref-btns hero-cta">
+        <div class="ref-btn"><div class="cic" style="background:#F7931A;">B</div><div><div class="tt">Binance</div><div class="dd">全球最大、流动性最深</div></div><a class="go" href="https://account.binance.com/register?ref=76257270&?registerChannel=user_center" target="_blank" rel="nofollow noopener">去 Binance 注册</a></div>
+        <div class="ref-btn"><div class="cic" style="background:#12150F;">O</div><div><div class="tt">OKX</div><div class="dd">产品线齐全，语言支持好</div></div><a class="go" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="card article prose">
+      <h2>简短回答</h2>
+      <ul>
+        <li><strong>TRC20 不再是便宜的选择。</strong>它在 Binance 和 OKX 都是最贵的常用网络：每笔提币 2 USDT。</li>
+        <li><strong>Binance 上最便宜：</strong>BEP20，0.01 USDT。<strong>OKX 上最便宜的主流路线：</strong>Arbitrum One 和 Polygon，约一美分或更少。</li>
+        <li><strong>手续费是固定金额</strong>——提 10 USDT 还是 10,000 USDT 都一样。小额提币时网络选择最重要。</li>
+      </ul>
+      <h2>按网络的 USDT 提币手续费（每笔提币的 USDT 数）</h2>
+      <div class="table-wrap"><table class="fee">
+        <thead><tr><th>网络</th><th>Binance 手续费（最低额）</th><th>OKX 手续费（最低额）</th><th>Bybit</th></tr></thead>
+        <tbody>
+          <tr><td>Tron (TRC20)</td><td>2 （最低 5)</td><td>2 （最低 10)</td><td>—</td></tr>
+          <tr><td>Ethereum (ERC20)</td><td>0.4 （最低 5)</td><td>0.13 （最低 2)</td><td>—</td></tr>
+          <tr><td>BNB Smart Chain (BEP20)</td><td>0.01 （最低 5)</td><td>未列出</td><td>—</td></tr>
+          <tr><td>Solana</td><td>0.7 （最低 3)</td><td>0.17 （最低 2)</td><td>—</td></tr>
+          <tr><td>Arbitrum One</td><td>0.2 （最低 3)</td><td>0.0023 （最低 2) *</td><td>—</td></tr>
+          <tr><td>Polygon</td><td>0.03 （最低 2)</td><td>0.011 （最低 2) *</td><td>—</td></tr>
+          <tr><td>TON</td><td>0.3 （最低 3，需 memo）</td><td>0.0091 （最低 2)</td><td>—</td></tr>
+          <tr><td>Optimism</td><td>0.04 （最低 3)</td><td>0.0092 （最低 2)</td><td>—</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">2026 年 12 月 30 日对照 Binance 和 OKX 的官方费率数据核查。* OKX 把 Arbitrum One 和 Polygon 上的 USDT 列为 USDT0——发送前确认接收方接受该代币/合约。Bybit 在其 Crypto Deposit/Withdrawal Status 页面和提币窗口公布各网络的手续费与最低额；我们无法从官方公开页面核实 Bybit 的实时数字，所以确认前请在提币页面查看准确金额。OKX 未列出 USDT 提币的 BEP20。手续费会变——操作前在提币页面核实。</p>
+      <h2>如何选网络</h2>
+      <ol>
+        <li><strong>从接收方开始。</strong>打开收款方的充币页面，记下它接受哪些网络的 USDT。决定你选项的是那份清单，不是手续费表。</li>
+        <li><strong>网络必须完全一致。</strong>TRC20 ≠ ERC20 ≠ BEP20。用收款方不支持的网络发送，资金可能丢失。</li>
+        <li><strong>然后在双方都支持的网络之间比较手续费。</strong>如果接受 BEP20 且你从 Binance 提币，0.01 USDT 远低于 TRC20 的 2 USDT。</li>
+        <li><strong>查看最低额。</strong>低于最低额的提币会被拒绝——例如 OKX 的 TRC20 要求至少 10 USDT，Binance 的 TRC20/ERC20/BEP20 要求 5 USDT。</li>
+        <li><strong>注意 memo。</strong>有些路线（例如 Binance 上的 TON）需要 memo/tag。如果充币页面显示了，就原样填上。</li>
+        <li><strong>先测试。</strong>新地址或新网络：先发一小笔，确认到账，再发其余的。</li>
+      </ol>
+      <h2>小额提币：手续费咬得最疼的地方</h2>
+      <ul>
+        <li>用 TRC20 提 20 USDT、手续费 2 USDT = 还没到账就<strong>没了 10%</strong>。</li>
+        <li>同样的 20 USDT，走 Binance BEP20（0.01）或 OKX Arbitrum One（0.0023）成本<strong>低于 0.1%</strong>——前提是收款方支持该网络。</li>
+        <li>少次大额提币胜过多次小额：固定手续费按笔收，不按美元收。</li>
+      </ul>
+      <p class="in-cta">还没有账号？先比较，再开一个：<a class="btn-ref" href="https://account.binance.com/register?ref=76257270&?registerChannel=user_center" target="_blank" rel="nofollow noopener">去 Binance 注册</a> <a class="btn-ref" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a></p>
+      <!-- tokvs-end-cta -->
+      <div class="callout good cta-end">
+        <b>准备好转移 USDT 了？</b>选收款方支持的网络，在提币页面查看手续费与最低额，先用小额测试。
+        <div class="ref-btns">
+        <div class="ref-btn"><div class="cic" style="background:#F7931A;">B</div><div><div class="tt">Binance</div><div class="dd">全球最大、流动性最深</div></div><a class="go" href="https://account.binance.com/register?ref=76257270&?registerChannel=user_center" target="_blank" rel="nofollow noopener">去 Binance 注册</a></div>
+        <div class="ref-btn"><div class="cic" style="background:#12150F;">O</div><div><div class="tt">OKX</div><div class="dd">产品线齐全，语言支持好</div></div><a class="go" href="https://www.okx.com/join/AZTPA7SQ" target="_blank" rel="nofollow noopener">注册 OKX 账号</a></div>
+        <div class="ref-btn"><div class="cic" style="background:#C99612;">B</div><div><div class="tt">Bybit</div><div class="dd">合约交易流畅、活动频繁</div></div><a class="go" href="https://www.bybit.com/invite?ref=NMAYO7&medium=referral&utm_campaign=evergreen&share_to=link" target="_blank" rel="nofollow noopener">去 Bybit 注册</a></div>
+        </div>
+        <p class="note">费率和直接注册完全一样——我们的链接不让你多花一分钱。</p>
+      </div>
+
+      <h3>提 USDT 哪个网络最便宜？</h3>
+      <p>取决于交易所和接收方支持什么。在 Binance，BEP20（BNB Smart Chain）在我们 2026 年 12 月 30 日核查时是每笔提币 0.01 USDT。在 OKX，Arbitrum One（USDT0）是 0.0023 USDT，Polygon（USDT0）是 0.011 USDT。最便宜的网络只有在收款方确实能在那条链上收到 USDT 时才有帮助。</p>
+      <h3>TRC20 还是发 USDT 的便宜方式吗？</h3>
+      <p>不是。TRC20（Tron）在我们 2026 年 12 月 30 日的核查中是 Binance 和 OKX 上最贵的常用网络：两家都是每笔提币 2 USDT，最低额 Binance 为 5 USDT、OKX 为 10 USDT。ERC20 在两家都更便宜——Binance 0.4 USDT，OKX 0.13 USDT。</p>
+      <h3>OKX 支持用 BEP20 提 USDT 吗？</h3>
+      <p>OKX 的官方提币费率清单在我们 2026 年 12 月 30 日核查时没有列出 USDT 的 BEP20（BNB Smart Chain）。如果你的收款方只接受 BEP20，就从列出它的交易所提币——Binance 收 0.01 USDT、最低额 5 USDT——或选收款方支持的另一个网络。</p>
+      <h3>提币手续费是按金额的百分比收吗？</h3>
+      <p>不是——它是按币种和网络定的每笔固定金额。在同一网络提 10 USDT 或 10,000 USDT 手续费相同，所以手续费对小额提币的负担大得多。合并成少次大额提币通常总成本更低。</p>
+      <h3>选错网络会怎样？</h3>
+      <p>USDT 可能丢失。提币网络必须与收款地址支持的网络一致——TRC20、ERC20 和 BEP20 地址不可互换。先查看收款方的充币页面；对新目的地，先发一小笔测试，再发全额。</p>
+      <h3>为什么表里没有 Bybit 的数字？</h3>
+      <p>Bybit 在其 Crypto Deposit/Withdrawal Status 页面和提币窗口公布各网络的手续费与最低额，而我们在 2026 年 12 月 30 日无法从官方公开页面核实实时数字——所以与其抄第三方数字，不如在确认前于提币页面查看准确手续费。三家交易所的手续费都随网络状况变化；你提币页面上的数字才是你要付的。</p>
+      <h2>继续阅读</h2>
+      <ul>
+        <li><a href="crypto-fees.html">加密货币手续费全解</a></li>
+        <li><a href="how-to-withdraw-from-binance.html">如何从 Binance 提币</a></li>
+        <li><a href="buy-usdt.html">如何购买 USDT：全部方式对比</a></li>
+        <li><a href="crypto-futures-fees-comparison.html">加密货币合约手续费对比</a></li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="foot-card">
+    <div class="foot">
+      <div class="col" style="flex:1.4;">
+        <div class="flogo"><svg width="22" height="22" viewBox="0 0 120 120" aria-hidden="true" focusable="false" style="vertical-align:-5px;margin-right:9px"><line x1="35" y1="27" x2="35" y2="73" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><line x1="60" y1="53" x2="60" y2="95" stroke="#E5322D" stroke-width="4" stroke-linecap="round"/><line x1="86" y1="15" x2="86" y2="65" stroke="#00C853" stroke-width="4" stroke-linecap="round"/><rect x="27.5" y="35" width="15" height="29" rx="3.5" fill="#00C853"/><rect x="52.5" y="61" width="15" height="25" rx="3.5" fill="#E5322D"/><rect x="78.5" y="23" width="15" height="33" rx="3.5" fill="#00C853"/><polyline points="35,27 60,53 86,15" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/><polygon points="86,3 96,14 78,17" fill="#FFFFFF" opacity=".95"/></svg>TokVS</div>
+        <a href="../index.html" style="margin-top:10px;">首页</a><a href="../airdrops.html">每日空投</a><a href="../exchanges.html">交易所对比</a>
+      </div>
+      <div class="col" style="flex:1;"><b>新手入门</b><a href="../start/step1.html">新手路径</a><a href="index.html">教程</a><a href="../start/step5.html">买第一枚币</a></div>
+      <div class="col" style="flex:1;"><b>测评</b><a href="../reviews/binance.html">Binance</a><a href="../reviews/okx.html">OKX</a><a href="../reviews/bybit.html">Bybit</a><a href="../reviews/bitget.html">Bitget</a></div>
+      <div class="col" style="flex:1;"><b>工具</b><a href="../tools.html#watchlist">自选提醒</a><a href="../tools.html#calendar">事件日历</a><a href="../exchanges.html#calculator">手续费计算器</a></div>
+    </div>
+    <div class="disclosure">本站含有返佣链接。通过我们的链接注册不会让你多花钱。加密货币价格波动剧烈；这里没有任何内容是投资建议——风险请自己判断。</div>
+  </div>
+</footer>
+
+<style>.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid #E5E7E0;padding:10px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}.sticky-cta span{font-size:13.5px;font-weight:700;color:#2A2E27;flex:1}.sticky-cta .btn-ref{padding:9px 18px;font-size:13.5px}.sticky-cta .sx{background:none;border:none;font-size:20px;line-height:1;color:#8A9082;cursor:pointer;padding:4px 8px}@media (min-width:641px){.sticky-cta{display:none!important}}</style>
+<div class="sticky-cta" id="stickyCta"><span>还没有账号？3 分钟完成注册 →</span><a class="btn-ref" href="https://www.bybit.com/invite?ref=NMAYO7&medium=referral&utm_campaign=evergreen&share_to=link" target="_blank" rel="nofollow noopener">注册</a><button class="sx" aria-label="关闭" onclick="document.getElementById('stickyCta').style.display='none'">×</button></div>
+<script>
+/* mobile footer accordion: collapse footer groups on small screens */
+(function(){if(!window.matchMedia||!window.matchMedia('(max-width:640px)').matches)return;document.querySelectorAll('.foot .col').forEach(function(col){var t=null;for(var i=0;i<col.children.length;i++){if(col.children[i].tagName==='B'){t=col.children[i];break;}}if(!t||col.classList.contains('acc'))return;col.classList.add('acc');t.setAttribute('role','button');t.setAttribute('tabindex','0');t.setAttribute('aria-expanded','false');function tg(){var o=col.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');}t.addEventListener('click',tg);t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tg();}});});})();
+</script>
+<script src="../js/mobile-read.js?v=20261030i" defer></script>
+</body>
+</html>
