@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20270101-orbinum',
+    name_zh: 'Orbinum ORB Credits（隐私 Layer 1 测试网，1 月月度池 150 万 ORB，积分按比例换币）',
+    name_en: 'Orbinum ORB Credits (Privacy Layer 1 Testnet; January Monthly Pool of 1.5M ORB, Credits Convert Pro Rata)',
+    desc_zh: '每周约 30–60 分钟 · 0 资金（测试网，需连接专用钱包并绑定 Google、Discord、Telegram、X 完成验证，不要求存款；水龙头每 24 小时领 5 枚无价值测试 ORB）：Orbinum 是 Substrate 隐私 Layer 1（ZK 屏蔽池），Season 1 共预留 2,000 万 ORB（总量 2%），2027 年 1 月起每月一个独立积分池、每月最多 150 万 ORB，只分当月赚的 Credits，每积分最高换 0.25 ORB。赚分：绑定五件套 +30（一次性）、测试网任务（shield/私密转账/unshield）每项 15–20 分、每周社交任务、连续活跃 streak、答题 20 分。关键规则：月末池子关闭时账号必须五件套全绑定，否则当月积分直接作废、事后补绑不救；全季累计至少 150 分才有资格。注意：主网/TGE 日期未公布，发放为 TGE 解锁 20% + 6 个月线性释放剩余 80%，ORB 价格未知、积分可能一文不值；只认官网 orbinum.network 与文档 docs.orbinum.network，绝不输入私钥/助记词，任何要求转入真实资金的都是诈骗。1 月池截止 2027 年 1 月 31 日 23:59（UTC）前完成验证。',
+    desc_en: '~30-60 minutes weekly · zero cost (testnet; a dedicated wallet plus linked Google, Discord, Telegram and X required for verification, no deposit; the faucet gives 5 worthless test ORB every 24 hours): Orbinum is a Substrate privacy Layer 1 with a ZK shielded pool. Season 1 reserves 20M ORB (2% of supply); from January 2027 each month has its own pool of up to 1.5M ORB shared only by credits earned that month, capped at 0.25 ORB per credit. Earning: +30 one-time for linking all five accounts, testnet quests (shield, private transfer, unshield) at 15-20 credits each, weekly social quests, activity streaks and 20-credit quizzes. Critical rule: all five accounts must be linked when the monthly pool closes or that month\'s credits are void, with no rescue by linking later; at least 150 credits across the season are required to qualify. Note: no mainnet/TGE date is announced, payout is 20% at TGE plus 80% linear over 6 months, and ORB has no known price, so credits may be worth nothing. Official domains only: orbinum.network and docs.orbinum.network. Never enter a private key or recovery phrase; anyone asking for real funds is a scammer. Verify before the January pool closes at 23:59 UTC on Jan. 31, 2027.',
+    deadline: '2027-01-31',
+    tags: [
+      { zh: '测试网积分', en: 'Testnet credits' },
+      { zh: '需绑五件套账号', en: 'Five accounts to link' },
+      { zh: '0 资金（测试 ORB）', en: 'Zero cost (test ORB)' },
+      { zh: '月末未验证作废', en: 'Unverified at month-end = void' }
+    ],
+    link: 'https://docs.orbinum.network/community/orb-credits',
+    checklist_zh: [
+      '只从官网 orbinum.network 进入社区面板并用 Google 登录，核对地址栏域名；先读官方 ORB Credits 文档，确认月度池与作废规则',
+      '绑定钱包、Discord、Telegram、X（加 Google 共五件套），拿一次性 +30 分；钱包用全新的专用测试钱包',
+      '把 Orbinum 测试网加入钱包，在官方水龙头 faucet.orbinum.network 领 5 枚测试 ORB（每 24 小时一次，需加入官方 Discord）',
+      '每周做满测试网任务：shield、私密转账、unshield 各尽量做满次数，再做社交任务与答题，在面板核对 Credits',
+      '1 月 31 日 23:59（UTC）前再次确认五件套全部绑定、全季累计满 150 分；不转入真实资金、不输入私钥/助记词'
+    ],
+    checklist_en: [
+      'Enter the community dashboard only via the official orbinum.network and sign in with Google, checking the address bar; read the official ORB Credits docs first for the monthly-pool and voiding rules',
+      'Link wallet, Discord, Telegram and X (five accounts with Google) for the one-time +30 credits; use a fresh dedicated test wallet',
+      'Add the Orbinum testnet to your wallet and claim 5 test ORB from the official faucet at faucet.orbinum.network (once per 24 hours, official Discord membership required)',
+      'Weekly: max out the testnet quests (shield, private transfer, unshield), then social quests and quizzes, and check Credits on the dashboard',
+      'Before 23:59 UTC on Jan. 31, re-confirm all five accounts are linked and season credits total at least 150; never send real funds or enter a private key/recovery phrase'
+    ],
+    checklist_links: ['https://docs.orbinum.network/community/orb-credits', '', 'https://docs.orbinum.network/getting-started/faucet', '', '']
+  },
+  {
     id: 'airdrop-20261231-asentum',
     name_zh: 'Asentum 激励测试网 XP（抗量子 Layer 1，每日兑换/加池/转账攒 XP，主网空投按 XP 发）',
     name_en: 'Asentum Incentivised Testnet XP (Post-Quantum Layer 1; Daily Swaps, Liquidity and Transfers Earn XP Toward the Mainnet Airdrop)',
@@ -216,35 +246,5 @@ window.TOKVS_AIRDROPS = [
       'Send a small amount of tROOT to a second testnet address of yours and verify it in the official explorer; watch for official scoring and address-binding rules, and never buy any token claiming to be ROOT'
     ],
     checklist_links: ['https://docs.iceroot.com/getting-started/introduction/', '', '', '', '']
-  },
-  {
-    id: 'airdrop-20261222-inaya-network',
-    name_zh: 'Inaya Network Genesis 空投（BNB 测试网加密存储，上传文件赚 INAYA，白皮书预留总量 3.3%）',
-    name_en: 'Inaya Network Genesis Airdrop (Encrypted Storage on BNB Chain Testnet; Upload Files to Earn INAYA From a Whitepaper Pool of 3.3% of Supply)',
-    desc_zh: '约 15 分钟上手 + 上传 30 个测试文件 · 0 资金（BNB Chain 测试网，需连接专用测试钱包、领免费测试币付 gas，不要求存款）：Inaya Network 是客户端加密的去中心化存储项目，目前只在 BNB Chain 测试网运行。白皮书预留 100 万枚 INAYA（固定总量 3000 万枚的 3.33%）作 Genesis 空投，称测试网奖励在 TGE 时按资格与反女巫检查兑换为主网分配；应用内每成功上传一个文件记 0.01 INAYA、每钱包上限 0.3 INAYA（即 30 次上传封顶），贡献者表单与推荐另有份额（推荐奖励需经 Didit 做 KYC，不想实名就只做上传）。注意：TGE 日期、兑换比例、领取日期与快照均未公布，代币尚未上线、测试 INAYA 无价值，不保证最终有收益；项目未经独立安全审计，只上传无意义的测试文件、绝不传真实资料；只认官网 inayanetwork.com，不索要私钥/助记词，任何卖 INAYA 或白名单的都是诈骗。无公布截止日。',
-    desc_en: '~15 minutes to set up + 30 test-file uploads · zero cost (BNB Chain Testnet; a dedicated test wallet required, free test tokens cover gas, no deposit): Inaya Network is a client-side-encrypted decentralized storage project currently live only on BNB Chain Testnet. Its whitepaper reserves 1,000,000 INAYA (3.33% of the fixed 30,000,000 supply) for the Genesis Airdrop and says testnet rewards convert to mainnet allocations at TGE subject to eligibility and anti-Sybil checks; each successful upload records 0.01 INAYA up to a 0.3 INAYA per-wallet cap (30 uploads fill it), with contributor forms and referrals taking separate shares (referral rewards require Didit KYC — skip referrals if you do not want identity checks). Note: no TGE date, conversion rate, claim date or snapshot has been announced, the token is not live and test INAYA has no value, so no payout is guaranteed. The project has no independent security audit: upload only dummy files, never real data. Official site only: inayanetwork.com. Never share private keys/mnemonics; anyone selling INAYA or whitelist spots is a scam. No end date has been announced.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet tasks' },
-      { zh: '潜在空投（白皮书预留 3.3%）', en: 'Potential airdrop (3.3% whitepaper pool)' },
-      { zh: '需连接测试钱包', en: 'Test wallet required' },
-      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
-    ],
-    link: 'https://www.inayanetwork.com/',
-    checklist_zh: [
-      '先看官网 inayanetwork.com 与白皮书（认准官方域名，勿点第三方空投链接），确认接受 TGE 与兑换比例未公布、可能零收益',
-      '准备一个空的专用测试钱包并切换到 BNB Chain 测试网（Chain ID 97），绝不用存有真实资产的钱包',
-      '在官网连接钱包完成免费签名注册，领测试 INAYA 与测试 mUSDT（每次 500 测试 INAYA + 100 测试 mUSDT）',
-      '上传 30 个无意义的测试文件（每次记 0.01 INAYA、钱包上限 0.3 INAYA），在 Genesis Airdrop 页确认进度封顶；绝不上传真实资料',
-      '可选：填贡献者表单；推荐奖励需 Didit KYC，不想实名就跳过。等官方公布 TGE 与领取安排，全程不输入私钥/助记词'
-    ],
-    checklist_en: [
-      'Read the official site inayanetwork.com and its whitepaper first (verify the official domain; never use third-party airdrop links) and accept that the TGE and conversion rate are unannounced and the payout may be zero',
-      'Prepare an empty dedicated test wallet and switch it to BNB Chain Testnet (Chain ID 97); never use a wallet holding real assets',
-      'Connect the wallet on the official site, sign up with the free signature and claim test INAYA and test mUSDT (500 test INAYA + 100 test mUSDT per request)',
-      'Upload 30 dummy test files (0.01 INAYA each, 0.3 INAYA wallet cap) and confirm the cap on the Genesis Airdrop tab; never upload real data',
-      'Optional: submit a contributor form; referral rewards require Didit KYC, so skip them if you do not want identity checks. Wait for official TGE and claim announcements; never enter private keys/mnemonics'
-    ],
-    checklist_links: ['https://www.inayanetwork.com/', '', 'https://www.inayanetwork.com/', '', '']
   }
 ];
