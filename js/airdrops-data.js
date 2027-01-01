@@ -14,6 +14,36 @@
                                   只许用官方门户/条目 link 的官网/站内页，禁止编造 URL */
 window.TOKVS_AIRDROPS = [
   {
+    id: 'airdrop-20270102-binance-usd1',
+    name_zh: '币安持 USD1 分 500 万枚（1 月持仓奖励，每周五发放，1 月 29 日截止）',
+    name_en: 'Binance Hold USD1 to Share 5 Million USD1 (January Holding Rewards, Paid Weekly on Fridays, Ends Jan 29)',
+    desc_zh: '约 5 分钟操作 + 资金占用至 1 月 29 日 · 需预存资金持有（交易所活动，需币安账号与身份验证 KYC）：币安 1 月期 USD1 持仓奖励 2027 年 1 月 1 日 00:00 至 1 月 29 日 00:00（UTC），总奖池 500 万枚 USD1，在现货/资金/保证金/U 本位合约/活期理财任一账户持有至少 0.01 USD1 净资产即合格，按每小时随机快照的当日最低余额计合格余额，周奖励约等于 7 日平均合格余额乘发放日有效 APR 再乘 7 除以 365，每周五 18:00（UTC）前空投到现货账户，无个人上限、向下取整到 2 位小数。注意：这是需预存真实资金的交易所活动，不是免费空投——有效 APR 每周更新、非固定收益，公告里的示例数字不是承诺；借其他稳定币买的 USD1 只计 30%，借入的 USD1 本身不计；美国、英国、加拿大、日本及多个欧洲国家等受限地区不可参加，Broker 账户不合格。只认币安官方公告页，不索要私钥/助记词，谨防仿冒活动页。',
+    desc_en: '~5 minutes to join + funds held until Jan 29 · pre-funded holding required (exchange campaign; Binance account and identity verification/KYC required): Binance\'s January USD1 holding rewards run Jan 1, 2027 at 00:00 UTC to Jan 29 at 00:00 UTC with a 5 million USD1 prize pool. Hold at least 0.01 USD1 in net assets in any of Spot, Funding, Margin, USD-M Futures or Simple Earn Flexible Savings to qualify; the qualifying balance each day is the lowest balance caught by hourly random snapshots, and weekly rewards are roughly the 7-day average qualifying balance times the effective APR on the distribution day, times 7, divided by 365, airdropped to your Spot account by 18:00 UTC every Friday, with no per-user cap and amounts rounded down to two decimals. Note: this is an exchange campaign that needs real funds deposited, not a free airdrop — the effective APR is updated weekly and is not a fixed yield, and example figures in the announcement are not a promise. USD1 bought by borrowing other stablecoins counts at only 30%, and borrowed USD1 itself does not count. Restricted locations including the United States, United Kingdom, Canada, Japan and many European countries cannot take part, and Broker accounts are ineligible. Official Binance announcement only. Never share private keys/mnemonics; beware of fake campaign pages.',
+    deadline: '2027-01-29',
+    tags: [
+      { zh: '交易所活动（币安持仓奖励）', en: 'Exchange campaign (Binance holding rewards)' },
+      { zh: '需预存资金持有 USD1', en: 'Pre-funded USD1 holding required' },
+      { zh: '需 KYC 身份验证', en: 'KYC identity verification required' },
+      { zh: '奖池 500 万 USD1', en: '5M USD1 prize pool' }
+    ],
+    link: 'https://www.binance.bh/en/support/announcement/detail/633feeaf2f9e4df490be2b70e581bd3c',
+    checklist_zh: [
+      '打开币安官方公告页通读 1 月期 USD1 持仓奖励规则（认准币安官方域名，只用官网入口，勿点第三方活动链接），确认所在地区不在受限名单',
+      '登录币安账号并完成身份验证（KYC）；Broker 账户不合格',
+      '确认接受资金占用与收益不确定：总奖池 500 万枚 USD1，有效 APR 每周更新、非固定收益，示例数字不是承诺',
+      '在现货/资金/保证金/U 本位合约/活期理财任一账户持有至少 0.01 USD1 净资产并尽量整月不转出——每小时快照取当日最低余额，转出立刻拉低当天合格余额',
+      '每周五 18:00（UTC）后在现货账户查收 USD1 奖励，1 月 29 日 00:00（UTC）活动结束；全程不输入私钥/助记词'
+    ],
+    checklist_en: [
+      'Open the official Binance announcement and read the January USD1 holding-rewards rules (verify the official Binance domain; use only the official entry, never third-party campaign links) and confirm your region is not restricted',
+      'Log in to your Binance account and complete identity verification (KYC); Broker accounts are ineligible',
+      'Confirm you accept the lock-up and uncertain yield: the pool is 5 million USD1, the effective APR is updated weekly and is not a fixed return, and example figures are not a promise',
+      'Hold at least 0.01 USD1 in net assets in Spot, Funding, Margin, USD-M Futures or Simple Earn Flexible Savings and avoid moving it out — hourly snapshots take the day\'s lowest balance, so a transfer out immediately cuts that day\'s qualifying balance',
+      'Check the USD1 rewards in your Spot account after 18:00 UTC each Friday; the campaign ends Jan 29 at 00:00 UTC. Never enter private keys/mnemonics'
+    ],
+    checklist_links: ['https://www.binance.bh/en/support/announcement/detail/633feeaf2f9e4df490be2b70e581bd3c', '', 'https://www.binance.bh/en/support/announcement/detail/633feeaf2f9e4df490be2b70e581bd3c', '', '']
+  },
+  {
     id: 'airdrop-20270101-orbinum',
     name_zh: 'Orbinum ORB Credits（隐私 Layer 1 测试网，1 月月度池 150 万 ORB，积分按比例换币）',
     name_en: 'Orbinum ORB Credits (Privacy Layer 1 Testnet; January Monthly Pool of 1.5M ORB, Credits Convert Pro Rata)',
@@ -216,35 +246,5 @@ window.TOKVS_AIRDROPS = [
       'Check the hourly STRATO rewards in your spot account and redeem the staked assets under the official rules after mining ends on Jan 13; never enter private keys/mnemonics'
     ],
     checklist_links: ['https://www.gate.io/announcements/article/103442', '', 'https://www.gate.io/announcements/article/103442', '', '']
-  },
-  {
-    id: 'airdrop-20261224-iceroot',
-    name_zh: 'IceRoot 公开测试网（抗量子 L1，领测试 tROOT 转账体验，草案预留 10% 给测试网与上线参与）',
-    name_en: 'IceRoot Public Testnet (Post-Quantum Layer 1; Claim Test tROOT and Try Transfers, With a Draft 10% Reserved for Testnet and Launch Participation)',
-    desc_zh: '约 15–20 分钟上手 · 0 资金（公开测试网，需新建专用测试钱包、加入官方 Discord 领测试币，不要求存款）：IceRoot 是 Mono Labs 开发的抗量子 Layer 1（ML-DSA-65 签名、无智能合约、原生数字资产），公开测试网 2026 年 12 月 11 日上线（Chain ID 17668，地址以 tice1 开头），主网目标 2027 年 2 月 5 日（须先过测试与独立审计）。官方草案拟在创世发行 1 亿枚 ROOT，其中 1000 万枚（10%）预留给测试网与上线参与，另有 5 万枚社区奖励池（每 7 天最多发 5000 枚）与 GitHub 赏金；但参与计分、个人上限、地址绑定与截止日均未公布，奖励属酌情发放、不保证人人有份。玩法：装官方钱包选 Public Testnet，在官方 Discord 的 #faucet 频道发「testnet 10 你的地址」领测试 tROOT（每人每月上限 100 枚），再向第二个测试地址转账并在浏览器核对。注意：ROOT 尚未上线、测试 tROOT 无价值且不结转，项目无已公布审计，只用新建的空钱包、绝不导入存有真实资产的钱包助记词；只认官网 iceroot.com 与文档 docs.iceroot.com，不索要私钥/助记词，任何卖 ROOT 或声称可领取的都是诈骗。无公布截止日，限 18 岁以上。',
-    desc_en: '~15-20 minutes to set up · zero cost (public testnet; a fresh dedicated test wallet and the official Discord faucet required, no deposit): IceRoot is a post-quantum Layer 1 from Mono Labs (ML-DSA-65 signatures, no smart contracts, native digital assets) whose public testnet opened Dec. 11, 2026 (Chain ID 17668, addresses start with tice1), with mainnet targeted for Feb. 5, 2027 subject to testing and independent audits. The draft genesis plan issues 100M ROOT with 10M (10%) reserved for testnet and launch participation, plus a 50,000 ROOT community rewards pool (at most 5,000 per seven days) and GitHub bounties; but scoring, per-person caps, address binding and deadlines are unpublished and rewards are discretionary, so nothing is guaranteed. How it works: install the official wallet, select Public Testnet, post "testnet 10 <your address>" in the official Discord #faucet channel for test tROOT (up to 100 per person per month), then send some to a second testnet address and verify it in the explorer. Note: ROOT is not live, test tROOT has no value and does not carry over, and no audit has been published — use a brand-new empty wallet and never import the recovery phrase of a wallet holding real assets. Official domains only: iceroot.com and docs.iceroot.com. Never share private keys/mnemonics; anyone selling ROOT or claiming a claim is open is a scammer. No closing date announced; 18+ only.',
-    deadline: '',
-    tags: [
-      { zh: '测试网交互', en: 'Testnet tasks' },
-      { zh: '潜在空投（草案预留 10%）', en: 'Potential airdrop (10% draft pool)' },
-      { zh: '需新建测试钱包 + Discord', en: 'Fresh test wallet + Discord required' },
-      { zh: '0 资金（测试币）', en: 'Zero cost (test tokens)' }
-    ],
-    link: 'https://docs.iceroot.com/getting-started/introduction/',
-    checklist_zh: [
-      '打开官方文档 docs.iceroot.com 通读测试网说明（认准 iceroot.com 官方域名，勿点第三方空投链接），确认 ROOT 未上线、奖励不保证',
-      '从官网 iceroot.com 下载页装官方钱包（核对发布者为 Mono Labs R&D LLC），新建一个空的专用测试钱包，绝不导入真实钱包的助记词',
-      '在钱包设置里选择 Public Testnet（Chain ID 17668），复制以 tice1 开头的收款地址',
-      '加入官方 Discord，在 #faucet 频道发「testnet 10 你的地址」领测试 tROOT（每月上限 100 枚）；只发公开地址，绝不发私钥/助记词',
-      '向自己的第二个测试地址转一小笔 tROOT 并在官方浏览器核对到账；留意官方公布的参与计分与地址绑定规则，不买任何自称 ROOT 的代币'
-    ],
-    checklist_en: [
-      'Read the testnet guide at the official docs, docs.iceroot.com (verify the iceroot.com domain; never use third-party airdrop links), noting ROOT is not live and rewards are not guaranteed',
-      'Install the official wallet from the downloads page at iceroot.com (check the publisher is Mono Labs R&D LLC) and create a fresh, empty test wallet; never import the recovery phrase of a real wallet',
-      'Select Public Testnet in the wallet settings (Chain ID 17668) and copy your receiving address starting with tice1',
-      'Join the official Discord and post "testnet 10 <your address>" in the #faucet channel for test tROOT (up to 100 per month); share only your public address, never private keys/mnemonics',
-      'Send a small amount of tROOT to a second testnet address of yours and verify it in the official explorer; watch for official scoring and address-binding rules, and never buy any token claiming to be ROOT'
-    ],
-    checklist_links: ['https://docs.iceroot.com/getting-started/introduction/', '', '', '', '']
   }
 ];
